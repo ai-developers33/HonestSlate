@@ -1,0 +1,3166 @@
+[
+  {
+    "alpha": 0.1,
+    "backbone": "lightgcn",
+    "cluster_unit": "unique_real_user_across_all_5_seeds",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.068,
+          -0.029
+        ],
+        "delta_exp_act_mean": -0.048,
+        "delta_exp_all_ci95": [
+          -0.083,
+          -0.041
+        ],
+        "delta_exp_all_mean": -0.062,
+        "delta_init_slate_ci95": [
+          -0.055,
+          -0.017
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0005,
+          0.0004
+        ],
+        "delta_ndcg10_mean": -0.0,
+        "delta_wg_ci95": [
+          -0.63,
+          1.3
+        ],
+        "delta_wg_mean": 0.37,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.9210789210789211,
+        "p_boot_ndcg10_raw": 0.92,
+        "p_boot_wg_mc": 0.45754245754245754,
+        "p_boot_wg_raw": 0.456
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.882,
+          -0.732
+        ],
+        "delta_exp_act_mean": -0.807,
+        "delta_exp_all_ci95": [
+          -0.871,
+          -0.707
+        ],
+        "delta_exp_all_mean": -0.79,
+        "delta_init_slate_ci95": [
+          -0.924,
+          -0.766
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0005,
+          0.0009
+        ],
+        "delta_ndcg10_mean": 0.0002,
+        "delta_wg_ci95": [
+          -1.24,
+          0.99
+        ],
+        "delta_wg_mean": -0.07,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.5194805194805194,
+        "p_boot_ndcg10_raw": 0.518,
+        "p_boot_wg_mc": 0.9370629370629371,
+        "p_boot_wg_raw": 0.936
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -1.645,
+          -1.426
+        ],
+        "delta_exp_act_mean": -1.538,
+        "delta_exp_all_ci95": [
+          -1.628,
+          -1.409
+        ],
+        "delta_exp_all_mean": -1.519,
+        "delta_init_slate_ci95": [
+          -1.735,
+          -1.505
+        ],
+        "delta_ndcg10_ci95": [
+          0.0082,
+          0.0105
+        ],
+        "delta_ndcg10_mean": 0.0094,
+        "delta_wg_ci95": [
+          -0.52,
+          1.87
+        ],
+        "delta_wg_mean": 0.66,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.2757242757242757,
+        "p_boot_wg_raw": 0.274
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          88.64,
+          90.16
+        ],
+        "exp_act_ci95": [
+          10.1,
+          10.54
+        ],
+        "exp_all_ci95": [
+          10.15,
+          10.57
+        ],
+        "init_slate_ci95": [
+          9.21,
+          9.66
+        ],
+        "ndcg10_ci95": [
+          0.6165,
+          0.6337
+        ],
+        "wg_boot_mean": 85.33,
+        "wg_ci95": [
+          83.49,
+          86.87
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          88.59,
+          90.12
+        ],
+        "exp_act_ci95": [
+          10.85,
+          11.3
+        ],
+        "exp_all_ci95": [
+          10.87,
+          11.3
+        ],
+        "init_slate_ci95": [
+          9.99,
+          10.47
+        ],
+        "ndcg10_ci95": [
+          0.6164,
+          0.6333
+        ],
+        "wg_boot_mean": 85.76,
+        "wg_ci95": [
+          84.16,
+          87.11
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          88.49,
+          90.06
+        ],
+        "exp_act_ci95": [
+          11.58,
+          12.07
+        ],
+        "exp_all_ci95": [
+          11.58,
+          12.06
+        ],
+        "init_slate_ci95": [
+          10.78,
+          11.29
+        ],
+        "ndcg10_ci95": [
+          0.6072,
+          0.6242
+        ],
+        "wg_boot_mean": 85.03,
+        "wg_ci95": [
+          83.25,
+          86.66
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          88.58,
+          90.11
+        ],
+        "exp_act_ci95": [
+          10.07,
+          10.49
+        ],
+        "exp_all_ci95": [
+          10.09,
+          10.52
+        ],
+        "init_slate_ci95": [
+          9.17,
+          9.62
+        ],
+        "ndcg10_ci95": [
+          0.6167,
+          0.6338
+        ],
+        "wg_boot_mean": 85.7,
+        "wg_ci95": [
+          84.08,
+          87.11
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "jester_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "seq_attn",
+    "cluster_unit": "unique_real_user_across_all_5_seeds",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.071,
+          0.007
+        ],
+        "delta_exp_act_mean": -0.032,
+        "delta_exp_all_ci95": [
+          -0.108,
+          -0.029
+        ],
+        "delta_exp_all_mean": -0.066,
+        "delta_init_slate_ci95": [
+          -0.066,
+          0.013
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0002,
+          0.0017
+        ],
+        "delta_ndcg10_mean": 0.0008,
+        "delta_wg_ci95": [
+          -2.28,
+          -0.07
+        ],
+        "delta_wg_mean": -1.18,
+        "p_boot_exp_act_mc": 0.11388611388611389,
+        "p_boot_exp_act_raw": 0.112,
+        "p_boot_exp_all_mc": 0.003996003996003996,
+        "p_boot_exp_all_raw": 0.002,
+        "p_boot_ndcg10_mc": 0.14185814185814186,
+        "p_boot_ndcg10_raw": 0.14,
+        "p_boot_wg_mc": 0.04395604395604396,
+        "p_boot_wg_raw": 0.042
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.214,
+          -0.057
+        ],
+        "delta_exp_act_mean": -0.14,
+        "delta_exp_all_ci95": [
+          -0.161,
+          0.01
+        ],
+        "delta_exp_all_mean": -0.077,
+        "delta_init_slate_ci95": [
+          -0.222,
+          -0.058
+        ],
+        "delta_ndcg10_ci95": [
+          0.0025,
+          0.0057
+        ],
+        "delta_ndcg10_mean": 0.0041,
+        "delta_wg_ci95": [
+          -0.79,
+          2.32
+        ],
+        "delta_wg_mean": 0.71,
+        "p_boot_exp_act_mc": 0.003996003996003996,
+        "p_boot_exp_act_raw": 0.002,
+        "p_boot_exp_all_mc": 0.07792207792207792,
+        "p_boot_exp_all_raw": 0.076,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.3856143856143856,
+        "p_boot_wg_raw": 0.384
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -1.239,
+          -1.051
+        ],
+        "delta_exp_act_mean": -1.151,
+        "delta_exp_all_ci95": [
+          -1.321,
+          -1.129
+        ],
+        "delta_exp_all_mean": -1.229,
+        "delta_init_slate_ci95": [
+          -1.315,
+          -1.119
+        ],
+        "delta_ndcg10_ci95": [
+          0.0426,
+          0.0471
+        ],
+        "delta_ndcg10_mean": 0.0448,
+        "delta_wg_ci95": [
+          -0.51,
+          2.35
+        ],
+        "delta_wg_mean": 0.91,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.18581418581418582,
+        "p_boot_wg_raw": 0.184
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          89.48,
+          90.72
+        ],
+        "exp_act_ci95": [
+          11.54,
+          11.86
+        ],
+        "exp_all_ci95": [
+          11.47,
+          11.8
+        ],
+        "init_slate_ci95": [
+          10.73,
+          11.06
+        ],
+        "ndcg10_ci95": [
+          0.6661,
+          0.68
+        ],
+        "wg_boot_mean": 87.37,
+        "wg_ci95": [
+          86.17,
+          88.39
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          88.99,
+          90.31
+        ],
+        "exp_act_ci95": [
+          11.63,
+          11.98
+        ],
+        "exp_all_ci95": [
+          11.47,
+          11.81
+        ],
+        "init_slate_ci95": [
+          10.83,
+          11.19
+        ],
+        "ndcg10_ci95": [
+          0.6627,
+          0.6762
+        ],
+        "wg_boot_mean": 85.48,
+        "wg_ci95": [
+          83.87,
+          86.96
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          89.19,
+          90.42
+        ],
+        "exp_act_ci95": [
+          12.64,
+          13.0
+        ],
+        "exp_all_ci95": [
+          12.62,
+          12.97
+        ],
+        "init_slate_ci95": [
+          11.91,
+          12.27
+        ],
+        "ndcg10_ci95": [
+          0.6212,
+          0.6363
+        ],
+        "wg_boot_mean": 85.28,
+        "wg_ci95": [
+          83.62,
+          86.73
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          89.3,
+          90.53
+        ],
+        "exp_act_ci95": [
+          11.51,
+          11.83
+        ],
+        "exp_all_ci95": [
+          11.4,
+          11.72
+        ],
+        "init_slate_ci95": [
+          10.7,
+          11.03
+        ],
+        "ndcg10_ci95": [
+          0.6669,
+          0.6806
+        ],
+        "wg_boot_mean": 86.19,
+        "wg_ci95": [
+          84.85,
+          87.44
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "jester_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "lightgcn",
+    "cluster_unit": "unique_real_user_across_all_5_seeds",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.172,
+          -0.103
+        ],
+        "delta_exp_act_mean": -0.137,
+        "delta_exp_all_ci95": [
+          -0.189,
+          -0.119
+        ],
+        "delta_exp_all_mean": -0.154,
+        "delta_init_slate_ci95": [
+          -0.173,
+          -0.105
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0012,
+          -0.0002
+        ],
+        "delta_ndcg10_mean": -0.0007,
+        "delta_wg_ci95": [
+          -0.05,
+          2.2
+        ],
+        "delta_wg_mean": 1.03,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.00999000999000999,
+        "p_boot_ndcg10_raw": 0.008,
+        "p_boot_wg_mc": 0.07192807192807193,
+        "p_boot_wg_raw": 0.07
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          0.299,
+          0.389
+        ],
+        "delta_exp_act_mean": 0.344,
+        "delta_exp_all_ci95": [
+          0.323,
+          0.416
+        ],
+        "delta_exp_all_mean": 0.371,
+        "delta_init_slate_ci95": [
+          0.323,
+          0.42
+        ],
+        "delta_ndcg10_ci95": [
+          0.0186,
+          0.0219
+        ],
+        "delta_ndcg10_mean": 0.0202,
+        "delta_wg_ci95": [
+          2.24,
+          5.05
+        ],
+        "delta_wg_mean": 3.67,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.001998001998001998,
+        "p_boot_wg_raw": 0.0
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -2.996,
+          -2.807
+        ],
+        "delta_exp_act_mean": -2.902,
+        "delta_exp_all_ci95": [
+          -3.104,
+          -2.92
+        ],
+        "delta_exp_all_mean": -3.014,
+        "delta_init_slate_ci95": [
+          -3.202,
+          -3.007
+        ],
+        "delta_ndcg10_ci95": [
+          0.1475,
+          0.1582
+        ],
+        "delta_ndcg10_mean": 0.1528,
+        "delta_wg_ci95": [
+          1.91,
+          4.67
+        ],
+        "delta_wg_mean": 3.28,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.001998001998001998,
+        "p_boot_wg_raw": 0.0
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          88.89,
+          90.37
+        ],
+        "exp_act_ci95": [
+          8.99,
+          9.28
+        ],
+        "exp_all_ci95": [
+          9.04,
+          9.31
+        ],
+        "init_slate_ci95": [
+          7.99,
+          8.27
+        ],
+        "ndcg10_ci95": [
+          0.6406,
+          0.6569
+        ],
+        "wg_boot_mean": 84.97,
+        "wg_ci95": [
+          83.43,
+          86.48
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          87.54,
+          89.06
+        ],
+        "exp_act_ci95": [
+          8.52,
+          8.79
+        ],
+        "exp_all_ci95": [
+          8.52,
+          8.78
+        ],
+        "init_slate_ci95": [
+          7.48,
+          7.76
+        ],
+        "ndcg10_ci95": [
+          0.6199,
+          0.636
+        ],
+        "wg_boot_mean": 82.32,
+        "wg_ci95": [
+          80.62,
+          84.05
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          88.15,
+          89.6
+        ],
+        "exp_act_ci95": [
+          11.73,
+          12.07
+        ],
+        "exp_all_ci95": [
+          11.88,
+          12.19
+        ],
+        "init_slate_ci95": [
+          10.92,
+          11.26
+        ],
+        "ndcg10_ci95": [
+          0.4871,
+          0.5031
+        ],
+        "wg_boot_mean": 82.72,
+        "wg_ci95": [
+          81.06,
+          84.22
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          89.12,
+          90.57
+        ],
+        "exp_act_ci95": [
+          8.86,
+          9.14
+        ],
+        "exp_all_ci95": [
+          8.89,
+          9.16
+        ],
+        "init_slate_ci95": [
+          7.85,
+          8.13
+        ],
+        "ndcg10_ci95": [
+          0.6398,
+          0.6561
+        ],
+        "wg_boot_mean": 86.0,
+        "wg_ci95": [
+          84.6,
+          87.29
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "kuairec_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "seq_attn",
+    "cluster_unit": "unique_real_user_across_all_5_seeds",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.022,
+          0.039
+        ],
+        "delta_exp_act_mean": 0.009,
+        "delta_exp_all_ci95": [
+          -0.012,
+          0.049
+        ],
+        "delta_exp_all_mean": 0.019,
+        "delta_init_slate_ci95": [
+          -0.023,
+          0.044
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0007,
+          0.0005
+        ],
+        "delta_ndcg10_mean": -0.0001,
+        "delta_wg_ci95": [
+          0.88,
+          3.74
+        ],
+        "delta_wg_mean": 2.36,
+        "p_boot_exp_act_mc": 0.6073926073926074,
+        "p_boot_exp_act_raw": 0.606,
+        "p_boot_exp_all_mc": 0.23776223776223776,
+        "p_boot_exp_all_raw": 0.236,
+        "p_boot_ndcg10_mc": 0.6793206793206793,
+        "p_boot_ndcg10_raw": 0.678,
+        "p_boot_wg_mc": 0.003996003996003996,
+        "p_boot_wg_raw": 0.002
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          0.314,
+          0.417
+        ],
+        "delta_exp_act_mean": 0.365,
+        "delta_exp_all_ci95": [
+          0.365,
+          0.473
+        ],
+        "delta_exp_all_mean": 0.419,
+        "delta_init_slate_ci95": [
+          0.342,
+          0.451
+        ],
+        "delta_ndcg10_ci95": [
+          0.017,
+          0.0204
+        ],
+        "delta_ndcg10_mean": 0.0187,
+        "delta_wg_ci95": [
+          1.07,
+          3.46
+        ],
+        "delta_wg_mean": 2.28,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.003996003996003996,
+        "p_boot_wg_raw": 0.002
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -3.162,
+          -2.976
+        ],
+        "delta_exp_act_mean": -3.069,
+        "delta_exp_all_ci95": [
+          -3.307,
+          -3.123
+        ],
+        "delta_exp_all_mean": -3.215,
+        "delta_init_slate_ci95": [
+          -3.38,
+          -3.185
+        ],
+        "delta_ndcg10_ci95": [
+          0.1509,
+          0.1616
+        ],
+        "delta_ndcg10_mean": 0.1564,
+        "delta_wg_ci95": [
+          0.73,
+          3.46
+        ],
+        "delta_wg_mean": 2.16,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.005994005994005994,
+        "p_boot_wg_raw": 0.004
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          88.65,
+          90.12
+        ],
+        "exp_act_ci95": [
+          8.79,
+          9.07
+        ],
+        "exp_all_ci95": [
+          8.75,
+          9.01
+        ],
+        "init_slate_ci95": [
+          7.77,
+          8.05
+        ],
+        "ndcg10_ci95": [
+          0.6429,
+          0.6591
+        ],
+        "wg_boot_mean": 83.08,
+        "wg_ci95": [
+          81.27,
+          84.82
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          87.6,
+          89.13
+        ],
+        "exp_act_ci95": [
+          8.43,
+          8.72
+        ],
+        "exp_all_ci95": [
+          8.34,
+          8.62
+        ],
+        "init_slate_ci95": [
+          7.39,
+          7.68
+        ],
+        "ndcg10_ci95": [
+          0.6242,
+          0.6403
+        ],
+        "wg_boot_mean": 83.16,
+        "wg_ci95": [
+          81.69,
+          84.48
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          88.21,
+          89.63
+        ],
+        "exp_act_ci95": [
+          11.86,
+          12.16
+        ],
+        "exp_all_ci95": [
+          11.97,
+          12.26
+        ],
+        "init_slate_ci95": [
+          11.05,
+          11.37
+        ],
+        "ndcg10_ci95": [
+          0.4862,
+          0.5026
+        ],
+        "wg_boot_mean": 83.28,
+        "wg_ci95": [
+          81.61,
+          84.77
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          89.0,
+          90.44
+        ],
+        "exp_act_ci95": [
+          8.8,
+          9.09
+        ],
+        "exp_all_ci95": [
+          8.77,
+          9.03
+        ],
+        "init_slate_ci95": [
+          7.79,
+          8.08
+        ],
+        "ndcg10_ci95": [
+          0.6428,
+          0.6591
+        ],
+        "wg_boot_mean": 85.44,
+        "wg_ci95": [
+          83.98,
+          86.82
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "kuairec_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "lightgcn",
+    "cluster_unit": "unique_real_user_across_all_5_seeds",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.079,
+          0.057
+        ],
+        "delta_exp_act_mean": -0.01,
+        "delta_exp_all_ci95": [
+          -0.099,
+          -0.005
+        ],
+        "delta_exp_all_mean": -0.05,
+        "delta_init_slate_ci95": [
+          -0.051,
+          0.088
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0003,
+          0.0015
+        ],
+        "delta_ndcg10_mean": 0.0006,
+        "delta_wg_ci95": [
+          0.14,
+          4.91
+        ],
+        "delta_wg_mean": 2.54,
+        "p_boot_exp_act_mc": 0.7432567432567433,
+        "p_boot_exp_act_raw": 0.742,
+        "p_boot_exp_all_mc": 0.023976023976023976,
+        "p_boot_exp_all_raw": 0.022,
+        "p_boot_ndcg10_mc": 0.2037962037962038,
+        "p_boot_ndcg10_raw": 0.202,
+        "p_boot_wg_mc": 0.03396603396603397,
+        "p_boot_wg_raw": 0.032
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.643,
+          -0.479
+        ],
+        "delta_exp_act_mean": -0.56,
+        "delta_exp_all_ci95": [
+          -0.583,
+          -0.482
+        ],
+        "delta_exp_all_mean": -0.531,
+        "delta_init_slate_ci95": [
+          -0.653,
+          -0.485
+        ],
+        "delta_ndcg10_ci95": [
+          0.0376,
+          0.0451
+        ],
+        "delta_ndcg10_mean": 0.0413,
+        "delta_wg_ci95": [
+          0.23,
+          5.21
+        ],
+        "delta_wg_mean": 2.71,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.029970029970029972,
+        "p_boot_wg_raw": 0.028
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -4.509,
+          -4.345
+        ],
+        "delta_exp_act_mean": -4.429,
+        "delta_exp_all_ci95": [
+          -4.745,
+          -4.638
+        ],
+        "delta_exp_all_mean": -4.69,
+        "delta_init_slate_ci95": [
+          -4.78,
+          -4.616
+        ],
+        "delta_ndcg10_ci95": [
+          0.1739,
+          0.1846
+        ],
+        "delta_ndcg10_mean": 0.1793,
+        "delta_wg_ci95": [
+          -4.04,
+          0.18
+        ],
+        "delta_wg_mean": -1.95,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.07792207792207792,
+        "p_boot_wg_raw": 0.076
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          87.2,
+          88.69
+        ],
+        "exp_act_ci95": [
+          11.84,
+          12.16
+        ],
+        "exp_all_ci95": [
+          11.27,
+          11.46
+        ],
+        "init_slate_ci95": [
+          11.16,
+          11.47
+        ],
+        "ndcg10_ci95": [
+          0.5659,
+          0.5859
+        ],
+        "wg_boot_mean": 77.77,
+        "wg_ci95": [
+          75.19,
+          80.28
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          87.27,
+          88.74
+        ],
+        "exp_act_ci95": [
+          12.38,
+          12.72
+        ],
+        "exp_all_ci95": [
+          11.74,
+          11.94
+        ],
+        "init_slate_ci95": [
+          11.74,
+          12.07
+        ],
+        "ndcg10_ci95": [
+          0.5248,
+          0.5462
+        ],
+        "wg_boot_mean": 77.6,
+        "wg_ci95": [
+          75.16,
+          79.97
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          87.97,
+          89.48
+        ],
+        "exp_act_ci95": [
+          16.26,
+          16.58
+        ],
+        "exp_all_ci95": [
+          15.91,
+          16.1
+        ],
+        "init_slate_ci95": [
+          15.87,
+          16.18
+        ],
+        "ndcg10_ci95": [
+          0.3876,
+          0.4083
+        ],
+        "wg_boot_mean": 82.25,
+        "wg_ci95": [
+          80.22,
+          84.19
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          87.29,
+          88.75
+        ],
+        "exp_act_ci95": [
+          11.84,
+          12.15
+        ],
+        "exp_all_ci95": [
+          11.22,
+          11.4
+        ],
+        "init_slate_ci95": [
+          11.18,
+          11.48
+        ],
+        "ndcg10_ci95": [
+          0.5663,
+          0.5867
+        ],
+        "wg_boot_mean": 80.3,
+        "wg_ci95": [
+          78.51,
+          82.0
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "mind_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "seq_attn",
+    "cluster_unit": "unique_real_user_across_all_5_seeds",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          0.205,
+          0.345
+        ],
+        "delta_exp_act_mean": 0.275,
+        "delta_exp_all_ci95": [
+          0.159,
+          0.258
+        ],
+        "delta_exp_all_mean": 0.209,
+        "delta_init_slate_ci95": [
+          0.239,
+          0.38
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0,
+          0.0019
+        ],
+        "delta_ndcg10_mean": 0.0009,
+        "delta_wg_ci95": [
+          -0.1,
+          4.03
+        ],
+        "delta_wg_mean": 1.74,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.053946053946053944,
+        "p_boot_ndcg10_raw": 0.052,
+        "p_boot_wg_mc": 0.06793206793206794,
+        "p_boot_wg_raw": 0.066
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.499,
+          -0.315
+        ],
+        "delta_exp_act_mean": -0.409,
+        "delta_exp_all_ci95": [
+          -0.615,
+          -0.497
+        ],
+        "delta_exp_all_mean": -0.556,
+        "delta_init_slate_ci95": [
+          -0.512,
+          -0.317
+        ],
+        "delta_ndcg10_ci95": [
+          0.0387,
+          0.0462
+        ],
+        "delta_ndcg10_mean": 0.0424,
+        "delta_wg_ci95": [
+          -1.34,
+          2.38
+        ],
+        "delta_wg_mean": 0.42,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.6933066933066933,
+        "p_boot_wg_raw": 0.692
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -4.453,
+          -4.27
+        ],
+        "delta_exp_act_mean": -4.359,
+        "delta_exp_all_ci95": [
+          -4.832,
+          -4.707
+        ],
+        "delta_exp_all_mean": -4.769,
+        "delta_init_slate_ci95": [
+          -4.747,
+          -4.553
+        ],
+        "delta_ndcg10_ci95": [
+          0.1757,
+          0.1861
+        ],
+        "delta_ndcg10_mean": 0.181,
+        "delta_wg_ci95": [
+          -3.35,
+          0.68
+        ],
+        "delta_wg_mean": -1.4,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.18181818181818182,
+        "p_boot_wg_raw": 0.18
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          86.92,
+          88.42
+        ],
+        "exp_act_ci95": [
+          11.74,
+          12.05
+        ],
+        "exp_all_ci95": [
+          11.13,
+          11.32
+        ],
+        "init_slate_ci95": [
+          11.05,
+          11.35
+        ],
+        "ndcg10_ci95": [
+          0.5636,
+          0.5837
+        ],
+        "wg_boot_mean": 78.45,
+        "wg_ci95": [
+          75.92,
+          80.58
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          87.16,
+          88.62
+        ],
+        "exp_act_ci95": [
+          12.41,
+          12.75
+        ],
+        "exp_all_ci95": [
+          11.89,
+          12.1
+        ],
+        "init_slate_ci95": [
+          11.76,
+          12.1
+        ],
+        "ndcg10_ci95": [
+          0.5216,
+          0.5424
+        ],
+        "wg_boot_mean": 79.76,
+        "wg_ci95": [
+          77.78,
+          81.6
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          88.15,
+          89.63
+        ],
+        "exp_act_ci95": [
+          16.38,
+          16.69
+        ],
+        "exp_all_ci95": [
+          16.11,
+          16.3
+        ],
+        "init_slate_ci95": [
+          16.0,
+          16.31
+        ],
+        "ndcg10_ci95": [
+          0.3833,
+          0.4043
+        ],
+        "wg_boot_mean": 81.58,
+        "wg_ci95": [
+          79.79,
+          83.37
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          87.91,
+          89.33
+        ],
+        "exp_act_ci95": [
+          12.02,
+          12.34
+        ],
+        "exp_all_ci95": [
+          11.34,
+          11.53
+        ],
+        "init_slate_ci95": [
+          11.36,
+          11.67
+        ],
+        "ndcg10_ci95": [
+          0.5643,
+          0.5845
+        ],
+        "wg_boot_mean": 80.18,
+        "wg_ci95": [
+          78.28,
+          81.99
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "mind_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "lightgcn",
+    "cluster_unit": "unique_real_user_across_all_5_seeds",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.403,
+          -0.1
+        ],
+        "delta_exp_act_mean": -0.252,
+        "delta_exp_all_ci95": [
+          -0.42,
+          -0.1
+        ],
+        "delta_exp_all_mean": -0.259,
+        "delta_init_slate_ci95": [
+          -0.489,
+          -0.169
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0006,
+          0.0024
+        ],
+        "delta_ndcg10_mean": 0.0008,
+        "delta_wg_ci95": [
+          -2.3,
+          2.0
+        ],
+        "delta_wg_mean": -0.04,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.2997002997002997,
+        "p_boot_ndcg10_raw": 0.298,
+        "p_boot_wg_mc": 0.995004995004995,
+        "p_boot_wg_raw": 0.994
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.694,
+          -0.228
+        ],
+        "delta_exp_act_mean": -0.463,
+        "delta_exp_all_ci95": [
+          -0.676,
+          -0.174
+        ],
+        "delta_exp_all_mean": -0.42,
+        "delta_init_slate_ci95": [
+          -0.803,
+          -0.308
+        ],
+        "delta_ndcg10_ci95": [
+          0.0279,
+          0.0402
+        ],
+        "delta_ndcg10_mean": 0.0338,
+        "delta_wg_ci95": [
+          -1.25,
+          3.71
+        ],
+        "delta_wg_mean": 1.2,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.3256743256743257,
+        "p_boot_wg_raw": 0.324
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.7,
+          -0.236
+        ],
+        "delta_exp_act_mean": -0.462,
+        "delta_exp_all_ci95": [
+          -0.732,
+          -0.301
+        ],
+        "delta_exp_all_mean": -0.514,
+        "delta_init_slate_ci95": [
+          -0.799,
+          -0.298
+        ],
+        "delta_ndcg10_ci95": [
+          0.0258,
+          0.0471
+        ],
+        "delta_ndcg10_mean": 0.037,
+        "delta_wg_ci95": [
+          -3.33,
+          2.09
+        ],
+        "delta_wg_mean": -0.42,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.7832167832167832,
+        "p_boot_wg_raw": 0.782
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          87.23,
+          91.3
+        ],
+        "exp_act_ci95": [
+          16.87,
+          18.37
+        ],
+        "exp_all_ci95": [
+          16.76,
+          18.24
+        ],
+        "init_slate_ci95": [
+          16.39,
+          17.99
+        ],
+        "ndcg10_ci95": [
+          0.3977,
+          0.4354
+        ],
+        "wg_boot_mean": 81.69,
+        "wg_ci95": [
+          78.39,
+          84.91
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          85.19,
+          90.23
+        ],
+        "exp_act_ci95": [
+          16.99,
+          18.67
+        ],
+        "exp_all_ci95": [
+          16.8,
+          18.49
+        ],
+        "init_slate_ci95": [
+          16.52,
+          18.31
+        ],
+        "ndcg10_ci95": [
+          0.3644,
+          0.4037
+        ],
+        "wg_boot_mean": 80.45,
+        "wg_ci95": [
+          76.27,
+          83.9
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          87.29,
+          91.07
+        ],
+        "exp_act_ci95": [
+          17.14,
+          18.57
+        ],
+        "exp_all_ci95": [
+          17.03,
+          18.46
+        ],
+        "init_slate_ci95": [
+          16.65,
+          18.2
+        ],
+        "ndcg10_ci95": [
+          0.3655,
+          0.3973
+        ],
+        "wg_boot_mean": 82.07,
+        "wg_ci95": [
+          78.85,
+          85.22
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          87.04,
+          91.1
+        ],
+        "exp_act_ci95": [
+          16.62,
+          18.15
+        ],
+        "exp_all_ci95": [
+          16.47,
+          18.0
+        ],
+        "init_slate_ci95": [
+          16.04,
+          17.72
+        ],
+        "ndcg10_ci95": [
+          0.3986,
+          0.4357
+        ],
+        "wg_boot_mean": 81.65,
+        "wg_ci95": [
+          78.35,
+          84.64
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "ml-1m_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "seq_attn",
+    "cluster_unit": "unique_real_user_across_all_5_seeds",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.479,
+          -0.105
+        ],
+        "delta_exp_act_mean": -0.297,
+        "delta_exp_all_ci95": [
+          -0.489,
+          -0.135
+        ],
+        "delta_exp_all_mean": -0.316,
+        "delta_init_slate_ci95": [
+          -0.553,
+          -0.162
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0006,
+          0.0028
+        ],
+        "delta_ndcg10_mean": 0.0011,
+        "delta_wg_ci95": [
+          -3.53,
+          2.08
+        ],
+        "delta_wg_mean": -0.62,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.24375624375624375,
+        "p_boot_ndcg10_raw": 0.242,
+        "p_boot_wg_mc": 0.6713286713286714,
+        "p_boot_wg_raw": 0.67
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.923,
+          -0.526
+        ],
+        "delta_exp_act_mean": -0.73,
+        "delta_exp_all_ci95": [
+          -0.901,
+          -0.504
+        ],
+        "delta_exp_all_mean": -0.711,
+        "delta_init_slate_ci95": [
+          -1.02,
+          -0.61
+        ],
+        "delta_ndcg10_ci95": [
+          0.0292,
+          0.0416
+        ],
+        "delta_ndcg10_mean": 0.0352,
+        "delta_wg_ci95": [
+          -2.36,
+          2.76
+        ],
+        "delta_wg_mean": 0.31,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.7992007992007992,
+        "p_boot_wg_raw": 0.798
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.86,
+          -0.411
+        ],
+        "delta_exp_act_mean": -0.632,
+        "delta_exp_all_ci95": [
+          -0.911,
+          -0.479
+        ],
+        "delta_exp_all_mean": -0.691,
+        "delta_init_slate_ci95": [
+          -0.953,
+          -0.478
+        ],
+        "delta_ndcg10_ci95": [
+          0.0173,
+          0.0357
+        ],
+        "delta_ndcg10_mean": 0.0267,
+        "delta_wg_ci95": [
+          -3.57,
+          2.3
+        ],
+        "delta_wg_mean": -0.5,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.7292707292707292,
+        "p_boot_wg_raw": 0.728
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          85.97,
+          90.51
+        ],
+        "exp_act_ci95": [
+          15.68,
+          17.17
+        ],
+        "exp_all_ci95": [
+          15.5,
+          17.01
+        ],
+        "init_slate_ci95": [
+          15.13,
+          16.72
+        ],
+        "ndcg10_ci95": [
+          0.4464,
+          0.4888
+        ],
+        "wg_boot_mean": 79.83,
+        "wg_ci95": [
+          75.73,
+          83.49
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          84.63,
+          89.6
+        ],
+        "exp_act_ci95": [
+          16.06,
+          17.63
+        ],
+        "exp_all_ci95": [
+          15.86,
+          17.45
+        ],
+        "init_slate_ci95": [
+          15.53,
+          17.22
+        ],
+        "ndcg10_ci95": [
+          0.411,
+          0.456
+        ],
+        "wg_boot_mean": 78.9,
+        "wg_ci95": [
+          74.46,
+          82.45
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          85.65,
+          90.23
+        ],
+        "exp_act_ci95": [
+          16.01,
+          17.49
+        ],
+        "exp_all_ci95": [
+          15.88,
+          17.36
+        ],
+        "init_slate_ci95": [
+          15.47,
+          17.06
+        ],
+        "ndcg10_ci95": [
+          0.4238,
+          0.4629
+        ],
+        "wg_boot_mean": 79.71,
+        "wg_ci95": [
+          75.12,
+          83.5
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          85.72,
+          90.17
+        ],
+        "exp_act_ci95": [
+          15.38,
+          16.85
+        ],
+        "exp_all_ci95": [
+          15.19,
+          16.68
+        ],
+        "init_slate_ci95": [
+          14.78,
+          16.32
+        ],
+        "ndcg10_ci95": [
+          0.447,
+          0.4901
+        ],
+        "wg_boot_mean": 79.22,
+        "wg_ci95": [
+          74.07,
+          82.84
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "ml-1m_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "lightgcn",
+    "cluster_unit": "two_stage_seed_x_user",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.033,
+          0.143
+        ],
+        "delta_exp_act_mean": 0.056,
+        "delta_exp_all_ci95": [
+          -0.041,
+          0.185
+        ],
+        "delta_exp_all_mean": 0.072,
+        "delta_init_slate_ci95": [
+          0.013,
+          0.172
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0035,
+          0.0016
+        ],
+        "delta_ndcg10_mean": -0.0006,
+        "delta_wg_ci95": [
+          0.48,
+          8.63
+        ],
+        "delta_wg_mean": 4.43,
+        "p_boot_exp_act_mc": 0.23176823176823177,
+        "p_boot_exp_act_raw": 0.23,
+        "p_boot_exp_all_mc": 0.2177822177822178,
+        "p_boot_exp_all_raw": 0.216,
+        "p_boot_ndcg10_mc": 0.7072927072927073,
+        "p_boot_ndcg10_raw": 0.706,
+        "p_boot_wg_mc": 0.013986013986013986,
+        "p_boot_wg_raw": 0.012
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.173,
+          0.307
+        ],
+        "delta_exp_act_mean": 0.095,
+        "delta_exp_all_ci95": [
+          -0.17,
+          0.333
+        ],
+        "delta_exp_all_mean": 0.105,
+        "delta_init_slate_ci95": [
+          -0.14,
+          0.36
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0126,
+          0.0004
+        ],
+        "delta_ndcg10_mean": -0.0047,
+        "delta_wg_ci95": [
+          -0.37,
+          8.37
+        ],
+        "delta_wg_mean": 3.53,
+        "p_boot_exp_act_mc": 0.46353646353646355,
+        "p_boot_exp_act_raw": 0.462,
+        "p_boot_exp_all_mc": 0.45554445554445555,
+        "p_boot_exp_all_raw": 0.454,
+        "p_boot_ndcg10_mc": 0.0919080919080919,
+        "p_boot_ndcg10_raw": 0.09,
+        "p_boot_wg_mc": 0.08791208791208792,
+        "p_boot_wg_raw": 0.086
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -2.43,
+          -1.984
+        ],
+        "delta_exp_act_mean": -2.19,
+        "delta_exp_all_ci95": [
+          -2.378,
+          -1.952
+        ],
+        "delta_exp_all_mean": -2.154,
+        "delta_init_slate_ci95": [
+          -2.542,
+          -2.079
+        ],
+        "delta_ndcg10_ci95": [
+          0.1588,
+          0.179
+        ],
+        "delta_ndcg10_mean": 0.1683,
+        "delta_wg_ci95": [
+          -1.02,
+          7.65
+        ],
+        "delta_wg_mean": 3.03,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.17382617382617382,
+        "p_boot_wg_raw": 0.172
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          87.78,
+          89.27
+        ],
+        "exp_act_ci95": [
+          6.01,
+          6.7
+        ],
+        "exp_all_ci95": [
+          6.24,
+          7.01
+        ],
+        "init_slate_ci95": [
+          4.84,
+          5.57
+        ],
+        "ndcg10_ci95": [
+          0.5317,
+          0.5816
+        ],
+        "wg_boot_mean": 80.91,
+        "wg_ci95": [
+          77.35,
+          84.76
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          87.5,
+          89.12
+        ],
+        "exp_act_ci95": [
+          6.01,
+          6.67
+        ],
+        "exp_all_ci95": [
+          6.21,
+          7.01
+        ],
+        "init_slate_ci95": [
+          4.82,
+          5.54
+        ],
+        "ndcg10_ci95": [
+          0.5384,
+          0.584
+        ],
+        "wg_boot_mean": 81.81,
+        "wg_ci95": [
+          77.57,
+          85.72
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          87.72,
+          89.09
+        ],
+        "exp_act_ci95": [
+          8.22,
+          8.97
+        ],
+        "exp_all_ci95": [
+          8.45,
+          9.19
+        ],
+        "init_slate_ci95": [
+          7.22,
+          8.0
+        ],
+        "ndcg10_ci95": [
+          0.3619,
+          0.4065
+        ],
+        "wg_boot_mean": 82.3,
+        "wg_ci95": [
+          78.28,
+          85.84
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          88.0,
+          89.45
+        ],
+        "exp_act_ci95": [
+          6.05,
+          6.73
+        ],
+        "exp_all_ci95": [
+          6.3,
+          7.06
+        ],
+        "init_slate_ci95": [
+          4.92,
+          5.65
+        ],
+        "ndcg10_ci95": [
+          0.5294,
+          0.5821
+        ],
+        "wg_boot_mean": 85.33,
+        "wg_ci95": [
+          82.7,
+          87.29
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "synthetic_gradual_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "seq_attn",
+    "cluster_unit": "two_stage_seed_x_user",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.087,
+          -0.004
+        ],
+        "delta_exp_act_mean": -0.046,
+        "delta_exp_all_ci95": [
+          -0.109,
+          -0.0
+        ],
+        "delta_exp_all_mean": -0.055,
+        "delta_init_slate_ci95": [
+          -0.061,
+          0.038
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0034,
+          0.0014
+        ],
+        "delta_ndcg10_mean": -0.001,
+        "delta_wg_ci95": [
+          -0.76,
+          3.61
+        ],
+        "delta_wg_mean": 1.5,
+        "p_boot_exp_act_mc": 0.03596403596403597,
+        "p_boot_exp_act_raw": 0.034,
+        "p_boot_exp_all_mc": 0.05194805194805195,
+        "p_boot_exp_all_raw": 0.05,
+        "p_boot_ndcg10_mc": 0.36363636363636365,
+        "p_boot_ndcg10_raw": 0.362,
+        "p_boot_wg_mc": 0.18981018981018982,
+        "p_boot_wg_raw": 0.188
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.068,
+          0.128
+        ],
+        "delta_exp_act_mean": 0.03,
+        "delta_exp_all_ci95": [
+          -0.102,
+          0.139
+        ],
+        "delta_exp_all_mean": 0.018,
+        "delta_init_slate_ci95": [
+          -0.04,
+          0.183
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0059,
+          0.0014
+        ],
+        "delta_ndcg10_mean": -0.0021,
+        "delta_wg_ci95": [
+          -0.6,
+          5.1
+        ],
+        "delta_wg_mean": 2.27,
+        "p_boot_exp_act_mc": 0.5294705294705294,
+        "p_boot_exp_act_raw": 0.528,
+        "p_boot_exp_all_mc": 0.7692307692307693,
+        "p_boot_exp_all_raw": 0.768,
+        "p_boot_ndcg10_mc": 0.2957042957042957,
+        "p_boot_ndcg10_raw": 0.294,
+        "p_boot_wg_mc": 0.12387612387612387,
+        "p_boot_wg_raw": 0.122
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -2.389,
+          -2.024
+        ],
+        "delta_exp_act_mean": -2.18,
+        "delta_exp_all_ci95": [
+          -2.351,
+          -2.035
+        ],
+        "delta_exp_all_mean": -2.168,
+        "delta_init_slate_ci95": [
+          -2.505,
+          -2.124
+        ],
+        "delta_ndcg10_ci95": [
+          0.1911,
+          0.213
+        ],
+        "delta_ndcg10_mean": 0.202,
+        "delta_wg_ci95": [
+          -2.29,
+          8.93
+        ],
+        "delta_wg_mean": 3.11,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.2837162837162837,
+        "p_boot_wg_raw": 0.282
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          88.15,
+          89.68
+        ],
+        "exp_act_ci95": [
+          5.81,
+          6.45
+        ],
+        "exp_all_ci95": [
+          6.01,
+          6.76
+        ],
+        "init_slate_ci95": [
+          4.64,
+          5.29
+        ],
+        "ndcg10_ci95": [
+          0.5939,
+          0.6382
+        ],
+        "wg_boot_mean": 82.91,
+        "wg_ci95": [
+          80.28,
+          85.78
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          87.83,
+          89.4
+        ],
+        "exp_act_ci95": [
+          5.72,
+          6.41
+        ],
+        "exp_all_ci95": [
+          5.93,
+          6.74
+        ],
+        "init_slate_ci95": [
+          4.55,
+          5.25
+        ],
+        "ndcg10_ci95": [
+          0.5939,
+          0.6388
+        ],
+        "wg_boot_mean": 82.14,
+        "wg_ci95": [
+          79.16,
+          85.08
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          87.71,
+          89.16
+        ],
+        "exp_act_ci95": [
+          7.89,
+          8.59
+        ],
+        "exp_all_ci95": [
+          8.1,
+          8.81
+        ],
+        "init_slate_ci95": [
+          6.85,
+          7.6
+        ],
+        "ndcg10_ci95": [
+          0.3931,
+          0.4323
+        ],
+        "wg_boot_mean": 81.3,
+        "wg_ci95": [
+          76.19,
+          85.92
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          88.33,
+          89.77
+        ],
+        "exp_act_ci95": [
+          5.77,
+          6.4
+        ],
+        "exp_all_ci95": [
+          5.97,
+          6.68
+        ],
+        "init_slate_ci95": [
+          4.62,
+          5.27
+        ],
+        "ndcg10_ci95": [
+          0.5928,
+          0.6368
+        ],
+        "wg_boot_mean": 84.41,
+        "wg_ci95": [
+          82.07,
+          86.55
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "synthetic_gradual_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "lightgcn",
+    "cluster_unit": "two_stage_seed_x_user",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.156,
+          -0.013
+        ],
+        "delta_exp_act_mean": -0.088,
+        "delta_exp_all_ci95": [
+          -0.162,
+          0.013
+        ],
+        "delta_exp_all_mean": -0.081,
+        "delta_init_slate_ci95": [
+          -0.133,
+          0.01
+        ],
+        "delta_ndcg10_ci95": [
+          -0.001,
+          0.0009
+        ],
+        "delta_ndcg10_mean": -0.0,
+        "delta_wg_ci95": [
+          0.22,
+          7.9
+        ],
+        "delta_wg_mean": 3.94,
+        "p_boot_exp_act_mc": 0.017982017982017984,
+        "p_boot_exp_act_raw": 0.016,
+        "p_boot_exp_all_mc": 0.08791208791208792,
+        "p_boot_exp_all_raw": 0.086,
+        "p_boot_ndcg10_mc": 0.951048951048951,
+        "p_boot_ndcg10_raw": 0.95,
+        "p_boot_wg_mc": 0.04395604395604396,
+        "p_boot_wg_raw": 0.042
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.221,
+          0.074
+        ],
+        "delta_exp_act_mean": -0.079,
+        "delta_exp_all_ci95": [
+          -0.23,
+          0.129
+        ],
+        "delta_exp_all_mean": -0.058,
+        "delta_init_slate_ci95": [
+          -0.213,
+          0.126
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0083,
+          0.001
+        ],
+        "delta_ndcg10_mean": -0.0035,
+        "delta_wg_ci95": [
+          1.85,
+          6.39
+        ],
+        "delta_wg_mean": 3.95,
+        "p_boot_exp_act_mc": 0.2897102897102897,
+        "p_boot_exp_act_raw": 0.288,
+        "p_boot_exp_all_mc": 0.5474525474525475,
+        "p_boot_exp_all_raw": 0.546,
+        "p_boot_ndcg10_mc": 0.16183816183816183,
+        "p_boot_ndcg10_raw": 0.16,
+        "p_boot_wg_mc": 0.001998001998001998,
+        "p_boot_wg_raw": 0.0
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -3.156,
+          -1.907
+        ],
+        "delta_exp_act_mean": -2.548,
+        "delta_exp_all_ci95": [
+          -3.104,
+          -1.869
+        ],
+        "delta_exp_all_mean": -2.498,
+        "delta_init_slate_ci95": [
+          -3.331,
+          -2.014
+        ],
+        "delta_ndcg10_ci95": [
+          0.1541,
+          0.1834
+        ],
+        "delta_ndcg10_mean": 0.1685,
+        "delta_wg_ci95": [
+          -0.92,
+          5.97
+        ],
+        "delta_wg_mean": 2.45,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.15184815184815184,
+        "p_boot_wg_raw": 0.15
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          87.77,
+          89.11
+        ],
+        "exp_act_ci95": [
+          5.96,
+          6.68
+        ],
+        "exp_all_ci95": [
+          6.17,
+          6.91
+        ],
+        "init_slate_ci95": [
+          4.8,
+          5.53
+        ],
+        "ndcg10_ci95": [
+          0.539,
+          0.5807
+        ],
+        "wg_boot_mean": 78.4,
+        "wg_ci95": [
+          71.63,
+          83.79
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          87.36,
+          88.63
+        ],
+        "exp_act_ci95": [
+          5.98,
+          6.63
+        ],
+        "exp_all_ci95": [
+          6.17,
+          6.88
+        ],
+        "init_slate_ci95": [
+          4.84,
+          5.49
+        ],
+        "ndcg10_ci95": [
+          0.545,
+          0.5822
+        ],
+        "wg_boot_mean": 78.39,
+        "wg_ci95": [
+          72.72,
+          82.88
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          87.6,
+          88.67
+        ],
+        "exp_act_ci95": [
+          7.8,
+          9.62
+        ],
+        "exp_all_ci95": [
+          7.99,
+          9.78
+        ],
+        "init_slate_ci95": [
+          6.78,
+          8.71
+        ],
+        "ndcg10_ci95": [
+          0.3622,
+          0.409
+        ],
+        "wg_boot_mean": 79.89,
+        "wg_ci95": [
+          75.66,
+          84.01
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          88.07,
+          89.27
+        ],
+        "exp_act_ci95": [
+          5.83,
+          6.62
+        ],
+        "exp_all_ci95": [
+          6.02,
+          6.87
+        ],
+        "init_slate_ci95": [
+          4.69,
+          5.5
+        ],
+        "ndcg10_ci95": [
+          0.5386,
+          0.5813
+        ],
+        "wg_boot_mean": 82.34,
+        "wg_ci95": [
+          77.73,
+          86.07
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "synthetic_recurring_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "seq_attn",
+    "cluster_unit": "two_stage_seed_x_user",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.231,
+          0.017
+        ],
+        "delta_exp_act_mean": -0.103,
+        "delta_exp_all_ci95": [
+          -0.26,
+          0.025
+        ],
+        "delta_exp_all_mean": -0.112,
+        "delta_init_slate_ci95": [
+          -0.212,
+          0.037
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0039,
+          0.0022
+        ],
+        "delta_ndcg10_mean": -0.0006,
+        "delta_wg_ci95": [
+          -1.7,
+          3.81
+        ],
+        "delta_wg_mean": 1.24,
+        "p_boot_exp_act_mc": 0.1018981018981019,
+        "p_boot_exp_act_raw": 0.1,
+        "p_boot_exp_all_mc": 0.11388611388611389,
+        "p_boot_exp_all_raw": 0.112,
+        "p_boot_ndcg10_mc": 0.7432567432567433,
+        "p_boot_ndcg10_raw": 0.742,
+        "p_boot_wg_mc": 0.3516483516483517,
+        "p_boot_wg_raw": 0.35
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.299,
+          0.104
+        ],
+        "delta_exp_act_mean": -0.109,
+        "delta_exp_all_ci95": [
+          -0.329,
+          0.094
+        ],
+        "delta_exp_all_mean": -0.127,
+        "delta_init_slate_ci95": [
+          -0.291,
+          0.148
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0075,
+          0.0062
+        ],
+        "delta_ndcg10_mean": -0.0001,
+        "delta_wg_ci95": [
+          -3.44,
+          4.27
+        ],
+        "delta_wg_mean": 0.49,
+        "p_boot_exp_act_mc": 0.2837162837162837,
+        "p_boot_exp_act_raw": 0.282,
+        "p_boot_exp_all_mc": 0.24175824175824176,
+        "p_boot_exp_all_raw": 0.24,
+        "p_boot_ndcg10_mc": 0.989010989010989,
+        "p_boot_ndcg10_raw": 0.988,
+        "p_boot_wg_mc": 0.8111888111888111,
+        "p_boot_wg_raw": 0.81
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -3.141,
+          -1.98
+        ],
+        "delta_exp_act_mean": -2.582,
+        "delta_exp_all_ci95": [
+          -3.108,
+          -1.954
+        ],
+        "delta_exp_all_mean": -2.549,
+        "delta_init_slate_ci95": [
+          -3.311,
+          -2.092
+        ],
+        "delta_ndcg10_ci95": [
+          0.1778,
+          0.2019
+        ],
+        "delta_ndcg10_mean": 0.1896,
+        "delta_wg_ci95": [
+          -2.89,
+          6.38
+        ],
+        "delta_wg_mean": 1.72,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.48151848151848153,
+        "p_boot_wg_raw": 0.48
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          87.85,
+          89.11
+        ],
+        "exp_act_ci95": [
+          5.86,
+          6.61
+        ],
+        "exp_all_ci95": [
+          6.06,
+          6.83
+        ],
+        "init_slate_ci95": [
+          4.7,
+          5.47
+        ],
+        "ndcg10_ci95": [
+          0.5792,
+          0.6231
+        ],
+        "wg_boot_mean": 79.25,
+        "wg_ci95": [
+          73.79,
+          83.09
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          87.5,
+          88.95
+        ],
+        "exp_act_ci95": [
+          5.75,
+          6.7
+        ],
+        "exp_all_ci95": [
+          5.92,
+          6.95
+        ],
+        "init_slate_ci95": [
+          4.6,
+          5.53
+        ],
+        "ndcg10_ci95": [
+          0.5818,
+          0.6215
+        ],
+        "wg_boot_mean": 79.99,
+        "wg_ci95": [
+          76.29,
+          83.46
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          87.54,
+          88.72
+        ],
+        "exp_act_ci95": [
+          7.81,
+          9.52
+        ],
+        "exp_all_ci95": [
+          7.98,
+          9.68
+        ],
+        "init_slate_ci95": [
+          6.78,
+          8.57
+        ],
+        "ndcg10_ci95": [
+          0.3815,
+          0.4353
+        ],
+        "wg_boot_mean": 78.77,
+        "wg_ci95": [
+          74.92,
+          83.02
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          88.05,
+          89.25
+        ],
+        "exp_act_ci95": [
+          5.75,
+          6.51
+        ],
+        "exp_all_ci95": [
+          5.92,
+          6.73
+        ],
+        "init_slate_ci95": [
+          4.62,
+          5.38
+        ],
+        "ndcg10_ci95": [
+          0.5767,
+          0.6235
+        ],
+        "wg_boot_mean": 80.49,
+        "wg_ci95": [
+          75.06,
+          84.88
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "synthetic_recurring_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "lightgcn",
+    "cluster_unit": "two_stage_seed_x_user",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.181,
+          0.086
+        ],
+        "delta_exp_act_mean": -0.044,
+        "delta_exp_all_ci95": [
+          -0.222,
+          0.097
+        ],
+        "delta_exp_all_mean": -0.052,
+        "delta_init_slate_ci95": [
+          -0.161,
+          0.133
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0052,
+          -0.0004
+        ],
+        "delta_ndcg10_mean": -0.0027,
+        "delta_wg_ci95": [
+          0.71,
+          6.25
+        ],
+        "delta_wg_mean": 3.3,
+        "p_boot_exp_act_mc": 0.5594405594405595,
+        "p_boot_exp_act_raw": 0.558,
+        "p_boot_exp_all_mc": 0.5854145854145855,
+        "p_boot_exp_all_raw": 0.584,
+        "p_boot_ndcg10_mc": 0.01998001998001998,
+        "p_boot_ndcg10_raw": 0.018,
+        "p_boot_wg_mc": 0.015984015984015984,
+        "p_boot_wg_raw": 0.014
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.22,
+          0.34
+        ],
+        "delta_exp_act_mean": 0.06,
+        "delta_exp_all_ci95": [
+          -0.269,
+          0.372
+        ],
+        "delta_exp_all_mean": 0.054,
+        "delta_init_slate_ci95": [
+          -0.199,
+          0.401
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0128,
+          0.0
+        ],
+        "delta_ndcg10_mean": -0.0058,
+        "delta_wg_ci95": [
+          0.48,
+          7.16
+        ],
+        "delta_wg_mean": 3.58,
+        "p_boot_exp_act_mc": 0.6873126873126874,
+        "p_boot_exp_act_raw": 0.686,
+        "p_boot_exp_all_mc": 0.7232767232767233,
+        "p_boot_exp_all_raw": 0.722,
+        "p_boot_ndcg10_mc": 0.053946053946053944,
+        "p_boot_ndcg10_raw": 0.052,
+        "p_boot_wg_mc": 0.013986013986013986,
+        "p_boot_wg_raw": 0.012
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -2.092,
+          -1.758
+        ],
+        "delta_exp_act_mean": -1.918,
+        "delta_exp_all_ci95": [
+          -2.056,
+          -1.736
+        ],
+        "delta_exp_all_mean": -1.892,
+        "delta_init_slate_ci95": [
+          -2.183,
+          -1.841
+        ],
+        "delta_ndcg10_ci95": [
+          0.142,
+          0.1664
+        ],
+        "delta_ndcg10_mean": 0.1538,
+        "delta_wg_ci95": [
+          -1.61,
+          12.67
+        ],
+        "delta_wg_mean": 4.53,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.2177822177822178,
+        "p_boot_wg_raw": 0.216
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          87.63,
+          89.02
+        ],
+        "exp_act_ci95": [
+          6.11,
+          6.65
+        ],
+        "exp_all_ci95": [
+          6.39,
+          6.96
+        ],
+        "init_slate_ci95": [
+          4.96,
+          5.51
+        ],
+        "ndcg10_ci95": [
+          0.5326,
+          0.5824
+        ],
+        "wg_boot_mean": 80.37,
+        "wg_ci95": [
+          77.53,
+          83.03
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          87.11,
+          88.74
+        ],
+        "exp_act_ci95": [
+          6.06,
+          6.53
+        ],
+        "exp_all_ci95": [
+          6.3,
+          6.88
+        ],
+        "init_slate_ci95": [
+          4.89,
+          5.39
+        ],
+        "ndcg10_ci95": [
+          0.5399,
+          0.5837
+        ],
+        "wg_boot_mean": 80.08,
+        "wg_ci95": [
+          77.28,
+          82.73
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          87.44,
+          88.82
+        ],
+        "exp_act_ci95": [
+          7.96,
+          8.55
+        ],
+        "exp_all_ci95": [
+          8.19,
+          8.83
+        ],
+        "init_slate_ci95": [
+          6.93,
+          7.56
+        ],
+        "ndcg10_ci95": [
+          0.378,
+          0.4216
+        ],
+        "wg_boot_mean": 79.14,
+        "wg_ci95": [
+          72.64,
+          84.09
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          87.72,
+          89.16
+        ],
+        "exp_act_ci95": [
+          6.03,
+          6.67
+        ],
+        "exp_all_ci95": [
+          6.29,
+          6.99
+        ],
+        "init_slate_ci95": [
+          4.89,
+          5.6
+        ],
+        "ndcg10_ci95": [
+          0.5296,
+          0.5801
+        ],
+        "wg_boot_mean": 83.67,
+        "wg_ci95": [
+          80.98,
+          86.3
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "synthetic_sudden_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  },
+  {
+    "alpha": 0.1,
+    "backbone": "seq_attn",
+    "cluster_unit": "two_stage_seed_x_user",
+    "feedback_mode": "bandit_dr",
+    "n_boot": 1000,
+    "p_value_method": "Two-sided bootstrap tail proportions; *_mc adds one tail draw and uses B+1. These are not exact randomization p-values.",
+    "paired_diff_vs_ref": {
+      "DualHead-Group-ACI": {
+        "delta_exp_act_ci95": [
+          -0.176,
+          0.047
+        ],
+        "delta_exp_act_mean": -0.064,
+        "delta_exp_all_ci95": [
+          -0.194,
+          0.074
+        ],
+        "delta_exp_all_mean": -0.061,
+        "delta_init_slate_ci95": [
+          -0.154,
+          0.095
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0032,
+          0.0015
+        ],
+        "delta_ndcg10_mean": -0.001,
+        "delta_wg_ci95": [
+          0.93,
+          7.99
+        ],
+        "delta_wg_mean": 4.31,
+        "p_boot_exp_act_mc": 0.24775224775224775,
+        "p_boot_exp_act_raw": 0.246,
+        "p_boot_exp_all_mc": 0.4015984015984016,
+        "p_boot_exp_all_raw": 0.4,
+        "p_boot_ndcg10_mc": 0.3776223776223776,
+        "p_boot_ndcg10_raw": 0.376,
+        "p_boot_wg_mc": 0.005994005994005994,
+        "p_boot_wg_raw": 0.004
+      },
+      "Group-Direct-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -0.224,
+          -0.012
+        ],
+        "delta_exp_act_mean": -0.121,
+        "delta_exp_all_ci95": [
+          -0.252,
+          0.0
+        ],
+        "delta_exp_all_mean": -0.129,
+        "delta_init_slate_ci95": [
+          -0.201,
+          0.022
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0025,
+          0.0084
+        ],
+        "delta_ndcg10_mean": 0.0028,
+        "delta_wg_ci95": [
+          1.39,
+          9.55
+        ],
+        "delta_wg_mean": 4.9,
+        "p_boot_exp_act_mc": 0.03396603396603397,
+        "p_boot_exp_act_raw": 0.032,
+        "p_boot_exp_all_mc": 0.053946053946053944,
+        "p_boot_exp_all_raw": 0.052,
+        "p_boot_ndcg10_mc": 0.34765234765234765,
+        "p_boot_ndcg10_raw": 0.346,
+        "p_boot_wg_mc": 0.003996003996003996,
+        "p_boot_wg_raw": 0.002
+      },
+      "Group-Watch-ACI": {
+        "delta_exp_act_ci95": [
+          -2.29,
+          -1.652
+        ],
+        "delta_exp_act_mean": -1.93,
+        "delta_exp_all_ci95": [
+          -2.27,
+          -1.621
+        ],
+        "delta_exp_all_mean": -1.902,
+        "delta_init_slate_ci95": [
+          -2.374,
+          -1.73
+        ],
+        "delta_ndcg10_ci95": [
+          0.1798,
+          0.1914
+        ],
+        "delta_ndcg10_mean": 0.1856,
+        "delta_wg_ci95": [
+          -1.92,
+          12.85
+        ],
+        "delta_wg_mean": 4.77,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.21178821178821178,
+        "p_boot_wg_raw": 0.21
+      }
+    },
+    "per_method": {
+      "DualHead-Group-ACI": {
+        "cov_ci95": [
+          87.74,
+          89.39
+        ],
+        "exp_act_ci95": [
+          5.83,
+          6.34
+        ],
+        "exp_all_ci95": [
+          6.03,
+          6.67
+        ],
+        "init_slate_ci95": [
+          4.69,
+          5.19
+        ],
+        "ndcg10_ci95": [
+          0.5989,
+          0.6302
+        ],
+        "wg_boot_mean": 79.8,
+        "wg_ci95": [
+          77.27,
+          82.27
+        ]
+      },
+      "Group-Direct-Watch-ACI": {
+        "cov_ci95": [
+          87.14,
+          88.79
+        ],
+        "exp_act_ci95": [
+          5.86,
+          6.5
+        ],
+        "exp_all_ci95": [
+          6.06,
+          6.83
+        ],
+        "init_slate_ci95": [
+          4.7,
+          5.36
+        ],
+        "ndcg10_ci95": [
+          0.595,
+          0.6262
+        ],
+        "wg_boot_mean": 79.22,
+        "wg_ci95": [
+          75.83,
+          82.17
+        ]
+      },
+      "Group-Watch-ACI": {
+        "cov_ci95": [
+          87.64,
+          89.03
+        ],
+        "exp_act_ci95": [
+          7.6,
+          8.28
+        ],
+        "exp_all_ci95": [
+          7.82,
+          8.5
+        ],
+        "init_slate_ci95": [
+          6.55,
+          7.28
+        ],
+        "ndcg10_ci95": [
+          0.4112,
+          0.4448
+        ],
+        "wg_boot_mean": 79.34,
+        "wg_ci95": [
+          72.83,
+          84.84
+        ]
+      },
+      "HonestSlate-V5": {
+        "cov_ci95": [
+          87.97,
+          89.58
+        ],
+        "exp_act_ci95": [
+          5.78,
+          6.31
+        ],
+        "exp_all_ci95": [
+          6.0,
+          6.62
+        ],
+        "init_slate_ci95": [
+          4.65,
+          5.18
+        ],
+        "ndcg10_ci95": [
+          0.5973,
+          0.6297
+        ],
+        "wg_boot_mean": 84.12,
+        "wg_ci95": [
+          81.06,
+          86.85
+        ]
+      }
+    },
+    "small_group_retention": "ALL non-empty groups (N_g >= 1, gc >= 1.0) retained in min_g",
+    "study_label": "audit_rerun",
+    "task_id": "synthetic_sudden_holdout",
+    "uncertainty_scope": "Fixed-trajectory paired user-cluster bootstrap; synthetic additionally resamples seeds. Marginal intervals, not simultaneous bounds."
+  }
+]

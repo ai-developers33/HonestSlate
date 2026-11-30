@@ -1,0 +1,42 @@
+{
+  "kuairec/small_matrix.csv": {
+    "size_bytes": 406155844,
+    "sha256": "6b601cd38b2600d8734b4aede309ad73d1e201fdc4bd76d4bc7d2534793d7d15"
+  },
+  "MINDsmall_train/behaviors.tsv": {
+    "size_bytes": 92019716,
+    "sha256": "a424547c8fa17c9ea4879c2110221c2b2f2709f4f7615ede0b0d8e4765158658"
+  },
+  "MINDsmall_train/news.tsv": {
+    "size_bytes": 41202121,
+    "sha256": "cd49d7da275e9c405f627d75a0de9d4ec6ad43ff8a8db5d23a447591676e09d6"
+  },
+  "jester/jester-data-1.xls": {
+    "size_bytes": 16086528,
+    "sha256": "3ca13556845030a9bfa6953e9dbaf0365380f7f7c465a4604eb876abb8ae8de0"
+  },
+  "ml-1m/ratings.dat": {
+    "size_bytes": 24594131,
+    "sha256": "506d64ca44484487c11dc2d9a28de5c54948213e6b96285e298afe28d6ea4e0f"
+  },
+  "ml-1m/users.dat": {
+    "size_bytes": 134368,
+    "sha256": "1dc3a95300cb19f7c10e027daf29b8cdf1d908dab65b5edfb45950aa389a10a3"
+  },
+  "lastfm/user_artists.dat": {
+    "size_bytes": 1296455,
+    "sha256": "001400dc3c7d2667fca6e4ea6dc6acc31a9dd28ad5cd0f74cea988c019934d3b"
+  },
+  "lastfm/user_taggedartists-timestamps.dat": {
+    "size_bytes": 5249917,
+    "sha256": "ec753318e453b15356853674b687da44d9f8c7e1215e1e0ff27aaa5f52e322bd"
+  },
+  "amazon/Video_Games.csv.gz": {
+    "size_bytes": 12801967,
+    "sha256": "a2bde5f3b945960d161538c200dd87845e6ee471b46da96410dde61613c6901c"
+  },
+  "amazon/Musical_Instruments.csv.gz": {
+    "size_bytes": 8437657,
+    "sha256": "e1cabe91651102ada04aee6836e6a890cd557386389da6ee9c3c80e8aa507260"
+  }
+}

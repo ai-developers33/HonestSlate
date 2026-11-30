@@ -1,0 +1,49 @@
+{
+  "files_scanned": 1934,
+  "decompressed_bytes_scanned": 1718310086,
+  "author_identity_matches": [],
+  "email_matches": {},
+  "scientific_source_mismatches": [],
+  "source_copy_mismatches": [],
+  "source_identity_sets": 1,
+  "completed_runs": 1835,
+  "distinct_identities": 1755,
+  "suite_counts": [
+    {
+      "suite": "main_bandit",
+      "completed": 455
+    },
+    {
+      "suite": "session",
+      "completed": 140
+    },
+    {
+      "suite": "backbones",
+      "completed": 280
+    },
+    {
+      "suite": "fresh_synthetic",
+      "completed": 120
+    },
+    {
+      "suite": "followup_synthetic",
+      "completed": 240
+    },
+    {
+      "suite": "exploratory",
+      "completed": 120
+    },
+    {
+      "suite": "matched_coverage",
+      "completed": 480
+    }
+  ],
+  "excluded": "All author/title files, old manuscripts, preserved original archives, document builders/verifiers, and historical result collections other than three required anonymous metric fixtures.",
+  "unchanged_csv_sha256": "418a2173bdf564d48950f9b47e119230ae28518625b9f2c0d5ed9f567b930b8c",
+  "regression_tests_passed": 28,
+  "relocated_summary_recomputed_runs": 455,
+  "relocated_summary_identical_point_estimate_rows": 91,
+  "relocated_summary_identical_paired_comparisons": 84,
+  "combined_csv_rows": 1835,
+  "status": "passed"
+}

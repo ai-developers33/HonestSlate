@@ -1,0 +1,19 @@
+{
+  "study": "Independent fixed-size follow-up after initial five-seed synthetic replication",
+  "planning_status": "Declared after inspecting the initial fresh five-seed study and before generating these follow-up streams; not an externally registered preregistration",
+  "reason": "The initial study showed positive point differences with broad uncertainty across independent simulated populations. Increase precision in a separate fixed-size replication, retaining the initial study in full.",
+  "algorithm": "Unchanged V5.3 audit-fix implementation and the original frozen hyperparameters",
+  "learner_seeds": [30042, 30043, 30044, 30045, 30046, 30047, 30048, 30049, 30050, 30051, 30052, 30053, 30054, 30055, 30056, 30057, 30058, 30059, 30060, 30061],
+  "generator_seeds": [31042, 31043, 31044, 31045, 31046, 31047, 31048, 31049, 31050, 31051, 31052, 31053, 31054, 31055, 31056, 31057, 31058, 31059, 31060, 31061],
+  "drift_modes": ["sudden", "gradual", "recurring"],
+  "backbone": "mf",
+  "feedback": "bandit_dr",
+  "methods": ["HonestSlate-V5", "Group-Direct-Watch-ACI", "DualHead-Group-ACI", "Group-Watch-ACI"],
+  "rounds_per_stream": 12000,
+  "total_method_runs": 240,
+  "primary_outcome": "Post-warm-up worst-group actionable-round coverage",
+  "secondary_outcomes": ["Post-warm-up all-round exposure", "Whole-stream all-round exposure", "NDCG at 10"],
+  "inference": "Paired seed-and-user bootstrap with 1000 draws, marginal 95% intervals; separate three-drift Holm families versus Group-Direct and DualHead",
+  "analysis_rule": "Do not inspect aggregate follow-up comparisons until all 240 runs complete. Do not stop early, extend the sample, change the algorithm, or select a reported version based on significance.",
+  "reporting": "Report the original five-seed study and this separate follow-up, all three drift settings, both comparators, losses and uncertainty. Do not call this new real-world evidence or pool the two cohorts opportunistically."
+}

@@ -1,0 +1,16 @@
+{
+  "rows": 156965,
+  "users": 50000,
+  "timestamp_min": "2019-11-09 00:00:19",
+  "timestamp_max": "2019-11-14 23:59:13",
+  "users_with_multiple_distinct_histories": 0,
+  "max_distinct_histories_per_user": 1,
+  "eligible_history15_users": 19302,
+  "eligible_first_timestamp_min": "2019-11-09 00:00:19",
+  "eligible_first_timestamp_max": "2019-11-14 23:49:30",
+  "eligible_users_first_seen_after_global_start": 19301,
+  "interpretation": "The official temporal contract and constant per-user histories support pre-window initialization from these histories. No MIND history leakage was established. The raw file omits individual history-click timestamps, so direct timestamp verification of every historical click is unavailable.",
+  "primary_source": "https://aclanthology.org/2020.acl-main.331.pdf",
+  "primary_source_section": "Section 3.1, page 3600",
+  "dataset_contract": "Training impression samples are from the fifth week; their click histories are constructed from the first four weeks."
+}

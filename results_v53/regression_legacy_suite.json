@@ -1,0 +1,60 @@
+{
+  "test_movielens_global_temporal_causality": {
+    "result": {
+      "status": "PASS",
+      "legacy_ml1m_burn_max_ts_minus_dev_min_ts_sec": 89073912.0,
+      "repaired_ml1m_burn_max_ts": 967588077.0,
+      "repaired_ml1m_dev_min_ts": 967588105.0,
+      "repaired_ml1m_dev_max_ts": 979346513.0,
+      "repaired_ml1m_holdout_min_ts": 979346762.0,
+      "strict_causal_ordering_verified": true
+    },
+    "status": "PASS",
+    "seconds": 19.75225447199773
+  },
+  "test_isolation_positive_and_negative_controls": {
+    "result": {
+      "status": "PASS",
+      "v4_test_false_negative_diff_on_direct_step_peek": 0.0,
+      "v51_caught_deliberate_leak_state_diffs": {
+        "leak_actionability": 37.64949,
+        "leak_warmup": 3.75712,
+        "leak_counter": 0.99001
+      },
+      "v51_clean_runs_verified": 15,
+      "v51_clean_max_state_diff": 0.0
+    },
+    "status": "PASS",
+    "seconds": 9.218368815003487
+  },
+  "test_backbone_fairness_and_equal_observed_updates": {
+    "result": {
+      "status": "PASS",
+      "min_abs_bias_update_on_ranks_5_to_23_for_Group_Watch_ACI": 0.279498
+    },
+    "status": "PASS",
+    "seconds": 0.002518440000130795
+  },
+  "test_small_group_retention_and_probe_ranking": {
+    "result": {
+      "status": "PASS",
+      "small_group_N0_count": 4,
+      "v51_retained_worst_group_pct": 0.0,
+      "v4_ge10_masked_worst_group_pct": 100.0,
+      "jester_probe_ranking_monotone_rate_pct": 100.0,
+      "jester_probe_only_ndcg10": 0.6798
+    },
+    "status": "PASS",
+    "seconds": 6.683625084006053
+  },
+  "test_bugs_b1_to_b5_and_temporal_boundary_resample": {
+    "result": {
+      "status": "PASS",
+      "temporal_boundary_cross_era_leaks": 0,
+      "adjacent_identical_impressions": 0,
+      "resampled_len": 12000
+    },
+    "status": "PASS",
+    "seconds": 0.011880498997925315
+  }
+}

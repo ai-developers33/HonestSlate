@@ -1,0 +1,51 @@
+{
+  "executions": 1835,
+  "distinct_run_keys": 1755,
+  "source_identity_sets": 1,
+  "suites": [
+    {
+      "suite": "main_bandit",
+      "planned": 455,
+      "completed": 455,
+      "summary_completed": 455
+    },
+    {
+      "suite": "session",
+      "planned": 140,
+      "completed": 140,
+      "summary_completed": 140
+    },
+    {
+      "suite": "backbones",
+      "planned": 280,
+      "completed": 280,
+      "summary_completed": 280
+    },
+    {
+      "suite": "fresh_synthetic",
+      "planned": 120,
+      "completed": 120,
+      "summary_completed": 120
+    },
+    {
+      "suite": "followup_synthetic",
+      "planned": 240,
+      "completed": 240,
+      "summary_completed": 240
+    },
+    {
+      "suite": "exploratory",
+      "planned": 120,
+      "completed": 120,
+      "summary_completed": 120
+    },
+    {
+      "suite": "matched_coverage",
+      "planned": 480,
+      "completed": 480,
+      "summary_completed": 480
+    }
+  ],
+  "errors": [],
+  "status": "passed"
+}

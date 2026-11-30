@@ -1,0 +1,276 @@
+{
+  "evidence": "saved_historical_not_rerun",
+  "holm_original_five_family": {
+    "jester_holdout": 0.604,
+    "kuairec_holdout": 0.02,
+    "mind_holdout": 0.078,
+    "ml-1m_holdout": 0.024,
+    "synthetic_sudden_holdout": 0.252
+  },
+  "holm_seven_holdout_family": {
+    "jester_holdout": 0.604,
+    "kuairec_holdout": 0.028,
+    "mind_holdout": 0.13,
+    "ml-1m_holdout": 0.036000000000000004,
+    "synthetic_gradual_holdout": 0.504,
+    "synthetic_recurring_holdout": 0.504,
+    "synthetic_sudden_holdout": 0.504
+  },
+  "interpretation": "Original main means are unchanged. Raw p-values were mislabeled Holm-adjusted; Table 8 used actionable exposure under an all-round header.",
+  "raw_bootstrap_p": {
+    "jester_holdout": 0.604,
+    "kuairec_holdout": 0.004,
+    "mind_holdout": 0.026,
+    "ml-1m_holdout": 0.006,
+    "synthetic_gradual_holdout": 0.132,
+    "synthetic_recurring_holdout": 0.17,
+    "synthetic_sudden_holdout": 0.126
+  },
+  "table8_denominator_corrections": [
+    {
+      "actionable": {
+        "exposure_denominator": "actionable_rounds",
+        "historically_reported_interval_not_validated": [
+          -11.823,
+          0.813
+        ],
+        "interval_status": "Historical bootstrap sensitivity output; exact/assumption-free confidence claim withdrawn.",
+        "outside_measured_grid_bootstrap_pct": {
+          "DualHead-Group-ACI": 0.0,
+          "Group-Direct-Watch-ACI": 34.83,
+          "Group-Watch-ACI": 0.0,
+          "HonestSlate-V4-Repaired": 0.83,
+          "HonestSlate-V5": 0.0
+        },
+        "point_cost": {
+          "DualHead-Group-ACI": 12.1,
+          "Group-Direct-Watch-ACI": 12.21,
+          "Group-Watch-ACI": 17.53,
+          "HonestSlate-V4-Repaired": 13.49,
+          "HonestSlate-V5": 12.35
+        }
+      },
+      "all_round": {
+        "exposure_denominator": "all_rounds",
+        "historically_reported_interval_not_validated": [
+          -11.864,
+          0.859
+        ],
+        "interval_status": "Historical bootstrap sensitivity output; exact/assumption-free confidence claim withdrawn.",
+        "outside_measured_grid_bootstrap_pct": {
+          "DualHead-Group-ACI": 0.0,
+          "Group-Direct-Watch-ACI": 34.83,
+          "Group-Watch-ACI": 0.0,
+          "HonestSlate-V4-Repaired": 0.83,
+          "HonestSlate-V5": 0.0
+        },
+        "point_cost": {
+          "DualHead-Group-ACI": 12.04,
+          "Group-Direct-Watch-ACI": 12.13,
+          "Group-Watch-ACI": 17.46,
+          "HonestSlate-V4-Repaired": 13.41,
+          "HonestSlate-V5": 12.32
+        }
+      },
+      "evidence": "saved_historical_not_rerun",
+      "target": "90pct",
+      "task_id": "kuairec_holdout"
+    },
+    {
+      "actionable": {
+        "exposure_denominator": "actionable_rounds",
+        "historically_reported_interval_not_validated": [
+          -0.61,
+          0.483
+        ],
+        "interval_status": "Historical bootstrap sensitivity output; exact/assumption-free confidence claim withdrawn.",
+        "outside_measured_grid_bootstrap_pct": {
+          "DualHead-Group-ACI": 0.0,
+          "Group-Direct-Watch-ACI": 0.0,
+          "Group-Watch-ACI": 0.0,
+          "HonestSlate-V4-Repaired": 0.0,
+          "HonestSlate-V5": 0.0
+        },
+        "point_cost": {
+          "DualHead-Group-ACI": 9.09,
+          "Group-Direct-Watch-ACI": 9.05,
+          "Group-Watch-ACI": 14.52,
+          "HonestSlate-V4-Repaired": 9.34,
+          "HonestSlate-V5": 8.82
+        }
+      },
+      "all_round": {
+        "exposure_denominator": "all_rounds",
+        "historically_reported_interval_not_validated": [
+          -0.602,
+          0.505
+        ],
+        "interval_status": "Historical bootstrap sensitivity output; exact/assumption-free confidence claim withdrawn.",
+        "outside_measured_grid_bootstrap_pct": {
+          "DualHead-Group-ACI": 0.0,
+          "Group-Direct-Watch-ACI": 0.0,
+          "Group-Watch-ACI": 0.0,
+          "HonestSlate-V4-Repaired": 0.0,
+          "HonestSlate-V5": 0.0
+        },
+        "point_cost": {
+          "DualHead-Group-ACI": 9.09,
+          "Group-Direct-Watch-ACI": 9.05,
+          "Group-Watch-ACI": 14.48,
+          "HonestSlate-V4-Repaired": 9.32,
+          "HonestSlate-V5": 8.81
+        }
+      },
+      "evidence": "saved_historical_not_rerun",
+      "target": "85pct",
+      "task_id": "kuairec_holdout"
+    },
+    {
+      "actionable": {
+        "exposure_denominator": "actionable_rounds",
+        "historically_reported_interval_not_validated": [
+          -10.225,
+          -0.012
+        ],
+        "interval_status": "Historical bootstrap sensitivity output; exact/assumption-free confidence claim withdrawn.",
+        "outside_measured_grid_bootstrap_pct": {
+          "DualHead-Group-ACI": 38.0,
+          "Group-Direct-Watch-ACI": 25.67,
+          "Group-Watch-ACI": 0.5,
+          "HonestSlate-V4-Repaired": 0.0,
+          "HonestSlate-V5": 0.0
+        },
+        "point_cost": {
+          "DualHead-Group-ACI": 13.93,
+          "Group-Direct-Watch-ACI": 14.18,
+          "Group-Watch-ACI": 18.52,
+          "HonestSlate-V4-Repaired": 11.95,
+          "HonestSlate-V5": 13.89
+        }
+      },
+      "all_round": {
+        "exposure_denominator": "all_rounds",
+        "historically_reported_interval_not_validated": [
+          -10.963,
+          0.084
+        ],
+        "interval_status": "Historical bootstrap sensitivity output; exact/assumption-free confidence claim withdrawn.",
+        "outside_measured_grid_bootstrap_pct": {
+          "DualHead-Group-ACI": 38.0,
+          "Group-Direct-Watch-ACI": 25.67,
+          "Group-Watch-ACI": 0.5,
+          "HonestSlate-V4-Repaired": 0.0,
+          "HonestSlate-V5": 0.0
+        },
+        "point_cost": {
+          "DualHead-Group-ACI": 13.04,
+          "Group-Direct-Watch-ACI": 13.33,
+          "Group-Watch-ACI": 17.94,
+          "HonestSlate-V4-Repaired": 11.26,
+          "HonestSlate-V5": 13.12
+        }
+      },
+      "evidence": "saved_historical_not_rerun",
+      "target": "85pct",
+      "task_id": "mind_holdout"
+    },
+    {
+      "actionable": {
+        "exposure_denominator": "actionable_rounds",
+        "historically_reported_interval_not_validated": [
+          -6.846,
+          0.068
+        ],
+        "interval_status": "Historical bootstrap sensitivity output; exact/assumption-free confidence claim withdrawn.",
+        "outside_measured_grid_bootstrap_pct": {
+          "DualHead-Group-ACI": 5.33,
+          "Group-Direct-Watch-ACI": 41.67,
+          "Group-Watch-ACI": 3.67,
+          "HonestSlate-V4-Repaired": 1.17,
+          "HonestSlate-V5": 2.5
+        },
+        "point_cost": {
+          "DualHead-Group-ACI": 17.16,
+          "Group-Direct-Watch-ACI": 18.15,
+          "Group-Watch-ACI": 17.21,
+          "HonestSlate-V4-Repaired": 16.45,
+          "HonestSlate-V5": 17.07
+        }
+      },
+      "all_round": {
+        "exposure_denominator": "all_rounds",
+        "historically_reported_interval_not_validated": [
+          -7.057,
+          0.114
+        ],
+        "interval_status": "Historical bootstrap sensitivity output; exact/assumption-free confidence claim withdrawn.",
+        "outside_measured_grid_bootstrap_pct": {
+          "DualHead-Group-ACI": 5.33,
+          "Group-Direct-Watch-ACI": 41.67,
+          "Group-Watch-ACI": 3.67,
+          "HonestSlate-V4-Repaired": 1.17,
+          "HonestSlate-V5": 2.5
+        },
+        "point_cost": {
+          "DualHead-Group-ACI": 16.97,
+          "Group-Direct-Watch-ACI": 17.86,
+          "Group-Watch-ACI": 17.12,
+          "HonestSlate-V4-Repaired": 16.29,
+          "HonestSlate-V5": 16.88
+        }
+      },
+      "evidence": "saved_historical_not_rerun",
+      "target": "85pct",
+      "task_id": "ml-1m_holdout"
+    },
+    {
+      "actionable": {
+        "exposure_denominator": "actionable_rounds",
+        "historically_reported_interval_not_validated": [
+          -1.121,
+          -0.067
+        ],
+        "interval_status": "Historical bootstrap sensitivity output; exact/assumption-free confidence claim withdrawn.",
+        "outside_measured_grid_bootstrap_pct": {
+          "DualHead-Group-ACI": 0.0,
+          "Group-Direct-Watch-ACI": 0.0,
+          "Group-Watch-ACI": 0.0,
+          "HonestSlate-V4-Repaired": 0.0,
+          "HonestSlate-V5": 0.0
+        },
+        "point_cost": {
+          "DualHead-Group-ACI": 11.9,
+          "Group-Direct-Watch-ACI": 12.32,
+          "Group-Watch-ACI": 13.3,
+          "HonestSlate-V4-Repaired": 11.92,
+          "HonestSlate-V5": 11.7
+        }
+      },
+      "all_round": {
+        "exposure_denominator": "all_rounds",
+        "historically_reported_interval_not_validated": [
+          -1.024,
+          0.045
+        ],
+        "interval_status": "Historical bootstrap sensitivity output; exact/assumption-free confidence claim withdrawn.",
+        "outside_measured_grid_bootstrap_pct": {
+          "DualHead-Group-ACI": 0.0,
+          "Group-Direct-Watch-ACI": 0.0,
+          "Group-Watch-ACI": 0.0,
+          "HonestSlate-V4-Repaired": 0.0,
+          "HonestSlate-V5": 0.0
+        },
+        "point_cost": {
+          "DualHead-Group-ACI": 11.85,
+          "Group-Direct-Watch-ACI": 12.2,
+          "Group-Watch-ACI": 13.27,
+          "HonestSlate-V4-Repaired": 11.93,
+          "HonestSlate-V5": 11.66
+        }
+      },
+      "evidence": "saved_historical_not_rerun",
+      "target": "90pct",
+      "task_id": "jester_dev"
+    }
+  ]
+}

@@ -1,0 +1,5655 @@
+{
+  "coverage_certificates_artifact": "results_v53/exploratory/coverage_certificates.json",
+  "holm_families": [],
+  "limitations": [
+    "Previously evaluated real-data holdouts remain audit reruns, not newly untouched confirmation.",
+    "Bootstrap intervals condition on recorded adaptive trajectories; they do not rerun learning under every resampled user sequence.",
+    "Intervals are marginal. Holm corrections apply to the explicitly listed separate test families."
+  ],
+  "matched_coverage": [],
+  "metric_definitions": {
+    "coverage_pct": "Legacy alias; consult core metric_metadata. Initial calibrated and final served coverage are exported separately.",
+    "ndcg10": "Post-warmup ranking metric conditional on actionable rounds.",
+    "total_exposure_actionable": "Post-warmup mean exposure conditional on actionable rounds.",
+    "total_exposure_all_rounds": "Post-warmup mean exposure including non-actionable rounds; whole-stream exposure is separate."
+  },
+  "paired_comparisons": [
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.435,
+          -0.136
+        ],
+        "delta_exp_act_mean": -0.283,
+        "delta_exp_all_ci95": [
+          -0.415,
+          -0.139
+        ],
+        "delta_exp_all_mean": -0.275,
+        "delta_init_slate_ci95": [
+          -0.454,
+          -0.147
+        ],
+        "delta_ndcg10_ci95": [
+          0.0407,
+          0.0556
+        ],
+        "delta_ndcg10_mean": 0.0482,
+        "delta_wg_ci95": [
+          -2.41,
+          4.5
+        ],
+        "delta_wg_mean": 1.05,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.5354645354645354,
+        "p_boot_wg_raw": 0.534
+      },
+      "comparator": "Group-Direct-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.5354645354645354,
+      "p_wg_raw_empirical_tail": 0.534,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.13333333333333375,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.10666666666666735,
+        "cal_err_pct": 0.04942965779467556,
+        "cal_only_coverage_pct": 0.0,
+        "coverage_pct": 0.13307984790874627,
+        "empty_slate_pct": -0.3802281368821293,
+        "expected_probe_rate_postwarm_pct": 0.14336738033022378,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.11469390426417725,
+        "exposure_postwarm_all_rounds": -0.2735000000000003,
+        "exposure_whole_stream_all_rounds": -0.6930666666666667,
+        "final_served_coverage_pct": 0.13307984790874627,
+        "initial_calibrated_coverage_pct": 0.0,
+        "initial_slate_size": -0.29106463878327027,
+        "latency_median_us": 170.72199989343062,
+        "latency_p95_us": 219.26096866081932,
+        "min_group_N": 0,
+        "ndcg10": 0.04826607997541138,
+        "ndcg24": 0.03317707460620911,
+        "ndcg_displayed_v4": 0.035170939582231275,
+        "net_utility": 0.04639733840304183,
+        "probe_count_postwarm": 1.5999999999999943,
+        "probe_count_warmup": 0.0,
+        "probe_count_whole_stream": 1.5999999999999943,
+        "probe_only_ndcg10": 0.04355273991725661,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.9239629152439051,
+        "slate_size": -0.28155893536121646,
+        "telescoping_identity_err": 0.0,
+        "total_exposure_actionable": -0.28155893536121646,
+        "total_exposure_all_rounds": -0.2735000000000003,
+        "uncond_hit_pct": 0.11666666666666003,
+        "warmup_mean_exposure": -2.3713333333333324,
+        "worst_group_ge10_pct": 1.2840602409385866,
+        "worst_group_pct": 1.2840602409385866
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.132,
+          0.133
+        ],
+        "delta_exp_act_mean": -0.003,
+        "delta_exp_all_ci95": [
+          -0.127,
+          0.129
+        ],
+        "delta_exp_all_mean": 0.002,
+        "delta_init_slate_ci95": [
+          -0.13,
+          0.124
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0022,
+          0.0008
+        ],
+        "delta_ndcg10_mean": -0.0006,
+        "delta_wg_ci95": [
+          0.29,
+          10.41
+        ],
+        "delta_wg_mean": 5.4,
+        "p_boot_exp_act_mc": 0.9410589410589411,
+        "p_boot_exp_act_raw": 0.94,
+        "p_boot_exp_all_mc": 0.9630369630369631,
+        "p_boot_exp_all_raw": 0.962,
+        "p_boot_ndcg10_mc": 0.4355644355644356,
+        "p_boot_ndcg10_raw": 0.434,
+        "p_boot_wg_mc": 0.03996003996003996,
+        "p_boot_wg_raw": 0.038
+      },
+      "comparator": "DualHead-Group-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.9410589410589411,
+      "p_exp_act_raw_empirical_tail": 0.94,
+      "p_exp_all_raw": 0.9630369630369631,
+      "p_exp_all_raw_empirical_tail": 0.962,
+      "p_ndcg10_raw": 0.4355644355644356,
+      "p_ndcg10_raw_empirical_tail": 0.434,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.03996003996003996,
+      "p_wg_raw_empirical_tail": 0.038,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.13333333333333375,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.10666666666666735,
+        "cal_err_pct": 0.2015209125475308,
+        "cal_only_coverage_pct": 0.3992395437262246,
+        "coverage_pct": 0.4752851711026551,
+        "empty_slate_pct": -1.2357414448669202,
+        "expected_probe_rate_postwarm_pct": 0.14336738033022378,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.11469390426417725,
+        "exposure_postwarm_all_rounds": 0.0031666666666652077,
+        "exposure_whole_stream_all_rounds": 0.014533333333334397,
+        "final_served_coverage_pct": 0.4752851711026551,
+        "initial_calibrated_coverage_pct": 0.3992395437262246,
+        "initial_slate_size": -0.0011406844106467418,
+        "latency_median_us": 32.56939889979549,
+        "latency_p95_us": -27.707158587872982,
+        "min_group_N": 0,
+        "ndcg10": -0.0006206707638031772,
+        "ndcg24": -0.00041327208677455207,
+        "ndcg_displayed_v4": 0.00019024356847208157,
+        "net_utility": -0.010722433460075953,
+        "probe_count_postwarm": 1.5999999999999943,
+        "probe_count_warmup": 0.0,
+        "probe_count_whole_stream": 1.5999999999999943,
+        "probe_only_ndcg10": 0.007298154617294106,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.10362243781825597,
+        "slate_size": -0.002281368821291707,
+        "telescoping_identity_err": 0.0,
+        "total_exposure_actionable": -0.002281368821291707,
+        "total_exposure_all_rounds": 0.0031666666666652077,
+        "uncond_hit_pct": 0.4166666666666572,
+        "warmup_mean_exposure": 0.060000000000002274,
+        "worst_group_ge10_pct": 5.797407543163203,
+        "worst_group_pct": 5.797407543163203
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -1.228,
+          -0.843
+        ],
+        "delta_exp_act_mean": -1.038,
+        "delta_exp_all_ci95": [
+          -1.284,
+          -0.919
+        ],
+        "delta_exp_all_mean": -1.102,
+        "delta_init_slate_ci95": [
+          -1.298,
+          -0.904
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0006,
+          0.0161
+        ],
+        "delta_ndcg10_mean": 0.0076,
+        "delta_wg_ci95": [
+          -2.74,
+          5.39
+        ],
+        "delta_wg_mean": 1.29,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.07192807192807193,
+        "p_boot_ndcg10_raw": 0.07,
+        "p_boot_wg_mc": 0.5694305694305695,
+        "p_boot_wg_raw": 0.568
+      },
+      "comparator": "Group-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.07192807192807193,
+      "p_ndcg10_raw_empirical_tail": 0.07,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.5694305694305695,
+      "p_wg_raw_empirical_tail": 0.568,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.13333333333333375,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.10666666666666735,
+        "cal_err_pct": -0.24714828897337782,
+        "cal_only_coverage_pct": 0.24714828897337782,
+        "coverage_pct": 0.36121673003800936,
+        "empty_slate_pct": -0.7224334600760457,
+        "expected_probe_rate_postwarm_pct": 0.14336738033022378,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.11469390426417725,
+        "exposure_postwarm_all_rounds": -1.1039999999999992,
+        "exposure_whole_stream_all_rounds": -1.7312000000000012,
+        "final_served_coverage_pct": 0.36121673003800936,
+        "initial_calibrated_coverage_pct": 0.24714828897337782,
+        "initial_slate_size": -1.1039923954372632,
+        "latency_median_us": 131.45769844413735,
+        "latency_p95_us": 191.76258909283206,
+        "min_group_N": 0,
+        "ndcg10": 0.007685883397765547,
+        "ndcg24": 0.004199682536833227,
+        "ndcg_displayed_v4": -0.0031607070493073763,
+        "net_utility": -0.011083650190113925,
+        "probe_count_postwarm": 1.5999999999999943,
+        "probe_count_warmup": 0.0,
+        "probe_count_whole_stream": 1.5999999999999943,
+        "probe_only_ndcg10": 0.0050000980806619855,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.6924746543066451,
+        "slate_size": -1.0406844106463868,
+        "telescoping_identity_err": 0.0,
+        "total_exposure_actionable": -1.0406844106463868,
+        "total_exposure_all_rounds": -1.1039999999999992,
+        "uncond_hit_pct": 0.31666666666664867,
+        "warmup_mean_exposure": -4.239999999999998,
+        "worst_group_ge10_pct": 1.3886813010759056,
+        "worst_group_pct": 1.3886813010759056
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.72,
+          -0.439
+        ],
+        "delta_exp_act_mean": -0.58,
+        "delta_exp_all_ci95": [
+          -0.636,
+          -0.384
+        ],
+        "delta_exp_all_mean": -0.509,
+        "delta_init_slate_ci95": [
+          -0.805,
+          -0.53
+        ],
+        "delta_ndcg10_ci95": [
+          0.0403,
+          0.0552
+        ],
+        "delta_ndcg10_mean": 0.0477,
+        "delta_wg_ci95": [
+          -3.1,
+          4.05
+        ],
+        "delta_wg_mean": -0.02,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.961038961038961,
+        "p_boot_wg_raw": 0.96
+      },
+      "comparator": "Group-Direct-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.961038961038961,
+      "p_wg_raw_empirical_tail": 0.96,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.0,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.0,
+        "cal_err_pct": 0.41064638783269636,
+        "cal_only_coverage_pct": -0.4562737642585546,
+        "coverage_pct": -0.4562737642585546,
+        "empty_slate_pct": 0.01901140684410646,
+        "expected_probe_rate_postwarm_pct": 0.0,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.0,
+        "exposure_postwarm_all_rounds": -0.5054999999999996,
+        "exposure_whole_stream_all_rounds": -0.6950666666666656,
+        "final_served_coverage_pct": 0.0,
+        "initial_calibrated_coverage_pct": -0.4562737642585546,
+        "initial_slate_size": -0.6661596958174911,
+        "latency_median_us": 97.04280164442025,
+        "latency_p95_us": 188.27211373718464,
+        "min_group_N": 0,
+        "ndcg10": 0.04761966346778185,
+        "ndcg24": 0.03264984617957717,
+        "ndcg_displayed_v4": 0.028932246390316663,
+        "net_utility": 0.007157794676805995,
+        "probe_count_postwarm": 0,
+        "probe_count_warmup": 0,
+        "probe_count_whole_stream": 0,
+        "probe_only_ndcg10": 0.04761966346778185,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.9277858302585482,
+        "slate_size": -0.5766159695817485,
+        "telescoping_identity_err": 2.4190718872496573e-16,
+        "total_exposure_actionable": -0.5766159695817485,
+        "total_exposure_all_rounds": -0.5054999999999996,
+        "uncond_hit_pct": -0.3999999999999915,
+        "warmup_mean_exposure": -1.4533333333333331,
+        "worst_group_ge10_pct": 0.25974025974025494,
+        "worst_group_pct": 0.25974025974025494
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.294,
+          -0.098
+        ],
+        "delta_exp_act_mean": -0.196,
+        "delta_exp_all_ci95": [
+          -0.259,
+          -0.085
+        ],
+        "delta_exp_all_mean": -0.172,
+        "delta_init_slate_ci95": [
+          -0.311,
+          -0.103
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0025,
+          0.0008
+        ],
+        "delta_ndcg10_mean": -0.0009,
+        "delta_wg_ci95": [
+          -2.17,
+          2.55
+        ],
+        "delta_wg_mean": -0.01,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.3076923076923077,
+        "p_boot_ndcg10_raw": 0.306,
+        "p_boot_wg_mc": 0.9250749250749251,
+        "p_boot_wg_raw": 0.924
+      },
+      "comparator": "DualHead-Group-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.3076923076923077,
+      "p_ndcg10_raw_empirical_tail": 0.306,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.9250749250749251,
+      "p_wg_raw_empirical_tail": 0.924,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.0,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.0,
+        "cal_err_pct": 0.11406844106463726,
+        "cal_only_coverage_pct": -0.11406844106463154,
+        "coverage_pct": -0.11406844106463154,
+        "empty_slate_pct": -0.03802281368821293,
+        "expected_probe_rate_postwarm_pct": 0.0,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.0,
+        "exposure_postwarm_all_rounds": -0.17300000000000004,
+        "exposure_whole_stream_all_rounds": -0.06759999999999877,
+        "final_served_coverage_pct": 0.0,
+        "initial_calibrated_coverage_pct": -0.11406844106463154,
+        "initial_slate_size": -0.21064638783269984,
+        "latency_median_us": 23.668999347137287,
+        "latency_p95_us": 5.698689492419362,
+        "min_group_N": 0,
+        "ndcg10": -0.0008881645758857526,
+        "ndcg24": -0.0007412436116046583,
+        "ndcg_displayed_v4": -0.005233100438108096,
+        "net_utility": -0.029486692015209037,
+        "probe_count_postwarm": 0,
+        "probe_count_warmup": 0,
+        "probe_count_whole_stream": 0,
+        "probe_only_ndcg10": -0.0008881645758857526,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.03294257501033471,
+        "slate_size": -0.19733840304182593,
+        "telescoping_identity_err": 6.019490461639519e-17,
+        "total_exposure_actionable": -0.19733840304182593,
+        "total_exposure_all_rounds": -0.17300000000000004,
+        "uncond_hit_pct": -0.09999999999999432,
+        "warmup_mean_exposure": 0.3539999999999992,
+        "worst_group_ge10_pct": 0.0,
+        "worst_group_pct": 0.0
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -1.232,
+          -0.888
+        ],
+        "delta_exp_act_mean": -1.063,
+        "delta_exp_all_ci95": [
+          -1.083,
+          -0.78
+        ],
+        "delta_exp_all_mean": -0.932,
+        "delta_init_slate_ci95": [
+          -1.207,
+          -0.857
+        ],
+        "delta_ndcg10_ci95": [
+          0.0005,
+          0.0173
+        ],
+        "delta_ndcg10_mean": 0.0087,
+        "delta_wg_ci95": [
+          -3.67,
+          3.46
+        ],
+        "delta_wg_mean": 0.08,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.04195804195804196,
+        "p_boot_ndcg10_raw": 0.04,
+        "p_boot_wg_mc": 0.9250749250749251,
+        "p_boot_wg_raw": 0.924
+      },
+      "comparator": "Group-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.04195804195804196,
+      "p_ndcg10_raw_empirical_tail": 0.04,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.9250749250749251,
+      "p_wg_raw_empirical_tail": 0.924,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.0,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.0,
+        "cal_err_pct": -0.11406844106463998,
+        "cal_only_coverage_pct": 0.11406844106464575,
+        "coverage_pct": 0.11406844106464575,
+        "empty_slate_pct": -0.03802281368821293,
+        "expected_probe_rate_postwarm_pct": 0.0,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.0,
+        "exposure_postwarm_all_rounds": -0.9336666666666655,
+        "exposure_whole_stream_all_rounds": -1.597999999999999,
+        "final_served_coverage_pct": 0.0,
+        "initial_calibrated_coverage_pct": 0.11406844106464575,
+        "initial_slate_size": -1.0351711026615966,
+        "latency_median_us": 107.1719998435583,
+        "latency_p95_us": 184.86492037482097,
+        "min_group_N": 0,
+        "ndcg10": 0.0086731569039597,
+        "ndcg24": 0.005174158766912629,
+        "ndcg_displayed_v4": -0.0024627885892828383,
+        "net_utility": -0.010057034220532168,
+        "probe_count_postwarm": 0,
+        "probe_count_warmup": 0,
+        "probe_count_whole_stream": 0,
+        "probe_only_ndcg10": 0.0086731569039597,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.7883837257206796,
+        "slate_size": -1.0650190114068447,
+        "telescoping_identity_err": 3.415670524198333e-16,
+        "total_exposure_actionable": -1.0650190114068447,
+        "total_exposure_all_rounds": -0.9336666666666655,
+        "uncond_hit_pct": 0.09999999999999432,
+        "warmup_mean_exposure": -4.255333333333333,
+        "worst_group_ge10_pct": -0.25974025974026915,
+        "worst_group_pct": -0.25974025974026915
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.448,
+          -0.117
+        ],
+        "delta_exp_act_mean": -0.288,
+        "delta_exp_all_ci95": [
+          -0.432,
+          -0.099
+        ],
+        "delta_exp_all_mean": -0.273,
+        "delta_init_slate_ci95": [
+          -0.456,
+          -0.109
+        ],
+        "delta_ndcg10_ci95": [
+          0.0307,
+          0.0421
+        ],
+        "delta_ndcg10_mean": 0.0364,
+        "delta_wg_ci95": [
+          -5.85,
+          2.52
+        ],
+        "delta_wg_mean": -1.92,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.003996003996003996,
+        "p_boot_exp_all_raw": 0.002,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.3336663336663337,
+        "p_boot_wg_raw": 0.332
+      },
+      "comparator": "Group-Direct-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.003996003996003996,
+      "p_exp_all_raw_empirical_tail": 0.002,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.3336663336663337,
+      "p_wg_raw_empirical_tail": 0.332,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": -0.018050541516244856,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": -0.014450867052023142,
+        "cal_err_pct": 0.3591682419659721,
+        "cal_only_coverage_pct": -0.3969754253308224,
+        "coverage_pct": -0.35916824196597474,
+        "empty_slate_pct": -0.5860113421550095,
+        "expected_probe_rate_postwarm_pct": 0.19452023342188518,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.15572862617879224,
+        "exposure_postwarm_all_rounds": -0.27093862815884684,
+        "exposure_whole_stream_all_rounds": -0.5523121387283236,
+        "final_served_coverage_pct": -0.35916824196597474,
+        "initial_calibrated_coverage_pct": -0.3969754253308224,
+        "initial_slate_size": -0.28449905482041515,
+        "latency_median_us": 148.0000966694206,
+        "latency_p95_us": 246.07543193269518,
+        "min_group_N": 0,
+        "ndcg10": 0.03656836923126516,
+        "ndcg24": 0.02346041127308418,
+        "ndcg_displayed_v4": 0.023531733411642997,
+        "net_utility": 0.028998109640831826,
+        "probe_count_postwarm": -0.20000000000000284,
+        "probe_count_warmup": 0.0,
+        "probe_count_whole_stream": -0.20000000000001705,
+        "probe_only_ndcg10": 0.035495266418777205,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 1.0939716028795932,
+        "slate_size": -0.285066162570887,
+        "telescoping_identity_err": 0.0,
+        "total_exposure_actionable": -0.285066162570887,
+        "total_exposure_all_rounds": -0.27093862815884684,
+        "uncond_hit_pct": -0.34296028880866913,
+        "warmup_mean_exposure": -1.6818840579710148,
+        "worst_group_ge10_pct": -1.6613736213144676,
+        "worst_group_pct": -1.6613736213144676
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          0.161,
+          0.479
+        ],
+        "delta_exp_act_mean": 0.321,
+        "delta_exp_all_ci95": [
+          0.212,
+          0.525
+        ],
+        "delta_exp_all_mean": 0.368,
+        "delta_init_slate_ci95": [
+          0.205,
+          0.537
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0021,
+          0.002
+        ],
+        "delta_ndcg10_mean": -0.0001,
+        "delta_wg_ci95": [
+          -4.58,
+          3.94
+        ],
+        "delta_wg_mean": -0.41,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.9210789210789211,
+        "p_boot_ndcg10_raw": 0.92,
+        "p_boot_wg_mc": 0.8611388611388612,
+        "p_boot_wg_raw": 0.86
+      },
+      "comparator": "DualHead-Group-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.9210789210789211,
+      "p_ndcg10_raw_empirical_tail": 0.92,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.8611388611388612,
+      "p_wg_raw_empirical_tail": 0.86,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": -0.018050541516244856,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": -0.014450867052023142,
+        "cal_err_pct": 0.3402646502835496,
+        "cal_only_coverage_pct": -0.41587901701323915,
+        "coverage_pct": -0.340264650283558,
+        "empty_slate_pct": -0.718336483931947,
+        "expected_probe_rate_postwarm_pct": 0.19452023342188518,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.15572862617879224,
+        "exposure_postwarm_all_rounds": 0.37093862815884293,
+        "exposure_whole_stream_all_rounds": 0.49421965317919003,
+        "final_served_coverage_pct": -0.340264650283558,
+        "initial_calibrated_coverage_pct": -0.41587901701323915,
+        "initial_slate_size": 0.37769376181474534,
+        "latency_median_us": 60.18429630785249,
+        "latency_p95_us": 65.50255937327182,
+        "min_group_N": 0,
+        "ndcg10": -7.708649813115143e-05,
+        "ndcg24": -0.0005216002257314445,
+        "ndcg_displayed_v4": 0.0017069282422507714,
+        "net_utility": -0.00887523629489606,
+        "probe_count_postwarm": -0.20000000000000284,
+        "probe_count_warmup": 0.0,
+        "probe_count_whole_stream": -0.20000000000001705,
+        "probe_only_ndcg10": -0.004263887682280254,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.2923199582399434,
+        "slate_size": 0.32495274102079463,
+        "telescoping_identity_err": 0.0,
+        "total_exposure_actionable": 0.32495274102079463,
+        "total_exposure_all_rounds": 0.37093862815884293,
+        "uncond_hit_pct": -0.3249097472924234,
+        "warmup_mean_exposure": 0.9891304347826058,
+        "worst_group_ge10_pct": -0.21315640339281572,
+        "worst_group_pct": -0.21315640339281572
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.84,
+          -0.482
+        ],
+        "delta_exp_act_mean": -0.663,
+        "delta_exp_all_ci95": [
+          -0.838,
+          -0.475
+        ],
+        "delta_exp_all_mean": -0.657,
+        "delta_init_slate_ci95": [
+          -0.879,
+          -0.497
+        ],
+        "delta_ndcg10_ci95": [
+          0.011,
+          0.0219
+        ],
+        "delta_ndcg10_mean": 0.0164,
+        "delta_wg_ci95": [
+          -6.07,
+          1.95
+        ],
+        "delta_wg_mean": -2.03,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.3096903096903097,
+        "p_boot_wg_raw": 0.308
+      },
+      "comparator": "Group-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.3096903096903097,
+      "p_wg_raw_empirical_tail": 0.308,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": -0.018050541516244856,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": -0.014450867052023142,
+        "cal_err_pct": 1.0850661625708882,
+        "cal_only_coverage_pct": -1.2854442344045367,
+        "coverage_pct": -1.3043478260869534,
+        "empty_slate_pct": -0.3213610586011342,
+        "expected_probe_rate_postwarm_pct": 0.19452023342188518,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.15572862617879224,
+        "exposure_postwarm_all_rounds": -0.655776173285199,
+        "exposure_whole_stream_all_rounds": -1.0250000000000004,
+        "final_served_coverage_pct": -1.3043478260869534,
+        "initial_calibrated_coverage_pct": -1.2854442344045367,
+        "initial_slate_size": -0.6848771266540634,
+        "latency_median_us": 150.17649857327342,
+        "latency_p95_us": 249.04897072701715,
+        "min_group_N": 0,
+        "ndcg10": 0.016552127904572445,
+        "ndcg24": 0.009757604234861161,
+        "ndcg_displayed_v4": 0.0024450926861921407,
+        "net_utility": -0.01214555765595482,
+        "probe_count_postwarm": -0.20000000000000284,
+        "probe_count_warmup": 0.0,
+        "probe_count_whole_stream": -0.20000000000001705,
+        "probe_only_ndcg10": 0.022805614263681717,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.8144357720237174,
+        "slate_size": -0.6606805293005671,
+        "telescoping_identity_err": 0.0,
+        "total_exposure_actionable": -0.6606805293005671,
+        "total_exposure_all_rounds": -0.655776173285199,
+        "uncond_hit_pct": -1.2454873646209421,
+        "warmup_mean_exposure": -2.507246376811594,
+        "worst_group_ge10_pct": -1.9748265887083107,
+        "worst_group_pct": -1.9748265887083107
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -1.133,
+          -0.832
+        ],
+        "delta_exp_act_mean": -0.976,
+        "delta_exp_all_ci95": [
+          -1.083,
+          -0.792
+        ],
+        "delta_exp_all_mean": -0.932,
+        "delta_init_slate_ci95": [
+          -1.122,
+          -0.804
+        ],
+        "delta_ndcg10_ci95": [
+          0.0314,
+          0.0427
+        ],
+        "delta_ndcg10_mean": 0.0368,
+        "delta_wg_ci95": [
+          -3.01,
+          2.28
+        ],
+        "delta_wg_mean": -0.19,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.929070929070929,
+        "p_boot_wg_raw": 0.928
+      },
+      "comparator": "Group-Direct-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.929070929070929,
+      "p_wg_raw_empirical_tail": 0.928,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.0,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.0,
+        "cal_err_pct": 0.0,
+        "cal_only_coverage_pct": 0.0,
+        "coverage_pct": 0.0,
+        "empty_slate_pct": -0.09451795841209831,
+        "expected_probe_rate_postwarm_pct": 0.0,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.0,
+        "exposure_postwarm_all_rounds": -0.9292418772563185,
+        "exposure_whole_stream_all_rounds": -1.0140173410404625,
+        "final_served_coverage_pct": 0.0,
+        "initial_calibrated_coverage_pct": 0.0,
+        "initial_slate_size": -0.9533081285444229,
+        "latency_median_us": 169.98980063362978,
+        "latency_p95_us": 226.49255217402236,
+        "min_group_N": 0,
+        "ndcg10": 0.03695620867541699,
+        "ndcg24": 0.023128077942060288,
+        "ndcg_displayed_v4": 0.019894443382433458,
+        "net_utility": 0.032778827977316016,
+        "probe_count_postwarm": 0,
+        "probe_count_warmup": 0,
+        "probe_count_whole_stream": 0,
+        "probe_only_ndcg10": 0.03695620867541699,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 1.234669083574543,
+        "slate_size": -0.9731568998109648,
+        "telescoping_identity_err": 4.08527378592538e-17,
+        "total_exposure_actionable": -0.9731568998109648,
+        "total_exposure_all_rounds": -0.9292418772563185,
+        "uncond_hit_pct": 0.0,
+        "warmup_mean_exposure": -1.3543478260869577,
+        "worst_group_ge10_pct": 0.054482339122415624,
+        "worst_group_pct": 0.054482339122415624
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.351,
+          -0.188
+        ],
+        "delta_exp_act_mean": -0.267,
+        "delta_exp_all_ci95": [
+          -0.334,
+          -0.18
+        ],
+        "delta_exp_all_mean": -0.255,
+        "delta_init_slate_ci95": [
+          -0.344,
+          -0.161
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0019,
+          0.0019
+        ],
+        "delta_ndcg10_mean": -0.0001,
+        "delta_wg_ci95": [
+          -2.12,
+          1.6
+        ],
+        "delta_wg_mean": -0.19,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.9530469530469531,
+        "p_boot_ndcg10_raw": 0.952,
+        "p_boot_wg_mc": 0.8591408591408591,
+        "p_boot_wg_raw": 0.858
+      },
+      "comparator": "DualHead-Group-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.9530469530469531,
+      "p_ndcg10_raw_empirical_tail": 0.952,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.8591408591408591,
+      "p_wg_raw_empirical_tail": 0.858,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.0,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.0,
+        "cal_err_pct": 0.11342155009452315,
+        "cal_only_coverage_pct": -0.1134215500945146,
+        "coverage_pct": -0.1134215500945146,
+        "empty_slate_pct": -0.07561436672967864,
+        "expected_probe_rate_postwarm_pct": 0.0,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.0,
+        "exposure_postwarm_all_rounds": -0.2550541516245488,
+        "exposure_whole_stream_all_rounds": -0.1101156069364162,
+        "final_served_coverage_pct": 0.0,
+        "initial_calibrated_coverage_pct": -0.1134215500945146,
+        "initial_slate_size": -0.24877126654064163,
+        "latency_median_us": 29.20110200648196,
+        "latency_p95_us": 10.22384887619404,
+        "min_group_N": 0,
+        "ndcg10": -5.533874656055149e-05,
+        "ndcg24": -0.0004953924121101627,
+        "ndcg_displayed_v4": -0.0026871027640814615,
+        "net_utility": -0.009706994328922303,
+        "probe_count_postwarm": 0,
+        "probe_count_warmup": 0,
+        "probe_count_whole_stream": 0,
+        "probe_only_ndcg10": -5.533874656055149e-05,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.0336087685844646,
+        "slate_size": -0.26710775047259006,
+        "telescoping_identity_err": 2.5326962749261374e-17,
+        "total_exposure_actionable": -0.26710775047259006,
+        "total_exposure_all_rounds": -0.2550541516245488,
+        "uncond_hit_pct": -0.10830324909747446,
+        "warmup_mean_exposure": 0.47173913043478066,
+        "worst_group_ge10_pct": 0.12013381995134864,
+        "worst_group_pct": 0.12013381995134864
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.951,
+          -0.658
+        ],
+        "delta_exp_act_mean": -0.806,
+        "delta_exp_all_ci95": [
+          -0.913,
+          -0.626
+        ],
+        "delta_exp_all_mean": -0.77,
+        "delta_init_slate_ci95": [
+          -0.91,
+          -0.603
+        ],
+        "delta_ndcg10_ci95": [
+          0.0126,
+          0.024
+        ],
+        "delta_ndcg10_mean": 0.0183,
+        "delta_wg_ci95": [
+          -3.1,
+          2.6
+        ],
+        "delta_wg_mean": -0.18,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.9070929070929071,
+        "p_boot_wg_raw": 0.906
+      },
+      "comparator": "Group-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.9070929070929071,
+      "p_wg_raw_empirical_tail": 0.906,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.0,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.0,
+        "cal_err_pct": 0.07561436672968114,
+        "cal_only_coverage_pct": -0.07561436672968114,
+        "coverage_pct": -0.07561436672968114,
+        "empty_slate_pct": -0.09451795841209831,
+        "expected_probe_rate_postwarm_pct": 0.0,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.0,
+        "exposure_postwarm_all_rounds": -0.7676895306859208,
+        "exposure_whole_stream_all_rounds": -1.103468208092485,
+        "final_served_coverage_pct": 0.0,
+        "initial_calibrated_coverage_pct": -0.07561436672968114,
+        "initial_slate_size": -0.7519848771266524,
+        "latency_median_us": 183.87550007901154,
+        "latency_p95_us": 218.81787019083282,
+        "min_group_N": 0,
+        "ndcg10": 0.018362746276881947,
+        "ndcg24": 0.011333888387566327,
+        "ndcg_displayed_v4": 0.0075641295426998045,
+        "net_utility": 0.019782608695652293,
+        "probe_count_postwarm": 0,
+        "probe_count_warmup": 0,
+        "probe_count_whole_stream": 0,
+        "probe_only_ndcg10": 0.018362746276881947,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.6332443735728539,
+        "slate_size": -0.8039697542533073,
+        "telescoping_identity_err": 7.771561172376095e-17,
+        "total_exposure_actionable": -0.8039697542533073,
+        "total_exposure_all_rounds": -0.7676895306859208,
+        "uncond_hit_pct": -0.07220216606498298,
+        "warmup_mean_exposure": -2.4514492753623216,
+        "worst_group_ge10_pct": 0.21871591576476135,
+        "worst_group_pct": 0.21871591576476135
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -1.059,
+          -0.886
+        ],
+        "delta_exp_act_mean": -0.977,
+        "delta_exp_all_ci95": [
+          -1.014,
+          -0.849
+        ],
+        "delta_exp_all_mean": -0.933,
+        "delta_init_slate_ci95": [
+          -1.017,
+          -0.84
+        ],
+        "delta_ndcg10_ci95": [
+          0.0753,
+          0.0853
+        ],
+        "delta_ndcg10_mean": 0.0803,
+        "delta_wg_ci95": [
+          10.91,
+          33.33
+        ],
+        "delta_wg_mean": 21.57,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.001998001998001998,
+        "p_boot_wg_raw": 0.0
+      },
+      "comparator": "Group-Direct-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.001998001998001998,
+      "p_wg_raw_empirical_tail": 0.0,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": -0.2053036783575708,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": -0.16427104722792585,
+        "cal_err_pct": -0.47407407407406765,
+        "cal_only_coverage_pct": 0.9066666666666663,
+        "coverage_pct": 0.8177777777777635,
+        "empty_slate_pct": 0.24296296296296283,
+        "expected_probe_rate_postwarm_pct": -0.26325031178371816,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": -0.21063628643063836,
+        "exposure_postwarm_all_rounds": -0.931052181351582,
+        "exposure_whole_stream_all_rounds": -1.0185489390828195,
+        "final_served_coverage_pct": 0.8177777777777635,
+        "initial_calibrated_coverage_pct": 0.9066666666666663,
+        "initial_slate_size": -0.9308444444444444,
+        "latency_median_us": 118.00290085375309,
+        "latency_p95_us": 253.73044991283678,
+        "min_group_N": 0,
+        "ndcg10": 0.0804811367367631,
+        "ndcg24": 0.052916278066274525,
+        "ndcg_displayed_v4": 0.059132622705010296,
+        "net_utility": 0.12483555555555559,
+        "probe_count_postwarm": -9.600000000000023,
+        "probe_count_warmup": 0.0,
+        "probe_count_whole_stream": -9.600000000000023,
+        "probe_only_ndcg10": 0.06651846993121235,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 3.4781355999796943,
+        "slate_size": -0.9749333333333343,
+        "telescoping_identity_err": 0.0,
+        "total_exposure_actionable": -0.9749333333333343,
+        "total_exposure_all_rounds": -0.931052181351582,
+        "uncond_hit_pct": 0.5902480752780193,
+        "warmup_mean_exposure": -1.368835616438357,
+        "worst_group_ge10_pct": 21.81818181818182,
+        "worst_group_pct": 21.81818181818182
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.09,
+          0.034
+        ],
+        "delta_exp_act_mean": -0.03,
+        "delta_exp_all_ci95": [
+          -0.309,
+          -0.171
+        ],
+        "delta_exp_all_mean": -0.24,
+        "delta_init_slate_ci95": [
+          0.023,
+          0.149
+        ],
+        "delta_ndcg10_ci95": [
+          0.0019,
+          0.0047
+        ],
+        "delta_ndcg10_mean": 0.0032,
+        "delta_wg_ci95": [
+          3.56,
+          25.45
+        ],
+        "delta_wg_mean": 15.46,
+        "p_boot_exp_act_mc": 0.35364635364635366,
+        "p_boot_exp_act_raw": 0.352,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.017982017982017984,
+        "p_boot_wg_raw": 0.016
+      },
+      "comparator": "DualHead-Group-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.35364635364635366,
+      "p_exp_act_raw_empirical_tail": 0.352,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.017982017982017984,
+      "p_wg_raw_empirical_tail": 0.016,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": -0.2053036783575708,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": -0.16427104722792585,
+        "cal_err_pct": 0.4681481481481542,
+        "cal_only_coverage_pct": -0.18962962962962138,
+        "coverage_pct": -0.26666666666667993,
+        "empty_slate_pct": -0.1777777777777778,
+        "expected_probe_rate_postwarm_pct": -0.26325031178371816,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": -0.21063628643063836,
+        "exposure_postwarm_all_rounds": -0.23853721129170147,
+        "exposure_whole_stream_all_rounds": -0.21872005475701606,
+        "final_served_coverage_pct": -0.26666666666667993,
+        "initial_calibrated_coverage_pct": -0.18962962962962138,
+        "initial_slate_size": 0.08877037037037105,
+        "latency_median_us": 11.755401646951213,
+        "latency_p95_us": 38.74815083690919,
+        "min_group_N": 0,
+        "ndcg10": 0.003256569433787493,
+        "ndcg24": 0.0025683428077657444,
+        "ndcg_displayed_v4": 0.0024129483786522465,
+        "net_utility": 0.01302518518518525,
+        "probe_count_postwarm": -9.600000000000023,
+        "probe_count_warmup": 0.0,
+        "probe_count_whole_stream": -9.600000000000023,
+        "probe_only_ndcg10": 0.0014714865841294333,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": -0.07565021808691341,
+        "slate_size": -0.02820740740740746,
+        "telescoping_identity_err": 0.0,
+        "total_exposure_actionable": -0.02820740740740746,
+        "total_exposure_all_rounds": -0.23853721129170147,
+        "uncond_hit_pct": -0.1924721984602158,
+        "warmup_mean_exposure": -0.13938356164383592,
+        "worst_group_ge10_pct": 15.650349650349654,
+        "worst_group_pct": 15.650349650349654
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.015,
+          0.123
+        ],
+        "delta_exp_act_mean": 0.057,
+        "delta_exp_all_ci95": [
+          -0.098,
+          0.03
+        ],
+        "delta_exp_all_mean": -0.032,
+        "delta_init_slate_ci95": [
+          0.109,
+          0.249
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0233,
+          -0.0135
+        ],
+        "delta_ndcg10_mean": -0.0183,
+        "delta_wg_ci95": [
+          -4.71,
+          12.88
+        ],
+        "delta_wg_mean": 3.03,
+        "p_boot_exp_act_mc": 0.10789210789210789,
+        "p_boot_exp_act_raw": 0.106,
+        "p_boot_exp_all_mc": 0.3436563436563437,
+        "p_boot_exp_all_raw": 0.342,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.5774225774225774,
+        "p_boot_wg_raw": 0.576
+      },
+      "comparator": "Group-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.10789210789210789,
+      "p_exp_act_raw_empirical_tail": 0.106,
+      "p_exp_all_raw": 0.3436563436563437,
+      "p_exp_all_raw_empirical_tail": 0.342,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.5774225774225774,
+      "p_wg_raw_empirical_tail": 0.576,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": -0.2053036783575708,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": -0.16427104722792585,
+        "cal_err_pct": 0.8474074074074112,
+        "cal_only_coverage_pct": -1.0370370370370239,
+        "coverage_pct": -1.0962962962963019,
+        "empty_slate_pct": 0.6162962962962963,
+        "expected_probe_rate_postwarm_pct": -0.26325031178371816,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": -0.21063628643063836,
+        "exposure_postwarm_all_rounds": -0.03156544054747634,
+        "exposure_whole_stream_all_rounds": -0.44849418206707803,
+        "final_served_coverage_pct": -1.0962962962963019,
+        "initial_calibrated_coverage_pct": -1.0370370370370239,
+        "initial_slate_size": 0.18293333333333273,
+        "latency_median_us": 112.70920149399899,
+        "latency_p95_us": 226.5951505250996,
+        "min_group_N": 0,
+        "ndcg10": -0.018394650784148703,
+        "ndcg24": -0.010034361374456346,
+        "ndcg_displayed_v4": -0.016954254162699578,
+        "net_utility": -0.04696000000000011,
+        "probe_count_postwarm": -9.600000000000023,
+        "probe_count_warmup": 0.0,
+        "probe_count_whole_stream": -9.600000000000023,
+        "probe_only_ndcg10": -0.023431258682308886,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": -0.6489342771891664,
+        "slate_size": 0.05860740740740766,
+        "telescoping_identity_err": 0.0,
+        "total_exposure_actionable": 0.05860740740740766,
+        "total_exposure_all_rounds": -0.03156544054747634,
+        "uncond_hit_pct": -0.7912745936698045,
+        "warmup_mean_exposure": -2.1176369863013704,
+        "worst_group_ge10_pct": 2.7272727272727195,
+        "worst_group_pct": 2.7272727272727195
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -2.097,
+          -1.878
+        ],
+        "delta_exp_act_mean": -1.984,
+        "delta_exp_all_ci95": [
+          -1.517,
+          -1.35
+        ],
+        "delta_exp_all_mean": -1.432,
+        "delta_init_slate_ci95": [
+          -2.074,
+          -1.847
+        ],
+        "delta_ndcg10_ci95": [
+          0.0853,
+          0.097
+        ],
+        "delta_ndcg10_mean": 0.0911,
+        "delta_wg_ci95": [
+          -4.01,
+          23.33
+        ],
+        "delta_wg_mean": 8.66,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.1878121878121878,
+        "p_boot_wg_raw": 0.186
+      },
+      "comparator": "Group-Direct-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.1878121878121878,
+      "p_wg_raw_empirical_tail": 0.186,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.0,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.0,
+        "cal_err_pct": -0.3259259259259182,
+        "cal_only_coverage_pct": 0.3259259259259153,
+        "coverage_pct": 0.3259259259259153,
+        "empty_slate_pct": 0.27259259259259255,
+        "expected_probe_rate_postwarm_pct": 0.0,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.0,
+        "exposure_postwarm_all_rounds": -1.4298973481608215,
+        "exposure_whole_stream_all_rounds": -1.4115674195756327,
+        "final_served_coverage_pct": 0.0,
+        "initial_calibrated_coverage_pct": 0.3259259259259153,
+        "initial_slate_size": -1.9569185185185187,
+        "latency_median_us": 115.94109964789823,
+        "latency_p95_us": 190.397401820519,
+        "min_group_N": 0,
+        "ndcg10": 0.09125472848915472,
+        "ndcg24": 0.05873059799400393,
+        "ndcg_displayed_v4": 0.06094153189219459,
+        "net_utility": 0.15161777777777807,
+        "probe_count_postwarm": 0,
+        "probe_count_warmup": 0,
+        "probe_count_whole_stream": 0,
+        "probe_only_ndcg10": 0.09125472848915472,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 5.047389346516219,
+        "slate_size": -1.981096296296295,
+        "telescoping_identity_err": -6.292709409105864e-17,
+        "total_exposure_actionable": -1.981096296296295,
+        "total_exposure_all_rounds": -1.4298973481608215,
+        "uncond_hit_pct": 0.23524379811804863,
+        "warmup_mean_exposure": -1.3381849315068521,
+        "worst_group_ge10_pct": 9.090909090909093,
+        "worst_group_pct": 9.090909090909093
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          -0.079,
+          0.012
+        ],
+        "delta_exp_act_mean": -0.032,
+        "delta_exp_all_ci95": [
+          -0.057,
+          0.008
+        ],
+        "delta_exp_all_mean": -0.023,
+        "delta_init_slate_ci95": [
+          -0.067,
+          0.029
+        ],
+        "delta_ndcg10_ci95": [
+          -0.0011,
+          0.0021
+        ],
+        "delta_ndcg10_mean": 0.0005,
+        "delta_wg_ci95": [
+          -6.88,
+          9.55
+        ],
+        "delta_wg_mean": 0.2,
+        "p_boot_exp_act_mc": 0.18981018981018982,
+        "p_boot_exp_act_raw": 0.188,
+        "p_boot_exp_all_mc": 0.18981018981018982,
+        "p_boot_exp_all_raw": 0.188,
+        "p_boot_ndcg10_mc": 0.5114885114885115,
+        "p_boot_ndcg10_raw": 0.51,
+        "p_boot_wg_mc": 0.975024975024975,
+        "p_boot_wg_raw": 0.974
+      },
+      "comparator": "DualHead-Group-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.18981018981018982,
+      "p_exp_act_raw_empirical_tail": 0.188,
+      "p_exp_all_raw": 0.18981018981018982,
+      "p_exp_all_raw_empirical_tail": 0.188,
+      "p_ndcg10_raw": 0.5114885114885115,
+      "p_ndcg10_raw_empirical_tail": 0.51,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.975024975024975,
+      "p_wg_raw_empirical_tail": 0.974,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.0,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.0,
+        "cal_err_pct": 2.831068712794149e-15,
+        "cal_only_coverage_pct": 0.0,
+        "coverage_pct": 0.0,
+        "empty_slate_pct": -0.005925925925925946,
+        "expected_probe_rate_postwarm_pct": 0.0,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.0,
+        "exposure_postwarm_all_rounds": -0.02254063301967335,
+        "exposure_whole_stream_all_rounds": -0.11276522929500388,
+        "final_served_coverage_pct": 0.0,
+        "initial_calibrated_coverage_pct": 0.0,
+        "initial_slate_size": -0.017659259259259485,
+        "latency_median_us": -22.63120186398737,
+        "latency_p95_us": 26.106850782525726,
+        "min_group_N": 0,
+        "ndcg10": 0.0005356905296416414,
+        "ndcg24": 0.00013845739503315357,
+        "ndcg_displayed_v4": -0.0006436343723846827,
+        "net_utility": 0.0012059259259260546,
+        "probe_count_postwarm": 0,
+        "probe_count_warmup": 0,
+        "probe_count_whole_stream": 0,
+        "probe_only_ndcg10": 0.0005356905296416414,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": 0.001784740858131073,
+        "slate_size": -0.031229629629628164,
+        "telescoping_identity_err": -5.876375774871414e-18,
+        "total_exposure_actionable": -0.031229629629628164,
+        "total_exposure_all_rounds": -0.02254063301967335,
+        "uncond_hit_pct": 0.0,
+        "warmup_mean_exposure": -0.4739726027397282,
+        "worst_group_ge10_pct": 0.0,
+        "worst_group_pct": 0.0
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "bootstrap": {
+        "delta_exp_act_ci95": [
+          0.168,
+          0.339
+        ],
+        "delta_exp_act_mean": 0.258,
+        "delta_exp_all_ci95": [
+          0.122,
+          0.245
+        ],
+        "delta_exp_all_mean": 0.186,
+        "delta_init_slate_ci95": [
+          0.192,
+          0.367
+        ],
+        "delta_ndcg10_ci95": [
+          -0.024,
+          -0.0145
+        ],
+        "delta_ndcg10_mean": -0.0192,
+        "delta_wg_ci95": [
+          -10.92,
+          1.11
+        ],
+        "delta_wg_mean": -4.53,
+        "p_boot_exp_act_mc": 0.001998001998001998,
+        "p_boot_exp_act_raw": 0.0,
+        "p_boot_exp_all_mc": 0.001998001998001998,
+        "p_boot_exp_all_raw": 0.0,
+        "p_boot_ndcg10_mc": 0.001998001998001998,
+        "p_boot_ndcg10_raw": 0.0,
+        "p_boot_wg_mc": 0.14785214785214784,
+        "p_boot_wg_raw": 0.146
+      },
+      "comparator": "Group-Watch-ACI",
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "interval_scope": "marginal_95_percent_fixed_trajectory_bootstrap",
+      "n_boot": 1000,
+      "p_exp_act_raw": 0.001998001998001998,
+      "p_exp_act_raw_empirical_tail": 0.0,
+      "p_exp_all_raw": 0.001998001998001998,
+      "p_exp_all_raw_empirical_tail": 0.0,
+      "p_ndcg10_raw": 0.001998001998001998,
+      "p_ndcg10_raw_empirical_tail": 0.0,
+      "p_value_method": "finite_Monte_Carlo_corrected_two_sided_tail",
+      "p_wg_raw": 0.14785214785214784,
+      "p_wg_raw_empirical_tail": 0.146,
+      "point_differences": {
+        "actual_probe_rate_postwarm_pct": 0.0,
+        "actual_probe_rate_warmup_pct": 0.0,
+        "actual_probe_rate_whole_stream_pct": 0.0,
+        "cal_err_pct": 0.26666666666666855,
+        "cal_only_coverage_pct": -0.2666666666666657,
+        "coverage_pct": -0.2666666666666657,
+        "empty_slate_pct": 0.1422222222222222,
+        "expected_probe_rate_postwarm_pct": 0.0,
+        "expected_probe_rate_warmup_pct": 0.0,
+        "expected_probe_rate_whole_stream_pct": 0.0,
+        "exposure_postwarm_all_rounds": 0.18733960650128445,
+        "exposure_whole_stream_all_rounds": -0.17559890485968488,
+        "final_served_coverage_pct": 0.0,
+        "initial_calibrated_coverage_pct": -0.2666666666666657,
+        "initial_slate_size": 0.2801777777777783,
+        "latency_median_us": 117.98399937106296,
+        "latency_p95_us": 238.12204963178374,
+        "min_group_N": 0,
+        "ndcg10": -0.01926137346911394,
+        "ndcg24": -0.011185397669032038,
+        "ndcg_displayed_v4": -0.01784402717353273,
+        "net_utility": -0.07466666666666644,
+        "probe_count_postwarm": 0,
+        "probe_count_warmup": 0,
+        "probe_count_whole_stream": 0,
+        "probe_only_ndcg10": -0.01926137346911394,
+        "probe_ranking_monotone_rate": 0.0,
+        "slate_precision_pct": -0.6702029801842286,
+        "slate_size": 0.259555555555556,
+        "telescoping_identity_err": 4.77417584632267e-16,
+        "total_exposure_actionable": 0.259555555555556,
+        "total_exposure_all_rounds": 0.18733960650128445,
+        "uncond_hit_pct": -0.1924721984602087,
+        "warmup_mean_exposure": -1.6285958904109599,
+        "worst_group_ge10_pct": -5.4545454545454675,
+        "worst_group_pct": -5.4545454545454675
+      },
+      "reference": "HonestSlate-V5",
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    }
+  ],
+  "pending": [],
+  "point_estimates": [
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "HonestSlate-V5",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 5.966666666666667,
+          "sd": 0.4107919181288745
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 36.6,
+          "sd": 1.2110601416389961
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 12.093333333333334,
+          "sd": 0.5345818719127857
+        },
+        "cal_err_pct": {
+          "mean": 1.61216730038023,
+          "sd": 0.7414936125148228
+        },
+        "cal_only_coverage_pct": {
+          "mean": 88.65019011406844,
+          "sd": 2.1133895974948285
+        },
+        "coverage_pct": {
+          "mean": 89.46768060836501,
+          "sd": 1.8559262147324411
+        },
+        "empty_slate_pct": {
+          "mean": 0.532319391634981,
+          "sd": 0.8221197076212796
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 6.143367380330216,
+          "sd": 0.005376281532592785
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 34.999999999999986,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.91469390426417,
+          "sd": 0.004301025226074548
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 15.261333333333333,
+          "sd": 0.34184781783061857
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 15.655733333333334,
+          "sd": 0.3332568578939268
+        },
+        "final_served_coverage_pct": {
+          "mean": 89.46768060836501,
+          "sd": 1.8559262147324411
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 88.65019011406844,
+          "sd": 2.1133895974948285
+        },
+        "initial_slate_size": {
+          "mean": 14.298098859315589,
+          "sd": 0.4427824609658971
+        },
+        "latency_median_us": {
+          "mean": 243.0179993098136,
+          "sd": 70.42120622239102
+        },
+        "latency_p95_us": {
+          "mean": 378.53057932807127,
+          "sd": 96.26285243401124
+        },
+        "min_group_N": {
+          "mean": 77,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.3699603441221437,
+          "sd": 0.00435364907614783
+        },
+        "ndcg24": {
+          "mean": 0.5297554599876624,
+          "sd": 0.0033211384445481504
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.42069388008852754,
+          "sd": 0.010475670421169099
+        },
+        "net_utility": {
+          "mean": 1.2190684410646389,
+          "sd": 0.046936623377594265
+        },
+        "probe_count_postwarm": {
+          "mean": 71.6,
+          "sd": 4.929503017546495
+        },
+        "probe_count_warmup": {
+          "mean": 109.8,
+          "sd": 3.63318042491699
+        },
+        "probe_count_whole_stream": {
+          "mean": 181.4,
+          "sd": 8.018728078691781
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.37249960874063004,
+          "sd": 0.027051071797298404
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 14.217562350862055,
+          "sd": 0.20521601995985733
+        },
+        "slate_size": {
+          "mean": 14.865779467680609,
+          "sd": 0.4220812771143146
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 14.865779467680609,
+          "sd": 0.4220812771143146
+        },
+        "total_exposure_all_rounds": {
+          "mean": 15.261333333333333,
+          "sd": 0.34184781783061857
+        },
+        "uncond_hit_pct": {
+          "mean": 78.43333333333332,
+          "sd": 1.6270286482487706
+        },
+        "warmup_mean_exposure": {
+          "mean": 17.233333333333334,
+          "sd": 0.4428443418528808
+        },
+        "worst_group_ge10_pct": {
+          "mean": 81.35113153382925,
+          "sd": 6.444729510635102
+        },
+        "worst_group_pct": {
+          "mean": 81.35113153382925,
+          "sd": 6.444729510635102
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "Group-Direct-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 5.833333333333333,
+          "sd": 0.6263873490988712
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 36.6,
+          "sd": 1.2110601416389961
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 11.986666666666666,
+          "sd": 0.6854033686653266
+        },
+        "cal_err_pct": {
+          "mean": 1.5627376425855544,
+          "sd": 1.239785718989417
+        },
+        "cal_only_coverage_pct": {
+          "mean": 88.65019011406844,
+          "sd": 2.0929823489768666
+        },
+        "coverage_pct": {
+          "mean": 89.33460076045627,
+          "sd": 2.009056897768382
+        },
+        "empty_slate_pct": {
+          "mean": 0.9125475285171103,
+          "sd": 0.9032919405478783
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 5.999999999999992,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 34.999999999999986,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.799999999999994,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 15.534833333333333,
+          "sd": 0.2907016177381122
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 16.3488,
+          "sd": 0.2463382498381719
+        },
+        "final_served_coverage_pct": {
+          "mean": 89.33460076045627,
+          "sd": 2.009056897768382
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 88.65019011406844,
+          "sd": 2.0929823489768666
+        },
+        "initial_slate_size": {
+          "mean": 14.58916349809886,
+          "sd": 0.30637827376236665
+        },
+        "latency_median_us": {
+          "mean": 72.29599941638298,
+          "sd": 2.097045210986129
+        },
+        "latency_p95_us": {
+          "mean": 159.26961066725195,
+          "sd": 13.990843060610793
+        },
+        "min_group_N": {
+          "mean": 77,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.3216942641467323,
+          "sd": 0.006322177774059195
+        },
+        "ndcg24": {
+          "mean": 0.49657838538145327,
+          "sd": 0.004660352240969755
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.38552294050629626,
+          "sd": 0.009462379822129828
+        },
+        "net_utility": {
+          "mean": 1.172671102661597,
+          "sd": 0.02366781761800916
+        },
+        "probe_count_postwarm": {
+          "mean": 70,
+          "sd": 7.516648189186454
+        },
+        "probe_count_warmup": {
+          "mean": 109.8,
+          "sd": 3.63318042491699
+        },
+        "probe_count_whole_stream": {
+          "mean": 179.8,
+          "sd": 10.2810505299799
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.32894686882337343,
+          "sd": 0.043141423408300676
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 13.29359943561815,
+          "sd": 0.21637553370147558
+        },
+        "slate_size": {
+          "mean": 15.147338403041825,
+          "sd": 0.3055828626510595
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 15.147338403041825,
+          "sd": 0.3055828626510595
+        },
+        "total_exposure_all_rounds": {
+          "mean": 15.534833333333333,
+          "sd": 0.2907016177381122
+        },
+        "uncond_hit_pct": {
+          "mean": 78.31666666666666,
+          "sd": 1.761273213710278
+        },
+        "warmup_mean_exposure": {
+          "mean": 19.604666666666667,
+          "sd": 0.15214393769643858
+        },
+        "worst_group_ge10_pct": {
+          "mean": 80.06707129289066,
+          "sd": 3.408037004016117
+        },
+        "worst_group_pct": {
+          "mean": 80.06707129289066,
+          "sd": 3.408037004016117
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "DualHead-Group-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 5.833333333333333,
+          "sd": 0.6263873490988712
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 36.6,
+          "sd": 1.2110601416389961
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 11.986666666666666,
+          "sd": 0.6854033686653266
+        },
+        "cal_err_pct": {
+          "mean": 1.4106463878326991,
+          "sd": 1.5323594896111241
+        },
+        "cal_only_coverage_pct": {
+          "mean": 88.25095057034221,
+          "sd": 2.1682590768688716
+        },
+        "coverage_pct": {
+          "mean": 88.99239543726236,
+          "sd": 1.8885036275371359
+        },
+        "empty_slate_pct": {
+          "mean": 1.768060836501901,
+          "sd": 1.36531818321443
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 5.999999999999992,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 34.999999999999986,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.799999999999994,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 15.258166666666668,
+          "sd": 0.4440812144191648
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 15.6412,
+          "sd": 0.31000193547782884
+        },
+        "final_served_coverage_pct": {
+          "mean": 88.99239543726236,
+          "sd": 1.8885036275371359
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 88.25095057034221,
+          "sd": 2.1682590768688716
+        },
+        "initial_slate_size": {
+          "mean": 14.299239543726236,
+          "sd": 0.5268172838637423
+        },
+        "latency_median_us": {
+          "mean": 210.44860041001812,
+          "sd": 27.36398329196762
+        },
+        "latency_p95_us": {
+          "mean": 406.23773791594425,
+          "sd": 45.225150210384044
+        },
+        "min_group_N": {
+          "mean": 77,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.37058101488594686,
+          "sd": 0.005267678246026787
+        },
+        "ndcg24": {
+          "mean": 0.5301687320744369,
+          "sd": 0.003505612544424328
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.42050363652005546,
+          "sd": 0.011563772540847153
+        },
+        "net_utility": {
+          "mean": 1.2297908745247148,
+          "sd": 0.03551629302168885
+        },
+        "probe_count_postwarm": {
+          "mean": 70,
+          "sd": 7.516648189186454
+        },
+        "probe_count_warmup": {
+          "mean": 109.8,
+          "sd": 3.63318042491699
+        },
+        "probe_count_whole_stream": {
+          "mean": 179.8,
+          "sd": 10.2810505299799
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.36520145412333593,
+          "sd": 0.021766232810134574
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 14.113939913043799,
+          "sd": 0.17274753339505314
+        },
+        "slate_size": {
+          "mean": 14.8680608365019,
+          "sd": 0.4436055245832936
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 14.8680608365019,
+          "sd": 0.4436055245832936
+        },
+        "total_exposure_all_rounds": {
+          "mean": 15.258166666666668,
+          "sd": 0.4440812144191648
+        },
+        "uncond_hit_pct": {
+          "mean": 78.01666666666667,
+          "sd": 1.6555881801408843
+        },
+        "warmup_mean_exposure": {
+          "mean": 17.173333333333332,
+          "sd": 0.49728149863924004
+        },
+        "worst_group_ge10_pct": {
+          "mean": 75.55372399066604,
+          "sd": 9.1132619386951
+        },
+        "worst_group_pct": {
+          "mean": 75.55372399066604,
+          "sd": 9.1132619386951
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "Group-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 5.833333333333333,
+          "sd": 0.6263873490988712
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 36.6,
+          "sd": 1.2110601416389961
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 11.986666666666666,
+          "sd": 0.6854033686653266
+        },
+        "cal_err_pct": {
+          "mean": 1.8593155893536077,
+          "sd": 1.250308987530293
+        },
+        "cal_only_coverage_pct": {
+          "mean": 88.40304182509506,
+          "sd": 2.4659927321431225
+        },
+        "coverage_pct": {
+          "mean": 89.106463878327,
+          "sd": 2.210561498668989
+        },
+        "empty_slate_pct": {
+          "mean": 1.2547528517110267,
+          "sd": 1.3040494782998113
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 5.999999999999992,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 34.999999999999986,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.799999999999994,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 16.365333333333332,
+          "sd": 0.7289043813987006
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 17.386933333333335,
+          "sd": 0.5994728424948775
+        },
+        "final_served_coverage_pct": {
+          "mean": 89.106463878327,
+          "sd": 2.210561498668989
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 88.40304182509506,
+          "sd": 2.4659927321431225
+        },
+        "initial_slate_size": {
+          "mean": 15.402091254752852,
+          "sd": 0.7094219886915019
+        },
+        "latency_median_us": {
+          "mean": 111.56030086567625,
+          "sd": 38.200406796436
+        },
+        "latency_p95_us": {
+          "mean": 186.7679902352392,
+          "sd": 49.78940834834207
+        },
+        "min_group_N": {
+          "mean": 77,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.36227446072437813,
+          "sd": 0.00451271086339472
+        },
+        "ndcg24": {
+          "mean": 0.5255557774508292,
+          "sd": 0.00432045830425291
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.4238545871378349,
+          "sd": 0.013003593523526728
+        },
+        "net_utility": {
+          "mean": 1.2301520912547528,
+          "sd": 0.03835346075142723
+        },
+        "probe_count_postwarm": {
+          "mean": 70,
+          "sd": 7.516648189186454
+        },
+        "probe_count_warmup": {
+          "mean": 109.8,
+          "sd": 3.63318042491699
+        },
+        "probe_count_whole_stream": {
+          "mean": 179.8,
+          "sd": 10.2810505299799
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.36749951065996805,
+          "sd": 0.024276203435720248
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 13.52508769655541,
+          "sd": 0.28045085471984593
+        },
+        "slate_size": {
+          "mean": 15.906463878326996,
+          "sd": 0.7164647999906895
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 15.906463878326996,
+          "sd": 0.7164647999906895
+        },
+        "total_exposure_all_rounds": {
+          "mean": 16.365333333333332,
+          "sd": 0.7289043813987006
+        },
+        "uncond_hit_pct": {
+          "mean": 78.11666666666667,
+          "sd": 1.9379255804998161
+        },
+        "warmup_mean_exposure": {
+          "mean": 21.473333333333333,
+          "sd": 0.17579975982792373
+        },
+        "worst_group_ge10_pct": {
+          "mean": 79.96245023275334,
+          "sd": 6.635126409594069
+        },
+        "worst_group_pct": {
+          "mean": 79.96245023275334,
+          "sd": 6.635126409594069
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "HonestSlate-V5",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.5133079847908733,
+          "sd": 0.08502159610265245
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.48669201520913,
+          "sd": 0.08502159610265245
+        },
+        "coverage_pct": {
+          "mean": 89.48669201520913,
+          "sd": 0.08502159610265245
+        },
+        "empty_slate_pct": {
+          "mean": 0.05703422053231939,
+          "sd": 0.0850215961026536
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 15.6775,
+          "sd": 0.25741570896552174
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 15.888933333333334,
+          "sd": 0.20387610616908233
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.48669201520913,
+          "sd": 0.08502159610265245
+        },
+        "initial_slate_size": {
+          "mean": 13.968441064638784,
+          "sd": 0.32966664790915223
+        },
+        "latency_median_us": {
+          "mean": 202.71930043236353,
+          "sd": 38.53299482274527
+        },
+        "latency_p95_us": {
+          "mean": 354.2806404584553,
+          "sd": 49.369175962130264
+        },
+        "min_group_N": {
+          "mean": 77,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.37045846063779947,
+          "sd": 0.004143632433829322
+        },
+        "ndcg24": {
+          "mean": 0.5296841953936101,
+          "sd": 0.0029546750937068235
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.41262037836564414,
+          "sd": 0.001812490494935245
+        },
+        "net_utility": {
+          "mean": 1.1465304182509506,
+          "sd": 0.020045458474582233
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.37045846063779947,
+          "sd": 0.004143632433829322
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 14.397476859844337,
+          "sd": 0.2435338549179634
+        },
+        "slate_size": {
+          "mean": 14.506653992395437,
+          "sd": 0.2936300862724588
+        },
+        "telescoping_identity_err": {
+          "mean": 4.725386748560822e-16,
+          "sd": 4.79267397726529e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 14.506653992395437,
+          "sd": 0.2936300862724588
+        },
+        "total_exposure_all_rounds": {
+          "mean": 15.6775,
+          "sd": 0.25741570896552174
+        },
+        "uncond_hit_pct": {
+          "mean": 78.45,
+          "sd": 0.07453559924999431
+        },
+        "warmup_mean_exposure": {
+          "mean": 16.734666666666666,
+          "sd": 0.134631183444088
+        },
+        "worst_group_ge10_pct": {
+          "mean": 87.27272727272727,
+          "sd": 0.5807968772726746
+        },
+        "worst_group_pct": {
+          "mean": 87.27272727272727,
+          "sd": 0.5807968772726746
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "Group-Direct-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.10266159695817692,
+          "sd": 0.04165190551369463
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.94296577946768,
+          "sd": 0.10412976378425264
+        },
+        "coverage_pct": {
+          "mean": 89.94296577946768,
+          "sd": 0.10412976378425264
+        },
+        "empty_slate_pct": {
+          "mean": 0.03802281368821293,
+          "sd": 0.052064881892126054
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 16.183,
+          "sd": 0.08318862435587021
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 16.584,
+          "sd": 0.06681816120387159
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.94296577946768,
+          "sd": 0.10412976378425264
+        },
+        "initial_slate_size": {
+          "mean": 14.634600760456275,
+          "sd": 0.08398868602246301
+        },
+        "latency_median_us": {
+          "mean": 105.67649878794327,
+          "sd": 35.93741146341235
+        },
+        "latency_p95_us": {
+          "mean": 166.00852672127067,
+          "sd": 26.50742584831369
+        },
+        "min_group_N": {
+          "mean": 77,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.3228387971700176,
+          "sd": 0.005357836845348244
+        },
+        "ndcg24": {
+          "mean": 0.49703434921403294,
+          "sd": 0.003793471370106312
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.3836881319753275,
+          "sd": 0.004532104094201185
+        },
+        "net_utility": {
+          "mean": 1.1393726235741446,
+          "sd": 0.012499665669458036
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.3228387971700176,
+          "sd": 0.005357836845348244
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 13.469691029585789,
+          "sd": 0.10387418000223231
+        },
+        "slate_size": {
+          "mean": 15.083269961977186,
+          "sd": 0.09489196694586066
+        },
+        "telescoping_identity_err": {
+          "mean": 2.306314861311165e-16,
+          "sd": 1.8764905642648935e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 15.083269961977186,
+          "sd": 0.09489196694586066
+        },
+        "total_exposure_all_rounds": {
+          "mean": 16.183,
+          "sd": 0.08318862435587021
+        },
+        "uncond_hit_pct": {
+          "mean": 78.85,
+          "sd": 0.09128709291752833
+        },
+        "warmup_mean_exposure": {
+          "mean": 18.188,
+          "sd": 0.04604345773288576
+        },
+        "worst_group_ge10_pct": {
+          "mean": 87.01298701298701,
+          "sd": 1.2987012987013031
+        },
+        "worst_group_pct": {
+          "mean": 87.01298701298701,
+          "sd": 1.2987012987013031
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "DualHead-Group-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.399239543726236,
+          "sd": 0.10838169440105727
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.60076045627376,
+          "sd": 0.10838169440105727
+        },
+        "coverage_pct": {
+          "mean": 89.60076045627376,
+          "sd": 0.10838169440105727
+        },
+        "empty_slate_pct": {
+          "mean": 0.09505703422053231,
+          "sd": 0.11642061515129173
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 15.8505,
+          "sd": 0.19909569865324112
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 15.956533333333333,
+          "sd": 0.13639028965110123
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.60076045627376,
+          "sd": 0.10838169440105727
+        },
+        "initial_slate_size": {
+          "mean": 14.179087452471483,
+          "sd": 0.265721903664673
+        },
+        "latency_median_us": {
+          "mean": 179.05030108522624,
+          "sd": 22.060971863233767
+        },
+        "latency_p95_us": {
+          "mean": 348.58195096603595,
+          "sd": 71.80792192867922
+        },
+        "min_group_N": {
+          "mean": 77,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.3713466252136852,
+          "sd": 0.005689263841026834
+        },
+        "ndcg24": {
+          "mean": 0.5304254390052148,
+          "sd": 0.003330128242329029
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.41785347880375223,
+          "sd": 0.004523174630319689
+        },
+        "net_utility": {
+          "mean": 1.1760171102661596,
+          "sd": 0.01910790032055658
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.3713466252136852,
+          "sd": 0.005689263841026834
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 14.364534284834003,
+          "sd": 0.09018770635423858
+        },
+        "slate_size": {
+          "mean": 14.703992395437263,
+          "sd": 0.22710535968050308
+        },
+        "telescoping_identity_err": {
+          "mean": 4.1234377023968703e-16,
+          "sd": 6.220989187627166e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 14.703992395437263,
+          "sd": 0.22710535968050308
+        },
+        "total_exposure_all_rounds": {
+          "mean": 15.8505,
+          "sd": 0.19909569865324112
+        },
+        "uncond_hit_pct": {
+          "mean": 78.55,
+          "sd": 0.09501461875825859
+        },
+        "warmup_mean_exposure": {
+          "mean": 16.380666666666666,
+          "sd": 0.12983750528170845
+        },
+        "worst_group_ge10_pct": {
+          "mean": 87.27272727272727,
+          "sd": 0.5807968772726746
+        },
+        "worst_group_pct": {
+          "mean": 87.27272727272727,
+          "sd": 0.5807968772726746
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "Group-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.6273764258555132,
+          "sd": 0.2637725651237966
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.37262357414448,
+          "sd": 0.2637725651237966
+        },
+        "coverage_pct": {
+          "mean": 89.37262357414448,
+          "sd": 0.2637725651237966
+        },
+        "empty_slate_pct": {
+          "mean": 0.09505703422053231,
+          "sd": 0.11642061515129173
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 16.611166666666666,
+          "sd": 0.33870289750425464
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 17.486933333333333,
+          "sd": 0.28201205647986033
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.37262357414448,
+          "sd": 0.2637725651237966
+        },
+        "initial_slate_size": {
+          "mean": 15.00361216730038,
+          "sd": 0.4131064313489365
+        },
+        "latency_median_us": {
+          "mean": 95.54730058880523,
+          "sd": 37.63724284516906
+        },
+        "latency_p95_us": {
+          "mean": 169.41572008363434,
+          "sd": 64.97707587772106
+        },
+        "min_group_N": {
+          "mean": 77,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.36178530373383977,
+          "sd": 0.003995650147650522
+        },
+        "ndcg24": {
+          "mean": 0.5245100366266975,
+          "sd": 0.004076483461815391
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.415083166954927,
+          "sd": 0.004663014118903887
+        },
+        "net_utility": {
+          "mean": 1.1565874524714828,
+          "sd": 0.01748650945473126
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.36178530373383977,
+          "sd": 0.003995650147650522
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 13.609093134123658,
+          "sd": 0.2869718645311668
+        },
+        "slate_size": {
+          "mean": 15.571673003802282,
+          "sd": 0.3863531150238652
+        },
+        "telescoping_identity_err": {
+          "mean": 1.3097162243624894e-16,
+          "sd": 3.8983061664562125e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 15.571673003802282,
+          "sd": 0.3863531150238652
+        },
+        "total_exposure_all_rounds": {
+          "mean": 16.611166666666666,
+          "sd": 0.33870289750425464
+        },
+        "uncond_hit_pct": {
+          "mean": 78.35000000000001,
+          "sd": 0.2312406154251962
+        },
+        "warmup_mean_exposure": {
+          "mean": 20.99,
+          "sd": 0.08540751983545992
+        },
+        "worst_group_ge10_pct": {
+          "mean": 87.53246753246754,
+          "sd": 0.7113279967599584
+        },
+        "worst_group_pct": {
+          "mean": 87.53246753246754,
+          "sd": 0.7113279967599584
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-games_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "HonestSlate-V5",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 6.155234657039712,
+          "sd": 0.6330569645036167
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 37.10144927536232,
+          "sd": 1.7675812924131118
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 12.326589595375722,
+          "sd": 0.7272247190801229
+        },
+        "cal_err_pct": {
+          "mean": 3.383742911153118,
+          "sd": 1.6929008073525944
+        },
+        "cal_only_coverage_pct": {
+          "mean": 85.89792060491493,
+          "sd": 1.734346588916729
+        },
+        "coverage_pct": {
+          "mean": 86.61625708884688,
+          "sd": 1.6929008073525944
+        },
+        "empty_slate_pct": {
+          "mean": 0.7939508506616257,
+          "sd": 0.6500472160321134
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 6.194520233421877,
+          "sd": 0.020014964414561923
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 34.999999999999986,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.938965620398436,
+          "sd": 0.01602354087524228
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 13.42509025270758,
+          "sd": 1.0260381353711763
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 14.477601156069364,
+          "sd": 0.7632746340572459
+        },
+        "final_served_coverage_pct": {
+          "mean": 86.61625708884688,
+          "sd": 1.6929008073525944
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 85.89792060491493,
+          "sd": 1.734346588916729
+        },
+        "initial_slate_size": {
+          "mean": 12.729489603024575,
+          "sd": 0.9690528071847767
+        },
+        "latency_median_us": {
+          "mean": 246.04439749964513,
+          "sd": 71.33532268755256
+        },
+        "latency_p95_us": {
+          "mean": 414.0693602676037,
+          "sd": 16.09343689169846
+        },
+        "min_group_N": {
+          "mean": 87,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.38226707804563204,
+          "sd": 0.005342582470925844
+        },
+        "ndcg24": {
+          "mean": 0.5401665869944244,
+          "sd": 0.003941167196031515
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.41105136829215827,
+          "sd": 0.014779676022540926
+        },
+        "net_utility": {
+          "mean": 1.242977315689981,
+          "sd": 0.051424269246816576
+        },
+        "probe_count_postwarm": {
+          "mean": 68.2,
+          "sd": 7.014271166700072
+        },
+        "probe_count_warmup": {
+          "mean": 102.4,
+          "sd": 4.878524367060187
+        },
+        "probe_count_whole_stream": {
+          "mean": 170.6,
+          "sd": 10.064790112068906
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.3717079905900819,
+          "sd": 0.038978697898156986
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 15.539816020940451,
+          "sd": 0.2740848825935657
+        },
+        "slate_size": {
+          "mean": 13.374858223062382,
+          "sd": 0.9559991791958319
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 13.374858223062382,
+          "sd": 0.9559991791958319
+        },
+        "total_exposure_all_rounds": {
+          "mean": 13.42509025270758,
+          "sd": 1.0260381353711763
+        },
+        "uncond_hit_pct": {
+          "mean": 82.70758122743682,
+          "sd": 1.6165063665875887
+        },
+        "warmup_mean_exposure": {
+          "mean": 18.702898550724637,
+          "sd": 0.37199047919826816
+        },
+        "worst_group_ge10_pct": {
+          "mean": 71.79159377253963,
+          "sd": 12.820486843070999
+        },
+        "worst_group_pct": {
+          "mean": 71.79159377253963,
+          "sd": 12.820486843070999
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "Group-Direct-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 6.1732851985559565,
+          "sd": 0.5869896224371519
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 37.10144927536232,
+          "sd": 1.7675812924131118
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 12.341040462427745,
+          "sd": 0.6956708035786648
+        },
+        "cal_err_pct": {
+          "mean": 3.024574669187146,
+          "sd": 2.470519357686882
+        },
+        "cal_only_coverage_pct": {
+          "mean": 86.29489603024575,
+          "sd": 2.3506295114264453
+        },
+        "coverage_pct": {
+          "mean": 86.97542533081285,
+          "sd": 2.470519357686882
+        },
+        "empty_slate_pct": {
+          "mean": 1.3799621928166352,
+          "sd": 1.2935500020508914
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 5.999999999999992,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 34.999999999999986,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.783236994219644,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 13.696028880866427,
+          "sd": 1.0857255176363907
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 15.029913294797687,
+          "sd": 0.8783379468912745
+        },
+        "final_served_coverage_pct": {
+          "mean": 86.97542533081285,
+          "sd": 2.470519357686882
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 86.29489603024575,
+          "sd": 2.3506295114264453
+        },
+        "initial_slate_size": {
+          "mean": 13.01398865784499,
+          "sd": 0.9326536258036799
+        },
+        "latency_median_us": {
+          "mean": 98.04430083022453,
+          "sd": 26.76476293139758
+        },
+        "latency_p95_us": {
+          "mean": 167.99392833490853,
+          "sd": 17.80550302893173
+        },
+        "min_group_N": {
+          "mean": 87,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.3456987088143669,
+          "sd": 0.008339248401817278
+        },
+        "ndcg24": {
+          "mean": 0.5167061757213403,
+          "sd": 0.0066400047433720156
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.3875196348805153,
+          "sd": 0.016146168921483708
+        },
+        "net_utility": {
+          "mean": 1.2139792060491492,
+          "sd": 0.053433830415458156
+        },
+        "probe_count_postwarm": {
+          "mean": 68.4,
+          "sd": 6.5038450166036395
+        },
+        "probe_count_warmup": {
+          "mean": 102.4,
+          "sd": 4.878524367060187
+        },
+        "probe_count_whole_stream": {
+          "mean": 170.8,
+          "sd": 9.628083921528727
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.3362127241713047,
+          "sd": 0.03242589689826445
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 14.445844418060858,
+          "sd": 0.1423015621337462
+        },
+        "slate_size": {
+          "mean": 13.65992438563327,
+          "sd": 0.9636112581594144
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 13.65992438563327,
+          "sd": 0.9636112581594144
+        },
+        "total_exposure_all_rounds": {
+          "mean": 13.696028880866427,
+          "sd": 1.0857255176363907
+        },
+        "uncond_hit_pct": {
+          "mean": 83.05054151624549,
+          "sd": 2.3590338271053515
+        },
+        "warmup_mean_exposure": {
+          "mean": 20.38478260869565,
+          "sd": 0.29299029033219454
+        },
+        "worst_group_ge10_pct": {
+          "mean": 73.4529673938541,
+          "sd": 16.127732486522923
+        },
+        "worst_group_pct": {
+          "mean": 73.4529673938541,
+          "sd": 16.127732486522923
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "DualHead-Group-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 6.1732851985559565,
+          "sd": 0.5869896224371519
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 37.10144927536232,
+          "sd": 1.7675812924131118
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 12.341040462427745,
+          "sd": 0.6956708035786648
+        },
+        "cal_err_pct": {
+          "mean": 3.0434782608695685,
+          "sd": 2.603107628340346
+        },
+        "cal_only_coverage_pct": {
+          "mean": 86.31379962192817,
+          "sd": 2.5793187145334917
+        },
+        "coverage_pct": {
+          "mean": 86.95652173913044,
+          "sd": 2.603107628340346
+        },
+        "empty_slate_pct": {
+          "mean": 1.5122873345935728,
+          "sd": 1.02236803652098
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 5.999999999999992,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 34.999999999999986,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.783236994219644,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 13.054151624548737,
+          "sd": 0.9632372169339944
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 13.983381502890174,
+          "sd": 0.7582129434862958
+        },
+        "final_served_coverage_pct": {
+          "mean": 86.95652173913044,
+          "sd": 2.603107628340346
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 86.31379962192817,
+          "sd": 2.5793187145334917
+        },
+        "initial_slate_size": {
+          "mean": 12.35179584120983,
+          "sd": 0.8293920960313229
+        },
+        "latency_median_us": {
+          "mean": 185.86010119179264,
+          "sd": 26.26250739301158
+        },
+        "latency_p95_us": {
+          "mean": 348.5668008943319,
+          "sd": 42.34378974945244
+        },
+        "min_group_N": {
+          "mean": 87,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.3823441645437632,
+          "sd": 0.004643008410247226
+        },
+        "ndcg24": {
+          "mean": 0.5406881872201559,
+          "sd": 0.003410990421262129
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.4093444400499075,
+          "sd": 0.015840438601487077
+        },
+        "net_utility": {
+          "mean": 1.251852551984877,
+          "sd": 0.05403271639466348
+        },
+        "probe_count_postwarm": {
+          "mean": 68.4,
+          "sd": 6.5038450166036395
+        },
+        "probe_count_warmup": {
+          "mean": 102.4,
+          "sd": 4.878524367060187
+        },
+        "probe_count_whole_stream": {
+          "mean": 170.8,
+          "sd": 9.628083921528727
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.37597187827236217,
+          "sd": 0.03235770702206664
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 15.247496062700508,
+          "sd": 0.32321818127889584
+        },
+        "slate_size": {
+          "mean": 13.049905482041588,
+          "sd": 0.8721025588788267
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 13.049905482041588,
+          "sd": 0.8721025588788267
+        },
+        "total_exposure_all_rounds": {
+          "mean": 13.054151624548737,
+          "sd": 0.9632372169339944
+        },
+        "uncond_hit_pct": {
+          "mean": 83.03249097472924,
+          "sd": 2.485638872548812
+        },
+        "warmup_mean_exposure": {
+          "mean": 17.71376811594203,
+          "sd": 0.436763302390024
+        },
+        "worst_group_ge10_pct": {
+          "mean": 72.00475017593244,
+          "sd": 17.738939556936828
+        },
+        "worst_group_pct": {
+          "mean": 72.00475017593244,
+          "sd": 17.738939556936828
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "Group-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 6.1732851985559565,
+          "sd": 0.5869896224371519
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 37.10144927536232,
+          "sd": 1.7675812924131118
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 12.341040462427745,
+          "sd": 0.6956708035786648
+        },
+        "cal_err_pct": {
+          "mean": 2.29867674858223,
+          "sd": 1.6557431393374096
+        },
+        "cal_only_coverage_pct": {
+          "mean": 87.18336483931947,
+          "sd": 1.8768420315841285
+        },
+        "coverage_pct": {
+          "mean": 87.92060491493383,
+          "sd": 1.985327161151778
+        },
+        "empty_slate_pct": {
+          "mean": 1.11531190926276,
+          "sd": 0.8031246043950097
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 5.999999999999992,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 34.999999999999986,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.783236994219644,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 14.08086642599278,
+          "sd": 0.8862624256238578
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 15.502601156069364,
+          "sd": 0.7520504245331304
+        },
+        "final_served_coverage_pct": {
+          "mean": 87.92060491493383,
+          "sd": 1.985327161151778
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 87.18336483931947,
+          "sd": 1.8768420315841285
+        },
+        "initial_slate_size": {
+          "mean": 13.414366729678639,
+          "sd": 0.8120230284436806
+        },
+        "latency_median_us": {
+          "mean": 95.86789892637171,
+          "sd": 35.99134784775563
+        },
+        "latency_p95_us": {
+          "mean": 165.02038954058656,
+          "sd": 29.445407261095255
+        },
+        "min_group_N": {
+          "mean": 87,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.3657149501410596,
+          "sd": 0.005844404309677625
+        },
+        "ndcg24": {
+          "mean": 0.5304089827595633,
+          "sd": 0.004111859499497601
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.40860627560596613,
+          "sd": 0.015634259444209573
+        },
+        "net_utility": {
+          "mean": 1.2551228733459359,
+          "sd": 0.05680101319395874
+        },
+        "probe_count_postwarm": {
+          "mean": 68.4,
+          "sd": 6.5038450166036395
+        },
+        "probe_count_warmup": {
+          "mean": 102.4,
+          "sd": 4.878524367060187
+        },
+        "probe_count_whole_stream": {
+          "mean": 170.8,
+          "sd": 9.628083921528727
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.3489023763264002,
+          "sd": 0.03496217397746276
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 14.725380248916734,
+          "sd": 0.27752070105909227
+        },
+        "slate_size": {
+          "mean": 14.03553875236295,
+          "sd": 0.7761670066061839
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 14.03553875236295,
+          "sd": 0.7761670066061839
+        },
+        "total_exposure_all_rounds": {
+          "mean": 14.08086642599278,
+          "sd": 0.8862624256238578
+        },
+        "uncond_hit_pct": {
+          "mean": 83.95306859205776,
+          "sd": 1.8957365852875239
+        },
+        "warmup_mean_exposure": {
+          "mean": 21.21014492753623,
+          "sd": 0.3751968607411568
+        },
+        "worst_group_ge10_pct": {
+          "mean": 73.76642036124794,
+          "sd": 13.840274850448909
+        },
+        "worst_group_pct": {
+          "mean": 73.76642036124794,
+          "sd": 13.840274850448909
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "HonestSlate-V5",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.7372400756143719,
+          "sd": 0.10776705341202132
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.26275992438563,
+          "sd": 0.10776705341202132
+        },
+        "coverage_pct": {
+          "mean": 89.26275992438563,
+          "sd": 0.10776705341202132
+        },
+        "empty_slate_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 13.723646209386281,
+          "sd": 0.34049824041763976
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 14.64407514450867,
+          "sd": 0.27999771556635283
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.26275992438563,
+          "sd": 0.10776705341202132
+        },
+        "initial_slate_size": {
+          "mean": 12.747448015122874,
+          "sd": 0.37250473537106127
+        },
+        "latency_median_us": {
+          "mean": 263.649601401994,
+          "sd": 81.00052940737825
+        },
+        "latency_p95_us": {
+          "mean": 384.09393971960515,
+          "sd": 42.66722715622022
+        },
+        "min_group_N": {
+          "mean": 87,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.3822533151464907,
+          "sd": 0.003450104129782483
+        },
+        "ndcg24": {
+          "mean": 0.5400774877717872,
+          "sd": 0.002735178185235243
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.4115152759628955,
+          "sd": 0.006307880061085904
+        },
+        "net_utility": {
+          "mean": 1.2184404536862006,
+          "sd": 0.023554711546079816
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.3822533151464907,
+          "sd": 0.003450104129782483
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 15.607916548612286,
+          "sd": 0.175167820064632
+        },
+        "slate_size": {
+          "mean": 13.237996219281664,
+          "sd": 0.3565898396812329
+        },
+        "telescoping_identity_err": {
+          "mean": 2.411265631607762e-16,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 13.237996219281664,
+          "sd": 0.3565898396812329
+        },
+        "total_exposure_all_rounds": {
+          "mean": 13.723646209386281,
+          "sd": 0.34049824041763976
+        },
+        "uncond_hit_pct": {
+          "mean": 85.2346570397112,
+          "sd": 0.10290391923277564
+        },
+        "warmup_mean_exposure": {
+          "mean": 18.339130434782607,
+          "sd": 0.2163258916758883
+        },
+        "worst_group_ge10_pct": {
+          "mean": 88.12819867438544,
+          "sd": 0.4314922684998344
+        },
+        "worst_group_pct": {
+          "mean": 88.12819867438544,
+          "sd": 0.4314922684998344
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "Group-Direct-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.7372400756143719,
+          "sd": 0.255373460985001
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.26275992438563,
+          "sd": 0.255373460985001
+        },
+        "coverage_pct": {
+          "mean": 89.26275992438563,
+          "sd": 0.255373460985001
+        },
+        "empty_slate_pct": {
+          "mean": 0.09451795841209831,
+          "sd": 0.1157603848196209
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 14.6528880866426,
+          "sd": 0.17698691726421792
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 15.658092485549133,
+          "sd": 0.13542571288143798
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.26275992438563,
+          "sd": 0.255373460985001
+        },
+        "initial_slate_size": {
+          "mean": 13.700756143667297,
+          "sd": 0.2194095513909957
+        },
+        "latency_median_us": {
+          "mean": 93.65980076836422,
+          "sd": 34.06718474447208
+        },
+        "latency_p95_us": {
+          "mean": 157.60138754558278,
+          "sd": 37.04309596945738
+        },
+        "min_group_N": {
+          "mean": 87,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.3452971064710737,
+          "sd": 0.00738797526202922
+        },
+        "ndcg24": {
+          "mean": 0.5169494098297269,
+          "sd": 0.006084364885479151
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.39162083258046204,
+          "sd": 0.006846150811279188
+        },
+        "net_utility": {
+          "mean": 1.1856616257088846,
+          "sd": 0.017645378911864334
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.3452971064710737,
+          "sd": 0.00738797526202922
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 14.373247465037743,
+          "sd": 0.13319333732197702
+        },
+        "slate_size": {
+          "mean": 14.211153119092629,
+          "sd": 0.1853511383069501
+        },
+        "telescoping_identity_err": {
+          "mean": 2.0027382530152238e-16,
+          "sd": 5.927038867229247e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 14.211153119092629,
+          "sd": 0.1853511383069501
+        },
+        "total_exposure_all_rounds": {
+          "mean": 14.6528880866426,
+          "sd": 0.17698691726421792
+        },
+        "uncond_hit_pct": {
+          "mean": 85.2346570397112,
+          "sd": 0.24384938783585114
+        },
+        "warmup_mean_exposure": {
+          "mean": 19.693478260869565,
+          "sd": 0.17014718044085392
+        },
+        "worst_group_ge10_pct": {
+          "mean": 88.07371633526303,
+          "sd": 0.5303680920974735
+        },
+        "worst_group_pct": {
+          "mean": 88.07371633526303,
+          "sd": 0.5303680920974735
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "DualHead-Group-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.6238185255198487,
+          "sd": 0.10776705341202318
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.37618147448015,
+          "sd": 0.10776705341202318
+        },
+        "coverage_pct": {
+          "mean": 89.37618147448015,
+          "sd": 0.10776705341202318
+        },
+        "empty_slate_pct": {
+          "mean": 0.07561436672967864,
+          "sd": 0.07907939759301282
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 13.97870036101083,
+          "sd": 0.23986055788536617
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 14.754190751445087,
+          "sd": 0.17168229125804257
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.37618147448015,
+          "sd": 0.10776705341202318
+        },
+        "initial_slate_size": {
+          "mean": 12.996219281663516,
+          "sd": 0.26116305645944776
+        },
+        "latency_median_us": {
+          "mean": 234.44849939551204,
+          "sd": 83.35984450115419
+        },
+        "latency_p95_us": {
+          "mean": 373.8700908434111,
+          "sd": 60.849318974540935
+        },
+        "min_group_N": {
+          "mean": 87,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.38230865389305124,
+          "sd": 0.0037486347954840825
+        },
+        "ndcg24": {
+          "mean": 0.5405728801838974,
+          "sd": 0.0031491751999711713
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.41420237872697696,
+          "sd": 0.006109670429945445
+        },
+        "net_utility": {
+          "mean": 1.2281474480151229,
+          "sd": 0.02237238777838886
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.38230865389305124,
+          "sd": 0.0037486347954840825
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 15.574307780027821,
+          "sd": 0.22760904188328174
+        },
+        "slate_size": {
+          "mean": 13.505103969754254,
+          "sd": 0.2511961230028213
+        },
+        "telescoping_identity_err": {
+          "mean": 2.1579960041151481e-16,
+          "sd": 3.699478296638838e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 13.505103969754254,
+          "sd": 0.2511961230028213
+        },
+        "total_exposure_all_rounds": {
+          "mean": 13.97870036101083,
+          "sd": 0.23986055788536617
+        },
+        "uncond_hit_pct": {
+          "mean": 85.34296028880867,
+          "sd": 0.10290391923277564
+        },
+        "warmup_mean_exposure": {
+          "mean": 17.867391304347827,
+          "sd": 0.15951495871607146
+        },
+        "worst_group_ge10_pct": {
+          "mean": 88.0080648544341,
+          "sd": 0.539373887403408
+        },
+        "worst_group_pct": {
+          "mean": 88.0080648544341,
+          "sd": 0.539373887403408
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "Group-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.6616257088846907,
+          "sd": 0.07907939759301924
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.33837429111531,
+          "sd": 0.07907939759301924
+        },
+        "coverage_pct": {
+          "mean": 89.33837429111531,
+          "sd": 0.07907939759301924
+        },
+        "empty_slate_pct": {
+          "mean": 0.09451795841209831,
+          "sd": 0.1157603848196209
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 14.491335740072202,
+          "sd": 0.3841112186249364
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 15.747543352601156,
+          "sd": 0.3194477665003608
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.33837429111531,
+          "sd": 0.07907939759301924
+        },
+        "initial_slate_size": {
+          "mean": 13.499432892249526,
+          "sd": 0.4336930541324594
+        },
+        "latency_median_us": {
+          "mean": 79.77410132298246,
+          "sd": 24.258987636448975
+        },
+        "latency_p95_us": {
+          "mean": 165.27606952877233,
+          "sd": 23.77612176983345
+        },
+        "min_group_N": {
+          "mean": 87,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.36389056886960874,
+          "sd": 0.003840697134980657
+        },
+        "ndcg24": {
+          "mean": 0.5287435993842209,
+          "sd": 0.0032358828323460495
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.4039511464201957,
+          "sd": 0.006631919789393608
+        },
+        "net_utility": {
+          "mean": 1.1986578449905483,
+          "sd": 0.018290586497973393
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.36389056886960874,
+          "sd": 0.003840697134980657
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 14.974672175039432,
+          "sd": 0.3783143899243562
+        },
+        "slate_size": {
+          "mean": 14.041965973534971,
+          "sd": 0.402263922718743
+        },
+        "telescoping_identity_err": {
+          "mean": 1.6341095143701523e-16,
+          "sd": 7.105381617674628e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 14.041965973534971,
+          "sd": 0.402263922718743
+        },
+        "total_exposure_all_rounds": {
+          "mean": 14.491335740072202,
+          "sd": 0.3841112186249364
+        },
+        "uncond_hit_pct": {
+          "mean": 85.30685920577618,
+          "sd": 0.07551083271968298
+        },
+        "warmup_mean_exposure": {
+          "mean": 20.79057971014493,
+          "sd": 0.2069249813582279
+        },
+        "worst_group_ge10_pct": {
+          "mean": 87.90948275862068,
+          "sd": 0.5608511564448792
+        },
+        "worst_group_pct": {
+          "mean": 87.90948275862068,
+          "sd": 0.5608511564448792
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "amazon-music_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "HonestSlate-V5",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 5.859709153122327,
+          "sd": 0.39433466455487115
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 35.47945205479452,
+          "sd": 1.170160928991088
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 11.779603011635865,
+          "sd": 0.490836594505333
+        },
+        "cal_err_pct": {
+          "mean": 2.0237037037037084,
+          "sd": 0.9316622311930164
+        },
+        "cal_only_coverage_pct": {
+          "mean": 87.78666666666668,
+          "sd": 1.7379994175225217
+        },
+        "coverage_pct": {
+          "mean": 88.45629629629629,
+          "sd": 1.7344852139686875
+        },
+        "empty_slate_pct": {
+          "mean": 1.997037037037037,
+          "sd": 0.9848453883516316
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 5.736749688216269,
+          "sd": 0.0326543741634695
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 35.00000000000008,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.585393829928025,
+          "sd": 0.02612796947097573
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 11.971086398631309,
+          "sd": 0.5753731981831015
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 12.56611909650924,
+          "sd": 0.5049331231358386
+        },
+        "final_served_coverage_pct": {
+          "mean": 88.45629629629629,
+          "sd": 1.7344852139686875
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 87.78666666666668,
+          "sd": 1.7379994175225217
+        },
+        "initial_slate_size": {
+          "mean": 10.874192592592593,
+          "sd": 0.526532299367372
+        },
+        "latency_median_us": {
+          "mean": 193.05900132167153,
+          "sd": 14.792501519351513
+        },
+        "latency_p95_us": {
+          "mean": 389.5296009432059,
+          "sd": 25.740751682147287
+        },
+        "min_group_N": {
+          "mean": 22,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.5752818728250185,
+          "sd": 0.0026696660190112026
+        },
+        "ndcg24": {
+          "mean": 0.6511229530165562,
+          "sd": 0.0020662749391690614
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.5556378865727702,
+          "sd": 0.009719227626098371
+        },
+        "net_utility": {
+          "mean": 1.3291140740740741,
+          "sd": 0.03697333989276297
+        },
+        "probe_count_postwarm": {
+          "mean": 274,
+          "sd": 18.439088914585774
+        },
+        "probe_count_warmup": {
+          "mean": 414.4,
+          "sd": 13.66747965061591
+        },
+        "probe_count_whole_stream": {
+          "mean": 688.4,
+          "sd": 28.684490582891655
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.5673552207846547,
+          "sd": 0.016201988442635443
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 22.009614231955297,
+          "sd": 0.6820308997130287
+        },
+        "slate_size": {
+          "mean": 11.549866666666667,
+          "sd": 0.5195239944368406
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 11.549866666666667,
+          "sd": 0.5195239944368406
+        },
+        "total_exposure_all_rounds": {
+          "mean": 11.971086398631309,
+          "sd": 0.5753731981831015
+        },
+        "uncond_hit_pct": {
+          "mean": 63.84516680923867,
+          "sd": 1.2519006837348845
+        },
+        "warmup_mean_exposure": {
+          "mean": 14.948287671232876,
+          "sd": 0.49414282274368193
+        },
+        "worst_group_ge10_pct": {
+          "mean": 70.0,
+          "sd": 4.065578140908714
+        },
+        "worst_group_pct": {
+          "mean": 70.0,
+          "sd": 4.065578140908714
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "Group-Direct-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 6.065012831479898,
+          "sd": 0.2988660743931254
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 35.47945205479452,
+          "sd": 1.170160928991088
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 11.943874058863791,
+          "sd": 0.4076361823946471
+        },
+        "cal_err_pct": {
+          "mean": 2.497777777777776,
+          "sd": 1.451609957173088
+        },
+        "cal_only_coverage_pct": {
+          "mean": 86.88000000000001,
+          "sd": 1.7126848623099769
+        },
+        "coverage_pct": {
+          "mean": 87.63851851851852,
+          "sd": 1.7131973813573578
+        },
+        "empty_slate_pct": {
+          "mean": 1.7540740740740741,
+          "sd": 0.7710538278790713
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 5.999999999999988,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 35.00000000000008,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.796030116358663,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 12.902138579982891,
+          "sd": 1.0806745915253266
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 13.58466803559206,
+          "sd": 0.9516055066855451
+        },
+        "final_served_coverage_pct": {
+          "mean": 87.63851851851852,
+          "sd": 1.7131973813573578
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 86.88000000000001,
+          "sd": 1.7126848623099769
+        },
+        "initial_slate_size": {
+          "mean": 11.805037037037037,
+          "sd": 0.7647925994441952
+        },
+        "latency_median_us": {
+          "mean": 75.05610046791844,
+          "sd": 14.234215624960232
+        },
+        "latency_p95_us": {
+          "mean": 135.7991510303691,
+          "sd": 36.835074941416664
+        },
+        "min_group_N": {
+          "mean": 22,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.4948007360882554,
+          "sd": 0.003990960114134631
+        },
+        "ndcg24": {
+          "mean": 0.5982066749502817,
+          "sd": 0.0027644498630250446
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.49650526386775995,
+          "sd": 0.008831299087572205
+        },
+        "net_utility": {
+          "mean": 1.2042785185185185,
+          "sd": 0.03046336151940101
+        },
+        "probe_count_postwarm": {
+          "mean": 283.6,
+          "sd": 13.974977638622539
+        },
+        "probe_count_warmup": {
+          "mean": 414.4,
+          "sd": 13.66747965061591
+        },
+        "probe_count_whole_stream": {
+          "mean": 698,
+          "sd": 23.822258499143192
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.5008367508534424,
+          "sd": 0.012402794011925396
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 18.531478631975602,
+          "sd": 0.5490153703347299
+        },
+        "slate_size": {
+          "mean": 12.5248,
+          "sd": 0.749091576776702
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 12.5248,
+          "sd": 0.749091576776702
+        },
+        "total_exposure_all_rounds": {
+          "mean": 12.902138579982891,
+          "sd": 1.0806745915253266
+        },
+        "uncond_hit_pct": {
+          "mean": 63.25491873396065,
+          "sd": 1.2365357489480555
+        },
+        "warmup_mean_exposure": {
+          "mean": 16.317123287671233,
+          "sd": 0.503895691596927
+        },
+        "worst_group_ge10_pct": {
+          "mean": 48.18181818181818,
+          "sd": 29.73714042508387
+        },
+        "worst_group_pct": {
+          "mean": 48.18181818181818,
+          "sd": 29.73714042508387
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "DualHead-Group-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 6.065012831479898,
+          "sd": 0.2988660743931254
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 35.47945205479452,
+          "sd": 1.170160928991088
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 11.943874058863791,
+          "sd": 0.4076361823946471
+        },
+        "cal_err_pct": {
+          "mean": 1.5555555555555542,
+          "sd": 0.7492840661571423
+        },
+        "cal_only_coverage_pct": {
+          "mean": 87.9762962962963,
+          "sd": 1.2415133028715957
+        },
+        "coverage_pct": {
+          "mean": 88.72296296296297,
+          "sd": 1.2440210920102008
+        },
+        "empty_slate_pct": {
+          "mean": 2.1748148148148148,
+          "sd": 0.9654895628757194
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 5.999999999999988,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 35.00000000000008,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.796030116358663,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 12.20962360992301,
+          "sd": 0.9324363035428221
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 12.784839151266256,
+          "sd": 0.8779773625392081
+        },
+        "final_served_coverage_pct": {
+          "mean": 88.72296296296297,
+          "sd": 1.2440210920102008
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 87.9762962962963,
+          "sd": 1.2415133028715957
+        },
+        "initial_slate_size": {
+          "mean": 10.785422222222222,
+          "sd": 0.4707795898530673
+        },
+        "latency_median_us": {
+          "mean": 181.30359967472032,
+          "sd": 19.313175072359964
+        },
+        "latency_p95_us": {
+          "mean": 350.7814501062967,
+          "sd": 59.28698935589106
+        },
+        "min_group_N": {
+          "mean": 22,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.572025303391231,
+          "sd": 0.0028303384614683253
+        },
+        "ndcg24": {
+          "mean": 0.6485546102087905,
+          "sd": 0.0021061512929444752
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.553224938194118,
+          "sd": 0.00876485704708193
+        },
+        "net_utility": {
+          "mean": 1.3160888888888889,
+          "sd": 0.02935690784821825
+        },
+        "probe_count_postwarm": {
+          "mean": 283.6,
+          "sd": 13.974977638622539
+        },
+        "probe_count_warmup": {
+          "mean": 414.4,
+          "sd": 13.66747965061591
+        },
+        "probe_count_whole_stream": {
+          "mean": 698,
+          "sd": 23.822258499143192
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.5658837342005253,
+          "sd": 0.009092106900689147
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 22.08526445004221,
+          "sd": 0.48628012509427204
+        },
+        "slate_size": {
+          "mean": 11.578074074074074,
+          "sd": 0.4669308129560431
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 11.578074074074074,
+          "sd": 0.4669308129560431
+        },
+        "total_exposure_all_rounds": {
+          "mean": 12.20962360992301,
+          "sd": 0.9324363035428221
+        },
+        "uncond_hit_pct": {
+          "mean": 64.03763900769889,
+          "sd": 0.8978980294128389
+        },
+        "warmup_mean_exposure": {
+          "mean": 15.087671232876712,
+          "sd": 0.7718020616141664
+        },
+        "worst_group_ge10_pct": {
+          "mean": 54.34965034965035,
+          "sd": 31.575513564678513
+        },
+        "worst_group_pct": {
+          "mean": 54.34965034965035,
+          "sd": 31.575513564678513
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "bandit_dr",
+      "method": "Group-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 6.065012831479898,
+          "sd": 0.2988660743931254
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 35.47945205479452,
+          "sd": 1.170160928991088
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 11.943874058863791,
+          "sd": 0.4076361823946471
+        },
+        "cal_err_pct": {
+          "mean": 1.1762962962962973,
+          "sd": 0.958599801923049
+        },
+        "cal_only_coverage_pct": {
+          "mean": 88.8237037037037,
+          "sd": 1.5266305456937745
+        },
+        "coverage_pct": {
+          "mean": 89.55259259259259,
+          "sd": 1.5486407155449642
+        },
+        "empty_slate_pct": {
+          "mean": 1.3807407407407406,
+          "sd": 0.6012698040223547
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 5.999999999999988,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 35.00000000000008,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 11.796030116358663,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 12.002651839178785,
+          "sd": 0.7039221468654224
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 13.014613278576318,
+          "sd": 0.6130366271750206
+        },
+        "final_served_coverage_pct": {
+          "mean": 89.55259259259259,
+          "sd": 1.5486407155449642
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 88.8237037037037,
+          "sd": 1.5266305456937745
+        },
+        "initial_slate_size": {
+          "mean": 10.69125925925926,
+          "sd": 0.7314465214336732
+        },
+        "latency_median_us": {
+          "mean": 80.34979982767254,
+          "sd": 25.062457782659088
+        },
+        "latency_p95_us": {
+          "mean": 162.93445041810628,
+          "sd": 25.66662018761663
+        },
+        "min_group_N": {
+          "mean": 22,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.5936765236091672,
+          "sd": 0.0032435303262898195
+        },
+        "ndcg24": {
+          "mean": 0.6611573143910126,
+          "sd": 0.002028033226558968
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.5725921407354698,
+          "sd": 0.009655398374579653
+        },
+        "net_utility": {
+          "mean": 1.3760740740740742,
+          "sd": 0.018509334018710407
+        },
+        "probe_count_postwarm": {
+          "mean": 283.6,
+          "sd": 13.974977638622539
+        },
+        "probe_count_warmup": {
+          "mean": 414.4,
+          "sd": 13.66747965061591
+        },
+        "probe_count_whole_stream": {
+          "mean": 698,
+          "sd": 23.822258499143192
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.5907864794669636,
+          "sd": 0.015442331693760719
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 22.658548509144463,
+          "sd": 0.7233951205315603
+        },
+        "slate_size": {
+          "mean": 11.491259259259259,
+          "sd": 0.6959450966156949
+        },
+        "telescoping_identity_err": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "total_exposure_actionable": {
+          "mean": 11.491259259259259,
+          "sd": 0.6959450966156949
+        },
+        "total_exposure_all_rounds": {
+          "mean": 12.002651839178785,
+          "sd": 0.7039221468654224
+        },
+        "uncond_hit_pct": {
+          "mean": 64.63644140290847,
+          "sd": 1.1177635617973176
+        },
+        "warmup_mean_exposure": {
+          "mean": 17.065924657534246,
+          "sd": 0.34746775164211335
+        },
+        "worst_group_ge10_pct": {
+          "mean": 67.27272727272728,
+          "sd": 15.547846705897337
+        },
+        "worst_group_pct": {
+          "mean": 67.27272727272728,
+          "sd": 15.547846705897337
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "HonestSlate-V5",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.44740740740741103,
+          "sd": 0.05775878130257277
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.55259259259259,
+          "sd": 0.05775878130257277
+        },
+        "coverage_pct": {
+          "mean": 89.55259259259259,
+          "sd": 0.05775878130257277
+        },
+        "empty_slate_pct": {
+          "mean": 0.4444444444444444,
+          "sd": 0.14363495873826157
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 14.048374679213003,
+          "sd": 0.0761067705398875
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 14.45728952772074,
+          "sd": 0.047331133695815264
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.55259259259259,
+          "sd": 0.05775878130257277
+        },
+        "initial_slate_size": {
+          "mean": 9.700859259259259,
+          "sd": 0.11577957392981321
+        },
+        "latency_median_us": {
+          "mean": 203.28429964138195,
+          "sd": 50.26484839908572
+        },
+        "latency_p95_us": {
+          "mean": 398.04610059945844,
+          "sd": 16.97304127826538
+        },
+        "min_group_N": {
+          "mean": 22,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.5805639068130708,
+          "sd": 0.0014805159251882669
+        },
+        "ndcg24": {
+          "mean": 0.653288452229629,
+          "sd": 0.0011246885871934744
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.556567955153676,
+          "sd": 0.0018656047211136088
+        },
+        "net_utility": {
+          "mean": 1.3436711111111113,
+          "sd": 0.01151559281647942
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.5805639068130708,
+          "sd": 0.0014805159251882669
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 24.081563559949462,
+          "sd": 0.23392729331370146
+        },
+        "slate_size": {
+          "mean": 10.212207407407409,
+          "sd": 0.10544452119837457
+        },
+        "telescoping_identity_err": {
+          "mean": 6.238499300481593e-16,
+          "sd": 1.5108970942115423e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 10.212207407407409,
+          "sd": 0.10544452119837457
+        },
+        "total_exposure_all_rounds": {
+          "mean": 14.048374679213003,
+          "sd": 0.0761067705398875
+        },
+        "uncond_hit_pct": {
+          "mean": 64.63644140290847,
+          "sd": 0.041688598566331427
+        },
+        "warmup_mean_exposure": {
+          "mean": 16.09434931506849,
+          "sd": 0.12951930738378492
+        },
+        "worst_group_ge10_pct": {
+          "mean": 76.36363636363636,
+          "sd": 2.0327890704543483
+        },
+        "worst_group_pct": {
+          "mean": 76.36363636363636,
+          "sd": 2.0327890704543483
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "Group-Direct-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.7733333333333292,
+          "sd": 0.03378297555849431
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.22666666666667,
+          "sd": 0.03378297555849431
+        },
+        "coverage_pct": {
+          "mean": 89.22666666666667,
+          "sd": 0.03378297555849431
+        },
+        "empty_slate_pct": {
+          "mean": 0.17185185185185187,
+          "sd": 0.07377718280289619
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 15.478272027373825,
+          "sd": 0.14497408308558177
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 15.868856947296372,
+          "sd": 0.14287075704788016
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.22666666666667,
+          "sd": 0.03378297555849431
+        },
+        "initial_slate_size": {
+          "mean": 11.657777777777778,
+          "sd": 0.20807838556771446
+        },
+        "latency_median_us": {
+          "mean": 87.34319999348372,
+          "sd": 23.129193084153375
+        },
+        "latency_p95_us": {
+          "mean": 207.64869877893943,
+          "sd": 36.2952190624957
+        },
+        "min_group_N": {
+          "mean": 22,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.48930917832391607,
+          "sd": 0.004180988945310864
+        },
+        "ndcg24": {
+          "mean": 0.594557854235625,
+          "sd": 0.0022859288281054614
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.4956264232614814,
+          "sd": 0.0022130342510438676
+        },
+        "net_utility": {
+          "mean": 1.1920533333333332,
+          "sd": 0.013981079121019275
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.48930917832391607,
+          "sd": 0.004180988945310864
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 19.034174213433243,
+          "sd": 0.31726785767123616
+        },
+        "slate_size": {
+          "mean": 12.193303703703704,
+          "sd": 0.20085890740983073
+        },
+        "telescoping_identity_err": {
+          "mean": 6.867770241392179e-16,
+          "sd": 2.7663264925531037e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 12.193303703703704,
+          "sd": 0.20085890740983073
+        },
+        "total_exposure_all_rounds": {
+          "mean": 15.478272027373825,
+          "sd": 0.14497408308558177
+        },
+        "uncond_hit_pct": {
+          "mean": 64.40119760479043,
+          "sd": 0.02438356341101954
+        },
+        "warmup_mean_exposure": {
+          "mean": 17.432534246575344,
+          "sd": 0.26134366971218287
+        },
+        "worst_group_ge10_pct": {
+          "mean": 67.27272727272727,
+          "sd": 3.803000120609437
+        },
+        "worst_group_pct": {
+          "mean": 67.27272727272727,
+          "sd": 3.803000120609437
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "DualHead-Group-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.4474074074074082,
+          "sd": 0.06144130771356454
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.55259259259259,
+          "sd": 0.06144130771356454
+        },
+        "coverage_pct": {
+          "mean": 89.55259259259259,
+          "sd": 0.06144130771356454
+        },
+        "empty_slate_pct": {
+          "mean": 0.45037037037037037,
+          "sd": 0.11165299959358087
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 14.070915312232676,
+          "sd": 0.10355173436483268
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 14.570054757015743,
+          "sd": 0.11066353743359182
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.55259259259259,
+          "sd": 0.06144130771356454
+        },
+        "initial_slate_size": {
+          "mean": 9.718518518518518,
+          "sd": 0.15079458497807754
+        },
+        "latency_median_us": {
+          "mean": 225.91550150536932,
+          "sd": 50.222689369309634
+        },
+        "latency_p95_us": {
+          "mean": 371.9392498169327,
+          "sd": 31.987351369763257
+        },
+        "min_group_N": {
+          "mean": 22,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.5800282162834292,
+          "sd": 0.0028895910670362025
+        },
+        "ndcg24": {
+          "mean": 0.6531499948345958,
+          "sd": 0.0019842069934212715
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.5572115895260606,
+          "sd": 0.001975093368673337
+        },
+        "net_utility": {
+          "mean": 1.3424651851851852,
+          "sd": 0.014035809972752701
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.5800282162834292,
+          "sd": 0.0028895910670362025
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 24.07977881909133,
+          "sd": 0.39984705783581004
+        },
+        "slate_size": {
+          "mean": 10.243437037037037,
+          "sd": 0.14346901033776496
+        },
+        "telescoping_identity_err": {
+          "mean": 6.297263058230307e-16,
+          "sd": 2.2930606818290246e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 10.243437037037037,
+          "sd": 0.14346901033776496
+        },
+        "total_exposure_all_rounds": {
+          "mean": 14.070915312232676,
+          "sd": 0.10355173436483268
+        },
+        "uncond_hit_pct": {
+          "mean": 64.63644140290847,
+          "sd": 0.044346538394629535
+        },
+        "warmup_mean_exposure": {
+          "mean": 16.56832191780822,
+          "sd": 0.23774052397817097
+        },
+        "worst_group_ge10_pct": {
+          "mean": 76.36363636363636,
+          "sd": 2.0327890704543483
+        },
+        "worst_group_pct": {
+          "mean": 76.36363636363636,
+          "sd": 2.0327890704543483
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    },
+    {
+      "alpha": 0.1,
+      "backbone": "mf",
+      "complete_seed_cohort": true,
+      "evidence": "fresh_execution",
+      "feedback_mode": "session_act",
+      "method": "Group-Watch-ACI",
+      "metrics": {
+        "actual_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "actual_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "cal_err_pct": {
+          "mean": 0.18074074074074248,
+          "sd": 0.08536213505711995
+        },
+        "cal_only_coverage_pct": {
+          "mean": 89.81925925925925,
+          "sd": 0.08536213505711995
+        },
+        "coverage_pct": {
+          "mean": 89.81925925925925,
+          "sd": 0.08536213505711995
+        },
+        "empty_slate_pct": {
+          "mean": 0.3022222222222222,
+          "sd": 0.024789926712120745
+        },
+        "expected_probe_rate_postwarm_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_warmup_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "expected_probe_rate_whole_stream_pct": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "exposure_postwarm_all_rounds": {
+          "mean": 13.861035072711719,
+          "sd": 0.23462412551300652
+        },
+        "exposure_whole_stream_all_rounds": {
+          "mean": 14.632888432580424,
+          "sd": 0.1755650819949727
+        },
+        "final_served_coverage_pct": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "initial_calibrated_coverage_pct": {
+          "mean": 89.81925925925925,
+          "sd": 0.08536213505711995
+        },
+        "initial_slate_size": {
+          "mean": 9.42068148148148,
+          "sd": 0.32113341116125016
+        },
+        "latency_median_us": {
+          "mean": 85.30030027031898,
+          "sd": 20.37668456088786
+        },
+        "latency_p95_us": {
+          "mean": 159.9240509676747,
+          "sd": 7.9039289082644455
+        },
+        "min_group_N": {
+          "mean": 22,
+          "sd": 0.0
+        },
+        "ndcg10": {
+          "mean": 0.5998252802821847,
+          "sd": 0.002130243718060312
+        },
+        "ndcg24": {
+          "mean": 0.664473849898661,
+          "sd": 0.0013416061991731116
+        },
+        "ndcg_displayed_v4": {
+          "mean": 0.5744119823272087,
+          "sd": 0.001872978473840601
+        },
+        "net_utility": {
+          "mean": 1.4183377777777777,
+          "sd": 0.011182169816752796
+        },
+        "probe_count_postwarm": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_warmup": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_count_whole_stream": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "probe_only_ndcg10": {
+          "mean": 0.5998252802821847,
+          "sd": 0.002130243718060312
+        },
+        "probe_ranking_monotone_rate": {
+          "mean": 100.0,
+          "sd": 0.0
+        },
+        "slate_precision_pct": {
+          "mean": 24.75176654013369,
+          "sd": 0.654968695019638
+        },
+        "slate_size": {
+          "mean": 9.952651851851853,
+          "sd": 0.3250673810070577
+        },
+        "telescoping_identity_err": {
+          "mean": 1.4643234541589222e-16,
+          "sd": 6.254989637402435e-17
+        },
+        "total_exposure_actionable": {
+          "mean": 9.952651851851853,
+          "sd": 0.3250673810070577
+        },
+        "total_exposure_all_rounds": {
+          "mean": 13.861035072711719,
+          "sd": 0.23462412551300652
+        },
+        "uncond_hit_pct": {
+          "mean": 64.82891360136868,
+          "sd": 0.06161189174887772
+        },
+        "warmup_mean_exposure": {
+          "mean": 17.72294520547945,
+          "sd": 0.11142248415649873
+        },
+        "worst_group_ge10_pct": {
+          "mean": 81.81818181818183,
+          "sd": 0.0
+        },
+        "worst_group_pct": {
+          "mean": 81.81818181818183,
+          "sd": 0.0
+        }
+      },
+      "n_seeds": 5,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "study_label": "audit_rerun",
+      "task_id": "lastfm_exploratory"
+    }
+  ],
+  "provenance": {
+    "alphas": [
+      0.1
+    ],
+    "cohort": "audit_rerun",
+    "interpretation": "Re-evaluation of previously inspected holdouts; not new untouched confirmation.",
+    "learner_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "manifest_path": "/workspace/scratch/8e4fd4c9567d/v53_work/honestslate_q1_repo/results_v53/exploratory/manifest.json",
+    "plan_sha256": "c7dcd3bddbe7da2c4e97eb2fd2d7948c6820e37e3833ed6382df987da7cc2319",
+    "planning_status": "No separate study protocol supplied; see evaluation-plan interpretation.",
+    "study_label": "audit_rerun",
+    "study_protocol_sha256": null
+  },
+  "schema_version": 1,
+  "status": {
+    "completed_runs": 120,
+    "pending_runs": 0
+  }
+}

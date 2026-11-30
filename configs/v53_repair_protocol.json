@@ -1,0 +1,52 @@
+{
+  "version": "5.3.0-auditfix",
+  "purpose": "Correct confirmed implementation and reporting errors without choosing versions against final test wins",
+  "status": "Frozen before V5.3 reruns; this local plan is not an externally registered preregistration",
+  "baseline": "Unmodified uploaded V5.2 ZIP and v52_before_v53_sha256.json",
+  "algorithm_hyperparameters": {
+    "target_alpha": 0.10,
+    "n_prior_eb": 36.0,
+    "c_lcb_eb": 0.22,
+    "bar_eps_explore": 0.06,
+    "p_warm_probe": 0.35,
+    "warmup_fraction": 0.20,
+    "backbone_lr_candidates": [0.035, 0.065, 0.095]
+  },
+  "permitted_changes": [
+    "Training-prefix-only representations during learning-rate validation",
+    "Exact observed probe and miss logging",
+    "Conservative justified confidence calculations with no reconstructed probe samples",
+    "Explicit initial-slate versus verification-extended coverage and cost",
+    "Holm families and denominator-consistent reporting",
+    "Portable reproducible runners and current manuscript verification"
+  ],
+  "prohibited_selection": "No selecting algorithm or hyperparameters against corrected holdout performance",
+  "methods": ["HonestSlate-V5", "Group-Direct-Watch-ACI", "DualHead-Group-ACI", "Group-Watch-ACI"],
+  "previously_examined_holdout_recomputations": {
+    "seeds": [42, 43, 44, 45, 46],
+    "tasks": ["kuairec", "mind", "ml-1m", "jester", "synthetic-sudden", "synthetic-gradual", "synthetic-recurring"],
+    "primary_backbone": "mf",
+    "additional_backbones": ["seq_attn", "lightgcn"],
+    "feedback_modes": ["bandit_dr", "session_act"],
+    "interpretation": "Correction reruns on previously examined splits; not newly untouched confirmation"
+  },
+  "fresh_synthetic_confirmation": {
+    "learner_seeds": [20042, 20043, 20044, 20045, 20046],
+    "effective_generator_seeds": [21042, 21043, 21044, 21045, 21046],
+    "drift_modes": ["sudden", "gradual", "recurring"],
+    "backbone": "mf",
+    "interpretation": "Fresh independent synthetic realizations; no new real-world validation implied"
+  },
+  "primary_statistical_families": [
+    "Seven Bandit-DR MF worst-group comparisons against Group-Direct",
+    "Seven Bandit-DR MF worst-group comparisons against DualHead"
+  ],
+  "uncertainty": "Paired real-user cluster bootstrap of fixed trajectories, preserving shared users across seeds; clearly labeled conditional uncertainty",
+  "reporting_rules": [
+    "Report all losses and uncertainty; nonsignificance is not equivalence",
+    "Keep historical saved results separate from freshly executed results",
+    "Report startup, post-warmup and whole-stream exposure",
+    "Do not extrapolate matched-coverage costs beyond measured ranges",
+    "State pending experiments and missing raw data explicitly"
+  ]
+}
