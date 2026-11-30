@@ -1,0 +1,23 @@
+{
+  "title": "HonestSlate: Adaptive Ranking Optimization for Trustworthy and Resilient Personalized Recommendation",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Thadishetti, Ravi Shanker",
+      "affiliation": "Department of Information Technology, University of the Cumberlands",
+      "orcid": "0009-0000-7088-0531"
+    }
+  ],
+  "keywords": [
+    "Recommender systems",
+    "Personalized recommendation",
+    "User satisfaction modeling",
+    "Group fairness",
+    "Dynamic slate sizing",
+    "Uncertainty quantification"
+  ],
+  "description": "Reproducibility codebase, configurations, unit tests, and 1,835-run evaluation summaries for HonestSlate."
+}
