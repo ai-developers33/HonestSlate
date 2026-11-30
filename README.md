@@ -2,7 +2,7 @@
 
 Article: HonestSlate: Adaptive Ranking Optimization for Trustworthy and Resilient Personalized Recommendation
 
-Journal: Journal of King Saud University – Computer and Information Sciences (Springer Nature)
+
 
 Keywords: Recommender systems · Personalized recommendation · User satisfaction modeling · Group fairness · Dynamic slate sizing · Uncertainty quantification
 
